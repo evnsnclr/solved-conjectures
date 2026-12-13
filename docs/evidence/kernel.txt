@@ -1,0 +1,26 @@
+loaded_modules=7561 import_ms=30512
+target=Erdos364.erdos_364.variants.strong origin=GapStrong kind=theorem type_hash=3748773580
+closure phase=0 seen=20000 queued=27653
+closure phase=0 seen=40000 queued=49121
+closure phase=0 seen=60000 queued=66979
+closure phase=0 seen=80000 queued=83135
+closure phase=0 seen=100000 queued=100452
+type_value_closure=103238
+closure phase=1 seen=20000 queued=103716
+closure phase=1 seen=40000 queued=103979
+closure phase=1 seen=60000 queued=104157
+closure phase=1 seen=80000 queued=104237
+closure phase=1 seen=100000 queued=104395
+closure_size=104424 direct=103238 additional_support=1186 modules=3290 oai_decls=13820
+inductives=1621 constructors=1778 recursors=1623 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=true in_full_closure=true
+upstream_origin=OAI.NumberTheory.Vojta.Unbounded.LinearForms.Bounds kind=theorem type_hash=3338843639
+upstream_path=Erdos364.erdos_364.variants.strong -> Gap364.log_bound -> OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound
+final_type_matches_finish=true
+preflight_success elapsed_ms=45003
+kernel_start empty=0 trust=0 declarations=104424
+kernel_success checked=104424 generated_extras=0 elapsed_ms=278867
+audit_success target=Erdos364.erdos_364.variants.strong mode=final elapsed_ms=323892

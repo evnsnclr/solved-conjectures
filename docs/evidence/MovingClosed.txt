@@ -1,0 +1,23 @@
+def Gap364.Moving.MovingQuartic : Prop :=
+∀ (η : ℝ),
+  0 < η →
+    ∃ C,
+      0 ≤ C ∧
+        ∀ (n a b : ℕ),
+          0 < n →
+            0 < a →
+              a < b →
+                (2 - η) * Real.log ↑n ≤
+                  Gap364.Quartic.count (n * (n + a) * (n + b)) + C * (1 + Real.log ↑(Gap364.Quartic.size a b))
+def Gap364.Quartic.Input : Prop :=
+∃ C,
+  0 ≤ C ∧
+    ∀ (n a b : ℕ),
+      0 < n →
+        0 < a →
+          a < b →
+            7 / 4 * Real.log ↑n ≤
+              Gap364.Quartic.count (n * (n + a) * (n + b)) + C * (1 + Real.log ↑(Gap364.Quartic.size a b))
+'Gap364.Moving.moving_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap364.Moving.quartic_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap364.Moving.strong' depends on axioms: [propext, Classical.choice, Quot.sound]

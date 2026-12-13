@@ -1,0 +1,128 @@
+name = "Erdos364Strong"
+defaultTargets = ["GapFullCheck"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+globs = ["OAI.+"]
+
+[[lean_lib]]
+name = "GapBase"
+
+[[lean_lib]]
+name = "GapFinish"
+
+[[lean_lib]]
+name = "GapSlope"
+
+[[lean_lib]]
+name = "GapPolynomial"
+
+[[lean_lib]]
+name = "GapCases"
+
+[[lean_lib]]
+name = "GapMean"
+
+[[lean_lib]]
+name = "GapRad"
+
+[[lean_lib]]
+name = "GapGenericData"
+
+[[lean_lib]]
+name = "GapGeneric"
+
+[[lean_lib]]
+name = "GapFixed"
+
+[[lean_lib]]
+name = "GapApplication"
+
+[[lean_lib]]
+name = "GapStrong"
+
+[[lean_lib]]
+name = "GapReference"
+
+[[lean_lib]]
+name = "GapTransfer"
+
+[[lean_lib]]
+name = "GapCorrespondence"
+
+[[lean_lib]]
+name = "GapSimple"
+
+[[lean_lib]]
+name = "GapWitness"
+
+[[lean_lib]]
+name = "GapConsequences"
+
+[[lean_lib]]
+name = "GapSupplement"
+
+[[lean_lib]]
+name = "GapCertified"
+
+[[lean_lib]]
+name = "GapQuartic"
+
+[[lean_lib]]
+name = "MovingBase"
+
+[[lean_lib]]
+name = "MovingConversion"
+
+[[lean_lib]]
+name = "MovingGenericData"
+
+[[lean_lib]]
+name = "MovingRad"
+
+[[lean_lib]]
+name = "MovingGeneric"
+
+[[lean_lib]]
+name = "MovingFixed"
+
+[[lean_lib]]
+name = "MovingPolynomial"
+
+[[lean_lib]]
+name = "MovingCases"
+
+[[lean_lib]]
+name = "MovingApplication"
+
+[[lean_lib]]
+name = "MovingClosed"
+
+[[lean_lib]]
+name = "GapDegreeTwo"
+
+[[lean_lib]]
+name = "GapDegreeThree"
+
+[[lean_lib]]
+name = "GapDegreeLimit"
+
+[[lean_lib]]
+name = "GapDegreeGeneric"
+
+[[lean_lib]]
+name = "GapDegreeApplication"
+
+[[lean_lib]]
+name = "GapDegreeClosed"
+
+[[lean_lib]]
+name = "GapFullCheck"

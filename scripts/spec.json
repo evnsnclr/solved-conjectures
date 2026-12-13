@@ -1,0 +1,20 @@
+{
+  "module": "OneFile",
+  "archive_sha256": "1e397915b8ca753e7010032241d408105348cb75fb544bd96bc3381855b6f167",
+  "checked": 104424,
+  "export_sha256": "dbe1383b3539219dc7a8e77b6c3acba7683ceea9f349bcf5327df5628eeae275",
+  "olean_sha256": "5c7ddfb825373df25490ae65be20e0f321467ba4106db260cf4245023f845962",
+  "config_sha256": "11420092efcf26e435c3c4555734a5f8cc37c6dbc4529eeef357d5188a0da3cf",
+  "theorem": "Erdos364.erdos_364.variants.strong",
+  "lean": "4.34.1",
+  "format": "3.1.0",
+  "type_sha256": "360b36d2449daf013843153ea90b8e259c3a538a751daa79de2d252fda804566",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "openai": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "nanoda": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "exporter": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "onefile_sha256": "ba010c571d7ee410a6d6cf014ad6e593a67a133b7d9a2f7b42c49f051e5e41c7",
+  "sources_sha256": "29fc8753c42768b99112c0559e7de22e40f7181e12560ac7ed86d1606991f6e9",
+  "literal_sha256": "2a5a452efda9a30f981df607216aabb43063cc257d3c28e52389d405abe33d62",
+  "lean_manifest_sha256": "e407893bc774b72be5ada5c418e38bc0558b9611dd3d6ece09db0df4337d21b0"
+}

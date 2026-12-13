@@ -1,0 +1,230 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.02in,top=1.05in,bottom=1.08in,headheight=23pt,headsep=18pt,footskip=28pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm}
+\usepackage{newpxtext,newpxmath}
+\usepackage[final]{microtype}
+\usepackage{xcolor,fancyhdr,titlesec}
+\definecolor{ink}{HTML}{172937}
+\definecolor{accent}{HTML}{006662}
+\definecolor{muted}{HTML}{486173}
+\definecolor{rulegray}{HTML}{C4D5D8}
+\usepackage[colorlinks,linkcolor=accent,urlcolor=accent,citecolor=accent,pdfauthor={Evan Smith with OpenAI Codex},pdftitle={A power gap across three powerful numbers}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}ERD\H OS 364 \quad\textcolor{accent}{/}\quad STRONG VARIANT}
+\fancyhead[R]{\small\sffamily\color{muted}NUMBER THEORY}
+\fancyfoot[L]{\small\sffamily\color{muted}Evan Smith with OpenAI Codex\quad\textcolor{accent}{/}\quad December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .65pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .9pt minus .5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\titleformat{\section}{\large\bfseries\color{ink}}{\textcolor{accent}{\thesection}}{.7em}{}
+\titlespacing*{\section}{0pt}{9pt}{2pt}
+\newcommand{\key}[1]{\textcolor{accent}{\textbf{#1}}}
+\newcommand{\pgt}[1]{{\LARGE\bfseries\color{ink}#1\par}\vspace{4pt}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\lcm}{lcm}
+\newcommand{\repo}{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1}
+\newcommand{\lfdir}{\repo/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms}
+\newcommand{\lfurl}[2]{\href{\lfdir/#1.lean}{#2}}
+\begin{document}
+\color{ink}
+\pgt{A power gap across three powerful numbers}
+A positive integer is \emph{powerful} if \(p\mid n\) implies \(p^2\mid n\) for every prime \(p\).
+List them in order as \mbox{\(1=n_1<n_2=4<n_3=8<n_4=9<\cdots\)}.
+
+\key{Theorem.} There exists one real \(c>0\) such that
+\[
+                    n_{k+2}-n_k>n_k^c\qquad\text{for every }k\ge1.
+\]
+This is the polynomial estimate proposed by Erd\H os \cite{E}. We deduce it from
+OpenAI's linear forms bound \cite{L}. It suffices to show \(b>n^c\) for every powerful triple
+\(n,\ y=n+a,\ z=n+b\) with \(0<a<b\). The formulations are equivalent for
+each fixed \(c\), since \(z\) is at least the second successor of \(n\).
+No coprimality condition is needed.
+
+Our first application controls both gaps simultaneously outside one plane
+curve. On that curve, divisibility in the variable \(n\) leaves only
+finitely many ratios \(a/b\) to treat in a second application.
+
+\section{The input over the rationals}
+Consider an \(f\)-tuple \(A\) of positive integers. Use \(|p|_p=p^{-1}\) and the usual
+absolute value at infinity. Define
+\[
+ h(A)=\sum_v\log\max_i|A_i|_v,\qquad
+ r(A)=\sum_{\substack{p\ {\rm prime}\\ v_p(A_i)\ {\rm not\ all\ equal}}}\log p.
+\]
+A frame is an ordered selection of \(k\) entries of \(A\). Fix \(s\) frame index lists,
+a base frame \(A_0^*\), matrices \(M_j\in\mathrm{GL}_k(\Z)\), and an integer
+\(E\ge10k\), with \(k,s\ge2\). Write \(J_j\) for the product of the entries of
+the frame \(A_j^*\).
+
+\key{Linear forms bound.} There exist a nonzero homogeneous polynomial
+\(P\in\Q[X_1,\ldots,X_k]\) and a constant \(C\), fixed before \(A\) varies, such
+that if \(M_jA_j^*=A_0^*\) for every \(j\) and \(P(A_0^*)\ne0\), then
+\begin{equation}\label{lf}
+       -\sum_v\log |J_{j(v)}|_v
+             \le \frac{100k^2 f}{E}\, h(A)+r(A)+C
+\end{equation}
+for every choice \(j(v)\) of frame at each place. This is the specialization of
+\lfurl{UniformBound}{\texttt{UniformFormsBound}} to \(\Q\) at \(u=1\).
+The sum of the \(k\) local maximum terms gives \(kh(A)\), which cancels on the
+two sides. The fixed field cost is absorbed in \(C\).
+
+\section{Height and radical estimates}
+Assume \(b\le n\), and set \(H=\log n,\ L=\log b\).
+In both applications every entry of \(A\) is at most \(z\) and divides \(nyzab\).
+Since \(\rad(nyz)^2\le nyz\) by powerfulness, we have
+\begin{equation}\label{budget}
+       h(A)\le H+\log2,\qquad r(A)\le\tfrac32(H+\log2)+2L.
+\end{equation}
+Here \(\rad(m)=\prod_{p\mid m}p\). Repeated prime factors across entries do not
+increase the number of primes counted.
+\newpage
+
+\pgt{Two applications and their exceptions}
+\section{A fixed system for both moving gaps}
+Take \(A=(n,a,b,y,z)\) and frames \((n,a,b)\), \((n,y,z)\). To recover the base
+from the second, subtract the first coordinate from each of the others.
+Use \((k,s,f,E)=(3,2,5,18000)\), giving coefficient \(1/4\) in \eqref{lf}.
+Choose the base at infinity and the other frame at all primes.
+The product formula makes the left side
+\(\log(nyz/(nab))\ge 2H-2L\).
+By \eqref{budget}, whenever \(P(n,a,b)\ne0\),
+\begin{equation}\label{first}
+   2H-2L\le\tfrac74(H+\log2)+2L+C,\qquad
+   H\le16L+7\log2+4C .
+\end{equation}
+
+\key{Zeros of \(P\).} Clear denominators and remove the largest power of the
+first variable dividing \(P\). The result has the form
+\(F(U,V)+XG(X,U,V)\) with \(F\ne0\) homogeneous of degree \(d\). At a zero
+with \(n>0\) we have \(n\mid F(a,b)\). If \(F(a,b)\ne0\), this gives
+\(n\le\|F\|_1 b^d\), where the norm is the sum of absolute coefficients.
+
+Otherwise \(a/b\) belongs to the finite set of rational roots in \((0,1)\)
+of \(F(T,1)\ne0\). For each such ratio write \(a/b=r/m\) in lowest terms,
+so \(a=rt,\ b=mt\) for some integer \(t\ge1\).
+
+\section{One system for each remaining ratio}
+Fix \(r,m\). Set \(A=(n,t,y,z)\) and choose the frames \((n+jt,t)\) for
+\(j=0,r,m\). Subtracting \(j\) times the second entry from the first gives the
+base. Since \(t\mid a\), \eqref{budget} applies.
+Use \((k,s,f,E)=(2,3,4,6400)\), again giving \(1/4\).
+Denote the new polynomial and constant by \(Q_{r,m}\) and \(C_{r,m}\).
+
+Use the base at infinity. At \(p\) choose a first entry \(w\in\{n,y,z\}\)
+minimizing \(|w|_p\), and call the other two \(u,v\).
+The ultrametric inequality gives
+\[
+ |\Delta|_p=|w-u|_p|w-v|_p|u-v|_p\le |u|_p|v|_p,
+ \qquad \Delta=ab(b-a).
+\]
+Here \(|w-u|_p\le|u|_p,\ |w-v|_p\le|v|_p\) and \(|u-v|_p\le1\).
+Hence \(|tw|_p|\Delta|_p\le|tnyz|_p\). Equivalently,
+\(nyz\mid\Delta\lcm(n,y,z)\), by comparing orders at every prime.
+The left side of \eqref{lf} therefore satisfies
+\[
+ -\sum_v\log|J_{j(v)}|_v
+ =\log\frac{t\lcm(n,y,z)}{nt}
+ \ge\log\frac{nyz}{\Delta n}\ge 2H-3L .
+\]
+Outside \(Q_{r,m}(n,t)=0\), equations \eqref{lf} and \eqref{budget} give
+\[
+                     H\le 20L+7\log2+4C_{r,m}.
+\]
+On that zero set, \(n/t\) lies among the finitely many roots of
+\(Q_{r,m}(T,1)\ne0\), so \(n\le B_{r,m} t\le B_{r,m} b\) for a fixed \(B_{r,m}\ge1\).
+
+\key{Conclusion.} The resulting finite list of estimates \(H\le A'L+B'\)
+gives \(H\le KL\) for a single \(K\ge1\). Indeed take the maximum of \(1\)
+and all \(A'+|B'|/\log2\), since \(L\ge\log2\). The inequality also holds
+for \(b>n\). Taking \(c=1/(K+1)\) yields \(cH<L\), including at \(n=1\).
+\hfill\(\square\)
+\newpage
+
+\input{quartic.tex}
+\newpage
+\input{quantitative.tex}
+
+\section{Two different upper restrictions}
+\key{All indices.} A public example recorded on Left to Solve \cite{S} is
+\[
+\begin{array}{rcl}
+105879134691&=&8919^2\cdot11^3,\\
+105879134792&=&115043^2\cdot2^3,\\
+105879134933&=&143^2\cdot173^3 .
+\end{array}
+\]
+Its span forces \(c<\log(242)/\log(105879134691)\approx0.216223\).
+Adjacency is unnecessary. The Lean source also proves the
+rational upper bound \(13/60\) from these three values alone.
+
+\key{Eventual estimates.} Following \texttt{@0thomas} \cite{S}, divide the unit square into \(Q^2\) equal boxes and
+use the fractional parts of \((j/\sqrt8,j/\sqrt{27})\) for \(0\le j\le Q^2\).
+Two points in one box give \(1\le q\le Q^2\) and integers \(p_d\) with
+\(|q/\sqrt d-p_d|<1/Q\le q^{-1/2}\) for \(d=8,27\). Irrationality forces
+unbounded \(q\). The powerful numbers \(q^2,8p_8^2,27p_{27}^2\) are eventually
+positive and have different square classes. The estimate
+\[
+       |dp_d^2-q^2|\le 2\sqrt{dq}+d/q
+\]
+gives span \(O(\sqrt q)\), while the least term is asymptotic to \(q^2\).
+Thus no eventual exponent above \(1/4\) is possible.
+\input{equivalence.tex}
+
+\newpage
+\pgt{Scope, verification and sources}
+\section{Which question this addresses}
+The assertion concerns the span of three powerful numbers. Infinitely many powerful
+\emph{pairs} have gap one, as the positive solutions to
+\(u^2-8v^2=1\) show. For three \emph{consecutive integers}, the bound proved
+here only implies that a powerful triple \(n,n+1,n+2\) starts below
+\(2^{1/c}\). Eliminating every such triple is a separate problem \cite{G}.
+
+The \href{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/364.lean}{Formal Conjectures target}
+uses \texttt{Nat.nth} with the predicate \texttt{Nat.Powerful}.
+Its finite prime-factor convention prepends 0 to the positive enumeration.
+The inequality at index zero holds for \(c>0\), and all positive indices are
+unchanged. The subtraction is over the real casts of the two endpoints.
+
+\section{Verification boundary}
+The companion Lean project uses the exact definition bodies from Formal
+Conjectures with the Lean and Mathlib versions pinned by the OpenAI library.
+Both the direct proof and the moving-quartic proof use OpenAI's
+\texttt{uniformFormsBound} theorem. The second proof checks the indicated
+integral specialization. It does not verify the full manuscript statement
+for arbitrary binary forms over number fields.
+
+\input{verification.tex}
+
+Public reductions and examples on Left to Solve predate this note. In
+particular, \href{https://github.com/lefttosolve2/open-math-agents/pull/8658}{\texttt{@Alewawa}}
+used differences of square roots, and
+\href{https://github.com/lefttosolve2/open-math-agents/pull/163947}{\texttt{@0thomas}}
+isolated the need for polynomial control away from finitely many gap ratios.
+The proof on pages 1--2 derives the needed control from \cite{L} and treats
+the remaining ratios directly. No priority claim is made.
+
+\begingroup
+\small
+\setlength{\parskip}{2pt}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{E} P. Erd\H os, \href{https://users.renyi.hu/\string~p_erdos/1976-39.pdf\#page=7}{\emph{Problems and results on number theoretic properties of consecutive integers and related questions}}, Congr. Numer. XVI (1976), 25--44, p.~31.
+\bibitem{L} OpenAI, \href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{\emph{Math}}, revision \texttt{0a7d702b}, 12 December 2026.
+\lfurl{Bounds}{\texttt{LinearForms/Bounds.lean}}, lines 23--25,
+\lfurl{UniformBound}{\texttt{UniformBound.lean}}, lines 40--66, and
+\lfurl{LocalLoss}{\texttt{LocalLoss.lean}}, lines 17--31.
+\bibitem{B} OpenAI, \href{\repo/preprints/The-abc-conjecture-December-11-2026/paper.pdf}{\emph{The abc conjecture}}, 11 December 2026, Theorem B, p.~2, caveat p.~4, proof in \S\S14--16, pp.~60--74.
+\bibitem{S} \href{https://lefttosolve.com/p/Erdos364.erdos_364.variants.strong}{\emph{Left to Solve}, Erd\H os 364 strong}, public discussion and reductions, including \texttt{@0thomas} and \texttt{@lastguru-net}, November--December 2026.
+\bibitem{G} P. Erd\H os and R. L. Graham, \href{https://mathweb.ucsd.edu/\string~ronspubs/80_11_number_theory.pdf\#page=64}{\emph{Old and new problems and results in combinatorial number theory}}, Monogr. Enseign. Math. 28 (1980), p.~68, following (3).
+\end{thebibliography}
+\endgroup
+\end{document}

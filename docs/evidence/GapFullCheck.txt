@@ -1,0 +1,16 @@
+'Gap364.full_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Gap364.full_check : (Reference364.FormalTarget ∧
+    Reference364.PositiveTriples ∧
+      Gap364.PositiveStrong ∧ Gap364.SimpleBound ∧ Gap364.ExponentCeiling ∧ Gap364.FiniteConsecutive) ∧
+  (∃ c, ∃ (_ : c > 0), ∀ (n a b : ℕ), 0 < a → a < b → n.Powerful → (n + a).Powerful → (n + b).Powerful → ↑n ^ c < ↑b) ∧
+    Gap364.Moving.MovingQuartic ∧
+      Gap364.Quartic.Input ∧
+        Reference364.FormalTarget ∧
+          Gap364.Degree.Affine Gap364.Degree.D ∧
+            0 < Gap364.Degree.power Gap364.Degree.D ∧ Gap364.Degree.EventuallyAt Gap364.Degree.D :=
+⟨Gap364.certified,
+  ⟨Gap364.all_powerful_triples,
+    ⟨Gap364.Moving.moving_quartic,
+      ⟨Gap364.Moving.quartic_input,
+        ⟨Gap364.Moving.strong,
+          ⟨Gap364.Degree.affine, ⟨Gap364.Degree.power_pos Gap364.Degree.D, Gap364.Degree.eventual⟩⟩⟩⟩⟩⟩⟩

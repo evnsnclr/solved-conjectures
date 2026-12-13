@@ -1,0 +1,4 @@
+* -text
+lean/OAI/** linguist-vendored=true
+lean/OneFile.lean linguist-generated=true
+*.pdf binary

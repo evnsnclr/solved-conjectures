@@ -1,0 +1,46 @@
+theorem Erdos364.erdos_364.variants.strong :
+  Exists
+    (fun (c : Real) =>
+    Exists
+      (fun (_h : GT.gt c (OfNat.ofNat 0)) =>
+      forall (k : Nat),
+      GT.gt
+        (HSub.hSub (Nat.cast (Nat.nth Nat.Powerful (HAdd.hAdd k (OfNat.ofNat 2)))) (Nat.cast (Nat.nth Nat.Powerful k)))
+        (HPow.hPow (Nat.cast (Nat.nth Nat.Powerful k)) c))) :=
+  _
+
+theorem OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound :
+  OAI.NumberTheory.Vojta.Unbounded.LinearForms.UniformFormsBound
+    OAI.NumberTheory.Vojta.Unbounded.LinearForms.JetCount.exceptionalDegree :=
+  _
+
+theorem Gap364.log_bound : Gap364.LogBound := _
+
+theorem Gap364.apply_forms :
+  forall {deg : Nat → Nat → Nat → Nat},
+  OAI.NumberTheory.Vojta.Unbounded.LinearForms.UniformFormsBound deg → Gap364.LogBound :=
+  _
+
+theorem Gap364.finish (h : Gap364.LogBound) :
+  Exists
+    (fun (c : Real) =>
+    Exists
+      (fun (_h : GT.gt c (OfNat.ofNat 0)) =>
+      forall (k : Nat),
+      GT.gt
+        (HSub.hSub (Nat.cast (Nat.nth Nat.Powerful (HAdd.hAdd k (OfNat.ofNat 2)))) (Nat.cast (Nat.nth Nat.Powerful k)))
+        (HPow.hPow (Nat.cast (Nat.nth Nat.Powerful k)) c))) :=
+  _
+
+def Nat.Full (n a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  forall (p : Nat),
+  Membership.mem (Nat.primeFactors a._@._internal._hyg.0) p → Dvd.dvd (HPow.hPow p n) a._@._internal._hyg.0
+
+def Nat.Powerful : Nat → Sort 0 := Nat.Full (OfNat.ofNat 2)
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

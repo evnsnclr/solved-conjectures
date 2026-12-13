@@ -1,0 +1,29 @@
+{
+  "start": "2026-12-13T01:22:42+00:00",
+  "checker_binary_sha256": "decd703e469d6f137436fb299724ea64ae45808523bbd64d3dbe3b63893f19ed",
+  "zstd_binary_sha256": "d36baef4919b567feff3973ef2edc07e0373b8015495f0248b80e3646d383cee",
+  "proof_sha256": "1e397915b8ca753e7010032241d408105348cb75fb544bd96bc3381855b6f167",
+  "config_sha256": "11420092efcf26e435c3c4555734a5f8cc37c6dbc4529eeef357d5188a0da3cf",
+  "sha256sums": "1e8d086f6e07f41ce26b6781303576c36d06fd11f61864bde4a2d2d15436577f",
+  "checker_exit": 0,
+  "unzip_exit": 0,
+  "kernel_end": "2026-12-13T01:27:02+00:00",
+  "finish": "2026-12-13T01:30:00+00:00",
+  "checked": 104424,
+  "target": "Erdos364.erdos_364.variants.strong",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "type_sha256": "360b36d2449daf013843153ea90b8e259c3a538a751daa79de2d252fda804566",
+  "common_declarations": 17226,
+  "controls": {
+    "Erdos364.expected": "360b36d2449daf013843153ea90b8e259c3a538a751daa79de2d252fda804566",
+    "Erdos364.one_step_control": "fd9fe7ab24561a1747310541ebe99e72b0d748110bd839e3788758b705bca755",
+    "Erdos364.nonstrict_control": "e37289b93c9c560e35f91ef3345c26a5c17e2ec82c3b6c1694a342cfd6dea396"
+  },
+  "kernel_log_sha256": "6e4b49ee97a90581a271b4cb1abdf9c2080147e635e646195c0fa5984054e2d2",
+  "printed_sha256": "4d843e74d49f4f743157a6d18454aba08b748855645610190671494d6758be8c",
+  "verdict": "PASS"
+}

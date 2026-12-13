@@ -1,0 +1,9 @@
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gap364.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap364.all_powerful_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.erdos_364.variants.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Erdos364.erdos_364.variants.strong : ∃ c,
+  ∃ (_ : c > 0), ∀ (k : ℕ), ↑(nth Powerful (k + 2)) - ↑(nth Powerful k) > ↑(nth Powerful k) ^ c :=
+Gap364.finish Gap364.log_bound

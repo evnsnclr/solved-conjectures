@@ -1,0 +1,8 @@
+Lean4Lean empty environment, target Erdos364.erdos_364.variants.strong from GapStrong
+GapStrong:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 3928
+GapStrong:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 4065
+GapStrong:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.embedding_valueGroupOrderIso: lean4lean took 3308
+required theorem found OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound
+required theorem found Gap364.apply_forms
+axioms [Quot.sound, propext, Classical.choice]
+PASS 101023 declarations added by Lean4Lean with identical target type and body
