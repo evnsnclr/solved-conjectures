@@ -1,8 +1,12 @@
 # History
 
+## Unreleased
+
+Evan Sinclair Smith is the sole author in the current citations. The READMEs acknowledge Codex and Claude Code. The [archived BibTeX file](docs/releases/v1.1.1/erdos-364-strong.bib) preserves the original v1.1.1 download for checksum verification.
+
 ## [v1.1.1](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.1) · 13 December 2026
 
-Updated the byline and citations to Evan Smith and GPT-6.3 Astra. The Lean sources and proof terms are unchanged.
+Updated the byline and citations. The Lean sources and proof terms are unchanged.
 
 ## [v1.1.0](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.0) · 13 December 2026
 

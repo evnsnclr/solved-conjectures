@@ -33,6 +33,6 @@ A. Granville, [*ABC allows us to count squarefrees*](https://dms.umontreal.ca/~a
 
 ## Attribution and review
 
-The solution is credited to Evan Smith and GPT-6.3 Astra. Smith chose the problem, directed the research and supplied the AI byline. Proof development, formalization and checks ran in Codex. The verification record identifies the mathematics and toolchains. It does not independently identify the model version. The review was internal. We make no claim of priority or external peer review.
+The solution is credited to Evan Sinclair Smith. Smith chose the problem and directed the research. Proof development, formalization and checks ran in Codex. The verification record identifies the mathematics and toolchains. It does not independently identify the model version. The review was internal. We make no claim of priority or external peer review.
 
 The collection follows the example of [Cinna Davis’s solved-conjectures repository](https://github.com/1337isnot1337/solved-conjectures). See [NOTICE](../NOTICE) for the source and licensing information.

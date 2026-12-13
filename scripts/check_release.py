@@ -61,7 +61,13 @@ def main():
     require(set(files) == {"erdos-364-strong.bib", "erdos-364-strong-proof.tar.gz",
                            "erdos-364-certificate.tar"}, "release inventory")
     require(files["erdos-364-strong-proof.tar.gz"] == spec["sources_sha256"], "source archive")
-    require(files["erdos-364-strong.bib"] == sha(ROOT / "results/erdos-364-strong/CITATION.bib"), "result citation")
+    archived = ROOT / "docs/releases/v1.1.1/erdos-364-strong.bib"
+    require(files["erdos-364-strong.bib"] == sha(archived), "v1.1.1 citation")
+    result = ROOT / "results/erdos-364-strong"
+    for directory in (ROOT, result):
+        citation = (directory / "CITATION.bib").read_text()
+        require("```bibtex\n" + citation + "```" in (directory / "README.md").read_text(),
+                f"embedded citation in {directory.name}")
     if args.assets:
         for name, digest in {**files, "SHA256SUMS": sha(sums)}.items():
             require(sha(args.assets / name) == digest, name)

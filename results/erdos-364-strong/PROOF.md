@@ -2,7 +2,7 @@
 
 [Erdős 364, strong variant](README.md) · [Lean theorem](../../lean/GapStrong.lean) · [Verification](../../docs/verification.md) · [Sources and credit](../../docs/sources.md)
 
-By [Evan Smith](https://github.com/evnsnclr) and GPT-6.3 Astra · [BibTeX](CITATION.bib)
+By [Evan Sinclair Smith](https://github.com/evnsnclr) ([ORCID](https://orcid.org/0009-0007-9097-275X)) · [BibTeX](CITATION.bib)
 
 We use a theorem of OpenAI on systems of linear forms, specialized to the rational numbers. The central issue is to handle its exceptional set uniformly in two moving gaps.
 
