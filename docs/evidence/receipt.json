@@ -1,14 +1,14 @@
 {
-  "start": "2026-12-13T01:22:42+00:00",
+  "start": "2026-12-13T02:17:00+00:00",
   "checker_binary_sha256": "decd703e469d6f137436fb299724ea64ae45808523bbd64d3dbe3b63893f19ed",
   "zstd_binary_sha256": "d36baef4919b567feff3973ef2edc07e0373b8015495f0248b80e3646d383cee",
   "proof_sha256": "1e397915b8ca753e7010032241d408105348cb75fb544bd96bc3381855b6f167",
   "config_sha256": "11420092efcf26e435c3c4555734a5f8cc37c6dbc4529eeef357d5188a0da3cf",
-  "sha256sums": "1e8d086f6e07f41ce26b6781303576c36d06fd11f61864bde4a2d2d15436577f",
+  "sha256sums": "ee7fe7974ebb06cac07714027159c88553110b0cea29912481da6b05c4abc4f5",
   "checker_exit": 0,
   "unzip_exit": 0,
-  "kernel_end": "2026-12-13T01:27:02+00:00",
-  "finish": "2026-12-13T01:30:00+00:00",
+  "kernel_end": "2026-12-13T02:19:10+00:00",
+  "finish": "2026-12-13T02:21:58+00:00",
   "checked": 104424,
   "target": "Erdos364.erdos_364.variants.strong",
   "axioms": [

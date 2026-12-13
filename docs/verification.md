@@ -1,4 +1,4 @@
-# Reproducing the proof
+# Erdős 364 · Reproducing the proof
 
 The exact target is [`Erdos364.erdos_364.variants.strong`](../lean/GapStrong.lean#L23-L29). Two complementary checks are available. The offline certificate checks the exported proof of this theorem and compares its type to a reference. The Lean build elaborates the sources and includes the additional results. See [the recorded checks](../results/erdos-364-strong/REVIEW.md) for evidence and limitations.
 
@@ -8,18 +8,18 @@ From the root of the Git checkout, run `python3 -IB scripts/check_release.py` wi
 
 ## Offline proof check
 
-The [v1.0.0 release](https://github.com/evnsnclr/erdos-364-strong/releases/tag/v1.0.0) includes an approximately 178 MB tar file. Its [checksum](SHA256SUMS) covers the complete archive. On a 64-bit Unix-like system, have Python 3.11 or newer, Rust, Cargo, a linker, tar and Zstandard available. The recorded check used Apple Silicon macOS with Rust and Cargo 1.94.0. Allow several GB of memory. Other platforms have not been tested here.
+The [v1.1.0 release](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.0) includes an approximately 178 MB tar file. Its [checksum](SHA256SUMS) covers the complete archive. On a 64-bit Unix-like system, have Python 3.11 or newer, Rust, Cargo, a linker, tar and Zstandard available. The recorded check used Apple Silicon macOS with Rust and Cargo 1.94.0. Allow several GB of memory. Other platforms have not been tested here.
 
 From a fresh directory, download the certificate or run the commands below. The checksum check uses `shasum`. On Linux, `sha256sum -c -` also works.
 
 ```sh
-curl -fLO https://github.com/evnsnclr/erdos-364-strong/releases/download/v1.0.0/erdos-364-certificate.tar
-echo "6cf41af0fb5b4ebd74cf392ef9915330c87f50011ffe77355d4d0b35c84caf51  erdos-364-certificate.tar" | shasum -a 256 -c -
+curl -fLO https://github.com/evnsnclr/solved-conjectures/releases/download/v1.1.0/erdos-364-certificate.tar
+echo "c669b859ca66c95a10c516d6b8ecba6be4e399b95cc10ae6bdee55548d31da7d  erdos-364-certificate.tar" | shasum -a 256 -c -
 tar -xf erdos-364-certificate.tar
 cd erdos-364-certificate
 ```
 
-Everything below works offline with those local tools. The archive supplies source for the checker, all 28 packages locked by Cargo, proof terms, literal comparison data, the note and a separate Lean source archive. There is no prebuilt checker or dependency on a Lean installation.
+Everything below works offline with those local tools. The archive supplies source for the checker, all 28 packages locked by Cargo, proof terms, literal comparison data, the BibTeX entry and a separate Lean source archive. There is no prebuilt checker or dependency on a Lean installation.
 
 ```sh
 python3 -IB verify.py --hash-only
@@ -35,7 +35,7 @@ Use fresh output directories on repeats. Only the final command type-checks the 
 
 ## Lean source build
 
-Use the [lean directory](../lean/) of a checkout or unpack the [source asset](https://github.com/evnsnclr/erdos-364-strong/releases/download/v1.0.0/erdos-364-strong-proof.tar.gz) and work inside `erdos-364-strong-proof`. Start in the directory containing `run.py`. The first step uses only Python.
+Use the [lean directory](../lean/) of a checkout or unpack the [source asset](https://github.com/evnsnclr/solved-conjectures/releases/download/v1.1.0/erdos-364-strong-proof.tar.gz) and work inside `erdos-364-strong-proof`. Start in the directory containing `run.py`. The first step uses only Python.
 
 ```sh
 python3 -IB run.py --verify-only
@@ -95,7 +95,3 @@ cp ../scripts/Literal.lean .literal/
 ```
 
 The [export metadata](../scripts/spec.json) identifies the reference and proof streams. Compression versions and build environments may change bytes. A difference warrants investigation before attributing the recorded verdict to a new file. The project’s Rust check verifies the exact named data. As with any kernel replay, trust in the foundations, implementation, arithmetic primitives, exporter, input identification, local machine and toolchain remains necessary.
-
-## Paper
-
-From the [result directory](../results/erdos-364-strong/), run `latexmk -pdf -halt-on-error PowerfulGaps.tex` with a TeX installation including `newpx`. The PDF is explanatory material. The kernel checks the Lean formalization.

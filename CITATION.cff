@@ -1,23 +1,19 @@
 cff-version: 1.2.0
-message: "Please cite the result, the original question by Erdős and the OpenAI linear forms theorem. See docs/sources.md for contributions and acknowledgments."
+message: "Use this citation for the collection. Each result has its own BibTeX entry in the results directory."
 type: software
-title: "Erdős 364 strong: A power gap across three powerful numbers"
+title: "Solved Conjectures"
 authors:
   - family-names: Smith
     given-names: Evan
     website: "https://github.com/evnsnclr"
-repository-code: "https://github.com/evnsnclr/erdos-364-strong"
-url: "https://github.com/evnsnclr/erdos-364-strong/releases/tag/v1.0.0"
-version: "1.0.0"
+  - name: "OpenAI Codex"
+repository-code: "https://github.com/evnsnclr/solved-conjectures"
+url: "https://github.com/evnsnclr/solved-conjectures"
+version: "1.1.0"
 date-released: 2026-12-13
+abstract: "A collection of mathematical proofs by Evan Smith and OpenAI Codex. Individual entries include sources, credits and verification records."
 keywords:
-  - powerful numbers
-  - Diophantine inequalities
+  - mathematics
+  - number theory
   - Lean 4
   - formal verification
-  - number theory
-abstract: >-
-  An unrefereed proof, Lean formalization and offline proof certificate for the
-  polynomial two-step gap conjecture for powerful numbers. Evan Smith directed
-  the project. OpenAI Codex developed the argument, formalization, documentation
-  and verification code. The proof uses OpenAI's uniform linear forms theorem.

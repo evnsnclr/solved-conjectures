@@ -1,4 +1,4 @@
-# Sources and credit
+# Erdős 364 · Sources and credit
 
 ## The exact question
 
@@ -19,7 +19,7 @@ The direct proof and the moving-quartic argument both use OpenAI's formal librar
 | Place normalization and product formula | [NF.lean, lines 28–40](../lean/OAI/NumberTheory/Transcendence/Arith/Gauge/NF.lean#L28-L40) and [NFLaws.lean, line 61](../lean/OAI/NumberTheory/Transcendence/Arith/Gauge/NFLaws.lean#L61) |
 | Projective radical, finite support and field term | [ProjectiveRadical.lean](../lean/OAI/NumberTheory/Vojta/Unbounded/ProjectiveRadical.lean#L11-L21), [RadicalProperties.lean](../lean/OAI/NumberTheory/Vojta/Unbounded/RadicalProperties.lean#L69-L100) and [FieldTerms.lean](../lean/OAI/NumberTheory/Vojta/Unbounded/FieldTerms.lean#L13-L16) |
 
-The implementation includes the proof of this input through the Witt-polynomial bound, probe-plan savings and finite obstruction. The [source inventory](../lean/closure.json) records Git blobs and SHA-256 digests for its 646 OpenAI imports. The printed [*The abc conjecture*](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf), Theorem B, p. 2, discusses moving forms more generally. Page 3 of [our note](../results/erdos-364-strong/PowerfulGaps.pdf) derives the required split integral family directly from the Lean input with a constant uniform in both shifts. The full manuscript is outside the verification scope.
+The implementation includes the proof of this input through the Witt-polynomial bound, probe-plan savings and finite obstruction. The [source inventory](../lean/closure.json) records Git blobs and SHA-256 digests for its 646 OpenAI imports. The printed [*The abc conjecture*](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf), Theorem B, p. 2, discusses moving forms more generally. The [moving quartic argument](../results/erdos-364-strong/ESTIMATES.md#a-second-proof-using-a-moving-quartic) derives the split integral case directly from the Lean input with a constant uniform in both shifts. The full manuscript is outside the verification scope.
 
 ## Earlier bounds and contributions
 
@@ -29,10 +29,10 @@ A. Granville, [*ABC allows us to count squarefrees*](https://dms.umontreal.ca/~a
 
 * [@0thomas, PR 163947](https://github.com/lefttosolve2/open-math-agents/pull/163947) isolated the approach through polynomial control away from finitely many rational gap ratios. The proof here obtains the control and handles all remaining ratios using the two applications of the linear forms theorem.
 * [@Alewawa, PR 8658](https://github.com/lefttosolve2/open-math-agents/pull/8658) used differences of square roots. Other reductions include [@dk8827](https://github.com/lefttosolve2/open-math-agents/pull/4717), [@wispiANt](https://github.com/lefttosolve2/open-math-agents/pull/41186) and [@mucoucah](https://github.com/lefttosolve2/open-math-agents/pull/105643). Their proof terms are not imported.
-* The public notes record the eventual-to-global observation of @aptimass, the span-242 example reported by @0thomas and @lastguru-net, and @0thomas’s simple-prime equivalence and simultaneous approximation construction on 12 December 2026. See [GapSimple](../lean/GapSimple.lean), [GapWitness](../lean/GapWitness.lean) and p. 4 of the note for the respective uses.
+* The public notes record the eventual-to-global observation of @aptimass, the span-242 example reported by @0thomas and @lastguru-net, and @0thomas’s simple-prime equivalence and simultaneous approximation construction on 12 December 2026. See [GapSimple](../lean/GapSimple.lean), [GapWitness](../lean/GapWitness.lean) and [the public discussion](https://lefttosolve.com/p/Erdos364.erdos_364.variants.strong) for the respective arguments.
 
 ## Attribution and review
 
-Evan Smith selected the question, directed the project and authorized this release. OpenAI Codex carried out the proof search, formalization, computational checks and drafting. Ten AI agents worked on separate assignments, including an adversarial assessment. Those reviews were internal. OpenAI is responsible for the deep linear forms theorem. This repository makes no claim to an independent proof of the underlying general theorem, to historical priority or to external peer review.
+Evan Smith and OpenAI Codex solved the strong variant of Erdős 364 using OpenAI’s linear forms theorem. Smith chose the problem and directed the research. Codex, an AI system, developed the proof and Lean formalization and ran the checks. The review was internal. We make no claim of priority or external peer review.
 
-The organization of the proof, status table and verification notes was inspired by [Cinna Davis’s solved-conjectures repository](https://github.com/1337isnot1337/solved-conjectures). See [NOTICE](../NOTICE) for the source and licensing information.
+The collection follows the example of [Cinna Davis’s solved-conjectures repository](https://github.com/1337isnot1337/solved-conjectures). See [NOTICE](../NOTICE) for the source and licensing information.

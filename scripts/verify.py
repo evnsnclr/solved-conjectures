@@ -27,7 +27,7 @@ for line in (here/'SHA256SUMS').read_text().splitlines():
     require(name==path.name and name not in manifest and not path.is_symlink() and sha(path)==h,name)
     manifest[name]=h
 required={'README.md','build_checker.py','crates.tar','terms.py','verify.py','Literal.lean','literal.ndjson.zst','proof.ndjson.zst',
-         'spec.json','config.json','PowerfulGaps.pdf','erdos-364-strong-proof.tar.gz','nanoda_lib.tar.gz',
+         'spec.json','config.json','erdos-364-strong.bib','erdos-364-strong-proof.tar.gz','nanoda_lib.tar.gz',
          'LICENSE-FormalConjectures','LICENSE-OpenAI-Lean','LICENSE-Mathlib','NOTICE.txt'}
 require(set(manifest)==required,'unexpected or missing files')
 spec=load(here/'spec.json')

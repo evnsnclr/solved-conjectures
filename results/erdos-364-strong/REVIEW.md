@@ -1,8 +1,8 @@
-# Review and scope
+# Verification of Erdős 364, strong variant
 
-[Proof](README.md) · [PDF](PowerfulGaps.pdf) · [Build and replay](../../docs/verification.md) · [Provenance](../../docs/sources.md)
+[Statement](README.md) · [Proof](PROOF.md) · [Build and replay](../../docs/verification.md) · [Provenance](../../docs/sources.md)
 
-**Verdict.** The local proof checks establish the strict all-index polynomial statement in the indicated Lean environment. The arithmetic theorem used in the application occurs with its own proof. The result remains unrefereed. The research and review roles were AI-assisted and share tools and foundations. Agreement between reviewers is not a correctness test.
+Lean checked the strict inequality for every index, including the proof of the underlying linear forms theorem. The project’s mathematical reviews were internal and AI-assisted. The result has not been peer reviewed.
 
 ## What the theorem says
 
@@ -20,7 +20,7 @@ A triple of consecutive integers would have span two, so the result gives a fini
 | Wrong direction for the finite-place choice | Choose a first entry of largest valuation. The product of the other two divides the product of differences locally at this prime. Equivalently the total product divides the least common multiple times the product of differences. |
 | A bounded error or a finite exceptional prefix spoils the strict claim | The logarithm of any span is at least $\log 2$. A finite maximum absorbs the constants. Taking the reciprocal of one plus that maximum gives strictness at every index. |
 
-The moving-quartic proof in [MovingClosed](../../lean/MovingClosed.lean) uses the same arithmetic theorem. Its constant is uniform in $n,a,b$ at each fixed positive loss. It covers the split integral family on page 3 of the paper. The extra estimates on a zero-loss obstruction and the upper construction by simultaneous approximation are written arguments in the PDF. They are outside the formal claims of this release.
+The moving-quartic proof in [MovingClosed](../../lean/MovingClosed.lean) uses the same arithmetic theorem. Its constant is uniform in $n,a,b$ at each fixed positive loss. See [the estimates](ESTIMATES.md) for the precise family, the threshold for a specified exponent and an upper bound on any exponent that works at every index.
 
 ## Proof-term checks
 
@@ -39,4 +39,4 @@ The Lean and Lean4Lean excerpts come from the modular proof during development. 
 
 The single-file proof has a consolidated import list. The modular proof and single-file proof have distinct dependency packaging. A development comparison of the indexed proof graphs matched the names and kinds of all 104,424 declarations after accounting for 45 module-private names. The remaining proof-syntax differences were 18 binder hints and four choices between definitionally equal proofs of the ordered-ring instance on the naturals. Neither the Rust checker nor the literal target comparison uses any name substitution.
 
-The checker receipt covers the indexed theorem in the single-file build. Additional positive-integer and moving-form theorems are included in the modular build. No claim is made here to have verified all the companion manuscripts, certified the correctness of the checkers themselves, or established priority. Trust assumptions include the formal foundations, implementations, translation to the export format, correspondence of the statement and local toolchains.
+The checker receipt covers the indexed theorem in the single-file build. Additional positive-integer and moving-form theorems are included in the modular build. These checks do not establish historical priority or certify the implementations of the checkers. Trust assumptions include the formal foundations, implementations, translation to the export format, correspondence of the statement and local toolchains.

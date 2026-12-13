@@ -24,7 +24,7 @@ def require(test, message):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--assets", type=Path, help="directory with all four v1.0.0 files")
+    parser.add_argument("--assets", type=Path, help="directory with all four v1.1.0 files")
     args = parser.parse_args()
     subprocess.run([sys.executable, "-IB", str(LEAN / "run.py"), "--verify-only"], check=True)
     spec = json.loads((ROOT / "scripts/spec.json").read_text())
@@ -58,10 +58,10 @@ def main():
     sums = ROOT / "docs/SHA256SUMS"
     files = {name: digest for digest, name in
              (line.split("  ", 1) for line in sums.read_text().splitlines())}
-    require(set(files) == {"PowerfulGaps.pdf", "erdos-364-strong-proof.tar.gz",
+    require(set(files) == {"erdos-364-strong.bib", "erdos-364-strong-proof.tar.gz",
                            "erdos-364-certificate.tar"}, "release inventory")
     require(files["erdos-364-strong-proof.tar.gz"] == spec["sources_sha256"], "source archive")
-    require(files["PowerfulGaps.pdf"] == sha(ROOT / "results/erdos-364-strong/PowerfulGaps.pdf"), "paper")
+    require(files["erdos-364-strong.bib"] == sha(ROOT / "results/erdos-364-strong/CITATION.bib"), "result citation")
     if args.assets:
         for name, digest in {**files, "SHA256SUMS": sha(sums)}.items():
             require(sha(args.assets / name) == digest, name)
