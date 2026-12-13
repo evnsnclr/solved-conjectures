@@ -1,9 +1,10 @@
 Erdős 364 strong · A power gap across three powerful numbers
 
+Proof credit: Evan Smith and GPT-6.3 Astra
 Project direction and publication by Evan Smith, https://github.com/evnsnclr
-Proof development, formalization, code, drafting and internal review with
-OpenAI Codex. The mathematical input and earlier contributions below are
-separate. This is an unrefereed research release with no priority claim.
+AI-assisted proof development and verification in Codex. See docs/sources.md
+for the attribution and scope of the checks. This is an unrefereed research
+release with no priority claim.
 
 OpenAI's Lean library
 The directory lean/OAI contains 646 unmodified files from the Lean tree of

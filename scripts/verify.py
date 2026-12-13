@@ -35,7 +35,7 @@ proof=here/'proof.ndjson.zst'
 require(spec['theorem']==target and spec['type_sha256']==correct and spec['archive_sha256']==manifest[proof.name],'proof identity')
 require(manifest['literal.ndjson.zst']=='2a5a452efda9a30f981df607216aabb43063cc257d3c28e52389d405abe33d62','reference identity')
 require(manifest['nanoda_lib.tar.gz']=='beaea6ee34af53036ac46e87fd8cb1d8040cce8520ff1a958a85e5b09d94391b','checker source')
-require(manifest['erdos-364-strong-proof.tar.gz']=='29fc8753c42768b99112c0559e7de22e40f7181e12560ac7ed86d1606991f6e9','Lean source archive')
+require(manifest['erdos-364-strong-proof.tar.gz']=='279b0d3a123e46ce7d843c135a8b841fa76cb0f409ed34e1cff53f4e11a83b37','Lean source archive')
 config=load(here/'config.json')
 require(config['use_stdin'] is True and config['pp_output_path']=='printed.txt' and
         config['unsafe_permit_all_axioms'] is False and config['unpermitted_axiom_hard_error'] is True and

@@ -1,6 +1,6 @@
 # Erdős 364 · Gaps between powerful numbers
 
-**Solved by [Evan Smith](https://github.com/evnsnclr) and OpenAI Codex.**
+**Solved by [Evan Smith](https://github.com/evnsnclr) and GPT-6.3 Astra.**
 
 [Proof](PROOF.md) · [Lean 4](../../lean/GapStrong.lean#L25-L28) · [Verification](REVIEW.md) · [Sources](../../docs/sources.md) · [BibTeX](CITATION.bib)
 
@@ -36,11 +36,11 @@ Our proof uses [OpenAI’s linear forms theorem](../../docs/sources.md#the-arith
 
 ```bibtex
 @misc{smith2026erdos364,
-  author       = {Evan Smith and {OpenAI Codex}},
+  author       = {Evan Smith and {GPT-6.3 Astra}},
   title        = {A polynomial lower bound for the span of three powerful numbers},
   year         = {2026},
-  howpublished = {Solved Conjectures, version 1.1.0},
-  url          = {https://github.com/evnsnclr/solved-conjectures/tree/v1.1.0/results/erdos-364-strong},
+  howpublished = {Solved Conjectures, version 1.1.1},
+  url          = {https://github.com/evnsnclr/solved-conjectures/tree/v1.1.1/results/erdos-364-strong},
   note         = {{Erd{\H{o}}s} 364, strong variant. Proof and {Lean} formalization}
 }
 ```

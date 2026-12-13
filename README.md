@@ -1,6 +1,6 @@
 # Solved Conjectures
 
-Mathematical proofs and Lean 4 formalizations by [Evan Smith](https://github.com/evnsnclr) and OpenAI Codex.
+Mathematical proofs and Lean 4 formalizations by [Evan Smith](https://github.com/evnsnclr) and GPT-6.3 Astra.
 
 ## Results
 
@@ -14,7 +14,7 @@ Use the BibTeX link in the table to cite a specific proof. The entry below cites
 
 ```bibtex
 @misc{smith2026solvedconjectures,
-  author       = {Evan Smith and {OpenAI Codex}},
+  author       = {Evan Smith and {GPT-6.3 Astra}},
   title        = {Solved Conjectures},
   year         = {2026},
   howpublished = {GitHub repository},

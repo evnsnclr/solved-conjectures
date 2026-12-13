@@ -24,7 +24,7 @@ def require(test, message):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--assets", type=Path, help="directory with all four v1.1.0 files")
+    parser.add_argument("--assets", type=Path, help="directory with all four v1.1.1 files")
     args = parser.parse_args()
     subprocess.run([sys.executable, "-IB", str(LEAN / "run.py"), "--verify-only"], check=True)
     spec = json.loads((ROOT / "scripts/spec.json").read_text())

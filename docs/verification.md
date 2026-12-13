@@ -8,13 +8,13 @@ From the root of the Git checkout, run `python3 -IB scripts/check_release.py` wi
 
 ## Offline proof check
 
-The [v1.1.0 release](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.0) includes an approximately 178 MB tar file. Its [checksum](SHA256SUMS) covers the complete archive. On a 64-bit Unix-like system, have Python 3.11 or newer, Rust, Cargo, a linker, tar and Zstandard available. The recorded check used Apple Silicon macOS with Rust and Cargo 1.94.0. Allow several GB of memory. Other platforms have not been tested here.
+The [v1.1.1 release](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.1) includes an approximately 178 MB tar file. Its [checksum](SHA256SUMS) covers the complete archive. On a 64-bit Unix-like system, have Python 3.11 or newer, Rust, Cargo, a linker, tar and Zstandard available. The recorded check used Apple Silicon macOS with Rust and Cargo 1.94.0. Allow several GB of memory. Other platforms have not been tested here.
 
 From a fresh directory, download the certificate or run the commands below. The checksum check uses `shasum`. On Linux, `sha256sum -c -` also works.
 
 ```sh
-curl -fLO https://github.com/evnsnclr/solved-conjectures/releases/download/v1.1.0/erdos-364-certificate.tar
-echo "c669b859ca66c95a10c516d6b8ecba6be4e399b95cc10ae6bdee55548d31da7d  erdos-364-certificate.tar" | shasum -a 256 -c -
+curl -fLO https://github.com/evnsnclr/solved-conjectures/releases/download/v1.1.1/erdos-364-certificate.tar
+echo "38d1906b6669188e64bd495183a335cbe99e781de858b80d60ccc8f149da7a81  erdos-364-certificate.tar" | shasum -a 256 -c -
 tar -xf erdos-364-certificate.tar
 cd erdos-364-certificate
 ```
@@ -35,7 +35,7 @@ Use fresh output directories on repeats. Only the final command type-checks the 
 
 ## Lean source build
 
-Use the [lean directory](../lean/) of a checkout or unpack the [source asset](https://github.com/evnsnclr/solved-conjectures/releases/download/v1.1.0/erdos-364-strong-proof.tar.gz) and work inside `erdos-364-strong-proof`. Start in the directory containing `run.py`. The first step uses only Python.
+Use the [lean directory](../lean/) of a checkout or unpack the [source asset](https://github.com/evnsnclr/solved-conjectures/releases/download/v1.1.1/erdos-364-strong-proof.tar.gz) and work inside `erdos-364-strong-proof`. Start in the directory containing `run.py`. The first step uses only Python.
 
 ```sh
 python3 -IB run.py --verify-only

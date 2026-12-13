@@ -6,12 +6,12 @@ authors:
   - family-names: Smith
     given-names: Evan
     website: "https://github.com/evnsnclr"
-  - name: "OpenAI Codex"
+  - name: "GPT-6.3 Astra"
 repository-code: "https://github.com/evnsnclr/solved-conjectures"
 url: "https://github.com/evnsnclr/solved-conjectures"
-version: "1.1.0"
+version: "1.1.1"
 date-released: 2026-12-13
-abstract: "A collection of mathematical proofs by Evan Smith and OpenAI Codex. Individual entries include sources, credits and verification records."
+abstract: "A collection of mathematical proofs by Evan Smith and GPT-6.3 Astra. Individual entries include sources, credits and verification records."
 keywords:
   - mathematics
   - number theory
