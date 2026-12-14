@@ -1,6 +1,11 @@
 Solved Conjectures
 Collection maintained by Evan Sinclair Smith, https://github.com/evnsnclr
 
+Szpiro’s discriminant inequality over the rationals
+See results/szpiro/NOTICE for the Hindry–Oesterlé implication, OpenAI’s
+integer abc proof, the Left to Solve statement and Sigurd Høystad’s
+related formalization.
+
 Erdős–Ulam · Rational distances in the plane
 See results/erdos-ulam/NOTICE for Hector Pasten's conditional strategy,
 the OpenAI arithmetic library, the Formal Conjectures statement and

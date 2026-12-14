@@ -1,0 +1,165 @@
+{
+  "scope": "Standalone Lean 4.34.1 verification. Paths refer to the prepared build directory. The first export comparison failed and the second passed.",
+  "target": "OMA.S_wp_szpiro_s_conjecture.main",
+  "statement_revision": "2c7498d1b0883f7ed84e574669756e58e53cd50f",
+  "input_sha256": {
+    "wp-szpiro-s-conjecture.R1.lean": "929f37b444882d513523d2204a73f47c659b4f65dece6ee3c179bf229c533930",
+    "wp-szpiro-s-conjecture.lean": "31f2f791d8bf74a013543388b467a55bc44c9eeaa2fca4b90187b6eac9dd65d8"
+  },
+  "frozen_lean_manifest_sha256": "e40c476b9a4d04703db26872efceedae66e93ce153923f5f451abd98374313f2",
+  "source_sha256": {
+    "Minimal": "83369859f96ff5606f1e673e15763d55f83535e90a3605b2b0eac121ef1b5a1b",
+    "Conductor": "728d8ba2a399f0cc537b7bca39d528384695fb24797dacf5d883810f0ad92654",
+    "Content": "37ac8beb3aceb33517ae0a09e1c3ec829aa4e898abe672b23d31e6a2da427568",
+    "Triple": "e76ca3703caf08bc5e25e32425fdca1b8b620876debbdfb9099287ca96676b09",
+    "Optimize": "0aae7b6927c09d27c39103b480ae038a14be545d7b4ed253b2e47b98de910917",
+    "Root": "2611b0021a5c28f9dcdd6d55591824e0f83cd2c11b3919b8cb84a2501f51bfe4",
+    "Reference": "3781e5eca41349366f40acae72d15fb121ac44ff21e5d4e282ce336541068d11",
+    "ConductorCheck": "b2a840edc2d424aa600502f4d6036ec680c3cff4915b546e1ab8e4909eb4ef41",
+    "Compare": "8ba827289a53313f8bfe05ec9a6c32c68b24e5915c26af2c82141d4ecbacbfa6"
+  },
+  "driver_sha256": {
+    "scripts/DependencyReplay.lean": "c7b18cccecdd8a15ff5d9e9921e2e24e5be16e2e6d955ec89cd9766064c9e412",
+    "scripts/config.json": "11420092efcf26e435c3c4555734a5f8cc37c6dbc4529eeef357d5188a0da3cf",
+    "scripts/terms.py": "ffdb28f734b3c5b36951d01ae9ad5994d18577fec24bb05385d18294a026cc7d",
+    "szpiro/check.py": "5372e3e0f12f6360e067e48d188497fe83e8e1054e8f94a8c46517993f970cd5",
+    "szpiro/export_compare.py": "5b3c1a970d79c906df4758ffb94e2dd9350be1f7b98509cc40117c9ed0ca8040",
+    "szpiro/external.sh": "d8d3bfa2a44e551fdf5e8a883eeca8df144b380a81445072303d6eb0c5f77edc",
+    "szpiro/literal.sh": "1062b979566b7373780b5f43be3fd1d94e2b13ee670d65e491070ed32f6bd56c",
+    "szpiro/r1.py": "a03f458f1acf9059aea7c8be87c9686e58b9c946c296fe657a8754572c18611f",
+    "szpiro/upstream.py": "4de180ae867c54d4a42ffd700eaed404c3e5936efee33e60d1f6d1aba4213df6"
+  },
+  "mathlib_source_check": {
+    "pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "truncated": false,
+    "tree_sha256": "363783d1aa4725e0e3e8ac24082c343bd451831f2e69ac28424fc6be7a566ee5",
+    "n": 8532,
+    "mismatches": []
+  },
+  "abc01": {
+    "pin": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "start": "2026-12-14T06:33:29+00:00",
+    "end": "2026-12-14T06:43:28+00:00",
+    "jobs": 3,
+    "entry": "OAI.NumberTheory.ABC.Main",
+    "completed": 507,
+    "entry_sha256": "9755692efd4f95c5a9f41547bf23e3e4dbdac8bffc44a31f0d3692428adaa0d3",
+    "closure_sha256": "6271e49a86c7d98b0d4d106094ed7d03316598f5e8cffcb43a38c0b9eec07a96"
+  },
+  "check01": {
+    "start": "2026-12-14T06:43:41+00:00",
+    "end": "2026-12-14T06:47:42+00:00",
+    "verdict": "PASS",
+    "path_to_abc": [
+      "OMA.S_wp_szpiro_s_conjecture.main",
+      "Szpiro.triple",
+      "_private.Triple.0.Szpiro.sum_bound",
+      "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul"
+    ],
+    "direct": 100900,
+    "modules": 3173,
+    "closure_size": 102075,
+    "oai_declarations": 13071,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "root_olean_sha256": "170cba5cad67ea154668517d88a18961c44cdc4820b94eef6c83da2b5f3bf42a",
+    "compare_log": [
+      "Szpiro comparison passed. Both altered expressions were rejected.",
+      "'OMA.S_wp_szpiro_s_conjecture.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "replay_excerpt": [
+      "closure_size=102075 direct=100900 additional_support=1175 modules=3173 oai_decls=13071",
+      "inductives=1606 constructors=1753 recursors=1608 mutual_members=0",
+      "axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]",
+      "opaque_with_partial_or_unsafe_sibling=#[]",
+      "comparators=#[] unknown_origins=#[]",
+      "uniformFormsBound_direct=false in_full_closure=false",
+      "preflight_success elapsed_ms=17113",
+      "kernel_start empty=0 trust=0 declarations=102075",
+      "kernel_success checked=102075 generated_extras=0 elapsed_ms=116191",
+      "audit_success target=OMA.S_wp_szpiro_s_conjecture.main mode=inspect elapsed_ms=133312"
+    ]
+  },
+  "external01": {
+    "start": "2026-12-14T06:47:54.220934+00:00",
+    "end": "2026-12-14T06:49:30.681894+00:00",
+    "checked": 102075,
+    "verdict": "PASS",
+    "outputs": {
+      "terms.ndjson.zst": "2d37597a18b5a729a0519d7c7d91c9e25b21d74c34127efd949ffe5fc97dad1d",
+      "printed.txt": "6c8106dbfe4e6674b2dd3cc3110e2a62dd3e8445cf0d314037d7cba039ca007a",
+      "checker.log": "0d0c6f1906aa3e40f1171ffc8f790b0435a0b4922ffcb04c71302ea8dd945d12",
+      "export.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "executable_sha256": {
+      "lean4export": "dbe1383b3539219dc7a8e77b6c3acba7683ceea9f349bcf5327df5628eeae275",
+      "nanoda_bin": "3c832fef784e92c79b4a06fc647534f79a540cde6da5e612dadc93202579a108"
+    },
+    "stdout": "Checked 102075 declarations with no errors"
+  },
+  "compare01_failed": {
+    "start": "2026-12-14T06:49:24.986519+00:00",
+    "inputs": {
+      "literal.ndjson.zst": "e1836537050a2ff2e8127abc5710b7b86f8a9bcc0c303ef4428f30cc85eb4b73",
+      "terms.ndjson.zst": "2d37597a18b5a729a0519d7c7d91c9e25b21d74c34127efd949ffe5fc97dad1d",
+      "terms.py": "ffdb28f734b3c5b36951d01ae9ad5994d18577fec24bb05385d18294a026cc7d",
+      "export_compare.py": "6481f3d49ecfd36cd9a69b67336eb3fff603d3bd8b1155bdd1680e0d1bbde1ca"
+    },
+    "literal_type": "0ae96dd302266085e9a22922d4c7dcd69bf678b4442f0f35f65a4b41d0799ae3",
+    "theorem_type": "18351c7a5afa923e3cb1bff7fc163888c224484c0dfd6f257714407bab05b417",
+    "shared": 26068,
+    "proof_count": 102075,
+    "reference_count": 26070,
+    "missing": [
+      "OMA.S_wp_szpiro_s_conjecture.target._proof_1"
+    ],
+    "changed": [],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "N_body": "05f6f3a82e347dbb7f5dafbe53fd7a25ed8daffe67e8dbbe4eeb1784a07e142e",
+    "exit": 1,
+    "reason": "Nested proof extracted in the Prop-valued definition. See VERIFY.md."
+  },
+  "compare02": {
+    "start": "2026-12-14T06:53:34.342117+00:00",
+    "inputs": {
+      "literal.ndjson.zst": "e5b5219a4886823a62cc8828004c5cb705c89ee67fdb996bac66a521e28ac382",
+      "terms.ndjson.zst": "2d37597a18b5a729a0519d7c7d91c9e25b21d74c34127efd949ffe5fc97dad1d",
+      "terms.py": "ffdb28f734b3c5b36951d01ae9ad5994d18577fec24bb05385d18294a026cc7d",
+      "export_compare.py": "5b3c1a970d79c906df4758ffb94e2dd9350be1f7b98509cc40117c9ed0ca8040"
+    },
+    "literal_type": "18351c7a5afa923e3cb1bff7fc163888c224484c0dfd6f257714407bab05b417",
+    "theorem_type": "18351c7a5afa923e3cb1bff7fc163888c224484c0dfd6f257714407bab05b417",
+    "shared": 26068,
+    "proof_count": 102075,
+    "reference_count": 26069,
+    "missing": [],
+    "changed": [],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "N_body": "05f6f3a82e347dbb7f5dafbe53fd7a25ed8daffe67e8dbbe4eeb1784a07e142e",
+    "verdict": "PASS",
+    "end": "2026-12-14T06:54:32.572857+00:00"
+  },
+  "probe_axioms": {
+    "r101": [
+      "'OMA.R_wp_szpiro_s_conjecture_R1.semistable_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_wp_szpiro_s_conjecture_R1.additive_checked' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.R_wp_szpiro_s_conjecture_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "substep01": [
+      "'pr_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'pr_finite' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  }
+}

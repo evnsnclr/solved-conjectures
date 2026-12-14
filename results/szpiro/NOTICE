@@ -1,0 +1,58 @@
+Szpiro’s discriminant inequality over the rationals
+Project direction and publication by Evan Sinclair Smith
+
+The lead Codex conversation selected the route and wrote Conductor.lean,
+Content.lean, Root.lean, the verification drivers, and the mathematical note.
+The proof specialist wrote Minimal.lean, Triple.lean and Optimize.lean.
+The formal verification specialist wrote Reference.lean, ConductorCheck.lean,
+Compare.lean and CORRESPONDENCE.md. The sources specialist wrote SOURCES.md.
+The nonauthor review specialist supplied counterexamples and the reports summarized in REVIEW.md.
+All four are Codex agents. No claim of first proof, official acceptance,
+or external review is made.
+
+Mathematics
+Lucien Szpiro posed the conjecture. Joseph Oesterlé's Séminaire Bourbaki
+exposé 694, section I.3, credits Marc Hindry's ideas for the implication
+from abc. See SOURCES.md for the reduction, short-form argument, local
+conductor comparisons, corrections and other authors.
+
+Left to Solve
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+Statement and product N credited to @LordMike. The statement PR #45689
+reports Claude Sonnet 5.5 and Claude Fable. Its commit also credits Claude
+Opus 5.5. The R1 file credits @LordMike and PR #176183 records @gdyan2022
+with Antigravity and Gemini 4 Carbon. Conductor.lean retains the product,
+adapts the positivity and divisibility arguments and adds the additive case.
+Root.lean retains the exact type and supplies a new proof. Reference.lean
+uses the same text as a proposition under a separate namespace. Compare.lean
+adds two deliberately changed controls. r1.py modifies only the local copy
+of the reduction used for testing by changing the imports and adding checks.
+Credit @joshuadc11 for the nested semistable reduction in PR #199762 and its
+local coprimality result, inspected separately. The LTS material uses Apache
+2.0. See ../alaoglu-erdos/lean/NOTICE-LTS and LICENSE-LTS there.
+https://github.com/lefttosolve2/open-math-agents/tree/2c7498d1b0883f7ed84e574669756e58e53cd50f
+
+Arithmetic inputs and related formal work
+OpenAI's proof of classical abc at 0a7d702ba75db81ba09de7600adeefcd637588c1
+is imported unmodified. The classical statement retains the copyright of
+the Formal Conjectures Authors (2025). See ../../lean/LICENSE-OpenAI-Lean and
+../../lean/LICENSE-FormalConjectures. Mathlib credits Bryan Wang for the local
+reduction definitions. Third-party software retains its own notices.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+
+Credit Sigurd Høystad and his acknowledged tools Gemini Neon and GPT 6.3 Astra
+for effective-rational-szpiro at 1e71d9d0f30926a18f1fe5f912f6c5966a064db8.
+His formulation builds on the announcement of Levent Alpöge and a colleague.
+Content.lean adapts the common-divisor formulation and valuation argument of
+SzpiroKO/Content.lean. It replaces the global model and conductor, uses a
+single local obstruction at every prime, changes the bounds and proves
+divisibilities. No theorem from that project is imported. Its Apache 2.0
+license is identical to ../../lean/LICENSE-OpenAI-Lean.
+https://github.com/saasom/effective-rational-szpiro/tree/1e71d9d0f30926a18f1fe5f912f6c5966a064db8
+
+Verification
+The build driver adapts ../../lean/run.py. Kernel replay uses the repository's
+unchanged ../../scripts/DependencyReplay.lean. The independent checker uses
+lean4export (leanprover/lean4export) and Chris Bailey's Nanoda
+(ammkrn/nanoda_lib). Versions, run scope and trust boundaries are recorded
+in VERIFY.md. These verifiers are distinct from the source review.
