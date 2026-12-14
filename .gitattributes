@@ -6,3 +6,8 @@ results/alaoglu-erdos/lean/OAI/** linguist-vendored=true
 # Preserve Nanoda's exact printed output, including its final blank line.
 results/alaoglu-erdos/evidence/*-printed.txt whitespace=-blank-at-eof
 results/ramanujan-mo-281938/lean/OAI/** linguist-vendored=true
+results/ramanujan-oeis-a000705/lean/OAI/** linguist-vendored=true
+results/ramanujan-oeis-a000705/evidence/*-printed.txt whitespace=-blank-at-eof
+# Two generated comparison fixtures retain the exact spacing of the archived reference.
+results/ramanujan-oeis-a000705/certificate/Exact.lean whitespace=-blank-at-eol
+results/ramanujan-oeis-a000705/certificate/SuiteReference.lean whitespace=-blank-at-eol

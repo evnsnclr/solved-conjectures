@@ -1,6 +1,10 @@
 Solved Conjectures
 Collection maintained by Evan Sinclair Smith, https://github.com/evnsnclr
 
+Ramanujan prime ratios · OEIS A000705
+See results/ramanujan-oeis-a000705/NOTICE and lean/CREDITS.md within
+that result for the formal contributors, sources and modifications.
+
 Alaoglu–Erdős · Two rational powers of distinct primes
 The contribution is the formal integration and verification of a corollary.
 See results/alaoglu-erdos/NOTICE for authors, sources and adaptations and

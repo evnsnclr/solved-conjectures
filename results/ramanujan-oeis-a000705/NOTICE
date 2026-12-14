@@ -1,0 +1,18 @@
+Ramanujan prime ratios with all maximizers retained · OEIS A000705
+Integration and verification directed by Evan Sinclair Smith.
+
+See lean/CREDITS.md for original references, version pins and modifications.
+The application uses the ordinary four exponentials theorem from OpenAI,
+800 unchanged OAI modules, the assembly projection, a Formal Conjectures
+statement and proofs from Left to Solve. The source distribution includes
+LICENSE-OpenAI-Lean, LICENSE-FormalConjectures, LICENSE-Mathlib, LICENSE-LTS
+and NOTICE-LTS in lean/. The statement, reduction and H1 have their original
+author credits. The adaptation of the finite maximizing product uses work
+by @julianibarz. The two-prime theorem uses @LordMike and @ppleskov.
+See also ../alaoglu-erdos/NOTICE for the shared source attributions.
+
+The certificate bundles lean4export, Nanoda and Lean4Lean with license
+texts in certificate/. The 28 locked Cargo dependencies retain their
+own license terms and notices. The replay and comparison tools adapt
+the earlier Erdős 364 checker, revision 33d4a5131ef52f60a8e6c847c98292bc5daff7c4.
+Third-party terms apply to their respective components.

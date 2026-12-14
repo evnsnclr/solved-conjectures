@@ -31,3 +31,7 @@ lean/.single/
 /results/alaoglu-erdos/certificate/checker/
 /results/alaoglu-erdos/certificate/*-check/
 /results/alaoglu-erdos/certificate/comparison/
+/ramanujan-oeis-a000705-*.tar*
+/results/ramanujan-oeis-a000705/oeis-result/
+/results/ramanujan-oeis-a000705/lean/objects/
+/results/ramanujan-oeis-a000705/lean/replay/

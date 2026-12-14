@@ -1,5 +1,9 @@
 # History
 
+## [v1.4.0](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.4.0) · 13 December 2026
+
+Added [OEIS A000705](results/ramanujan-oeis-a000705/) as a verified corollary of Alaoglu–Erdős. This entry keeps every tied maximizer and derives the one-based OEIS sequence. It includes a three-page proof, Lean sources, an offline certificate, an elementary converse, BibTeX and checksums.
+
 ## [v1.3.0](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.3.0) · 13 December 2026
 
 Added [Ramanujan prime ratios](results/ramanujan-mo-281938/) as a verified corollary of the Alaoglu–Erdős rational prime-powers theorem. The release includes the Lean source, offline Nanoda certificate, BibTeX and checksums.

@@ -1,0 +1,62 @@
+loaded_modules=12084 import_ms=23938
+target=OMA.S_oeis_a000705.main origin=RamanujanOEIS kind=theorem type_hash=3913873535
+initial_targets=#[OMA.S_oeis_a000705.main, OEIS705.one_isSHC, OEIS705.two_isSHC, OEIS705.member_iff, OEIS705.has_maximum, OEIS705.infinite, OEIS705.consecutive, OEIS705.first_factor, OEIS705.a000705, OEIS705.prefix_characterization, OEIS705.same_exponent, OEIS705.no_three, OEIS705.all_iff_largest, OEIS705.boundary_tie, OEIS705.crossing_wins, OEIS705.first_window_check, OEIS705.parameter_windows, OEIS705.valuation_visits, OEIS705.threshold_order]
+closure phase=0 seen=20000 queued=21734
+closure phase=0 seen=40000 queued=47396
+closure phase=0 seen=60000 queued=68371
+closure phase=0 seen=80000 queued=86552
+closure phase=0 seen=100000 queued=105227
+closure phase=0 seen=120000 queued=122112
+type_value_closure=133085
+closure phase=1 seen=20000 queued=133502
+closure phase=1 seen=40000 queued=133834
+closure phase=1 seen=60000 queued=134028
+closure phase=1 seen=80000 queued=134215
+closure phase=1 seen=100000 queued=134413
+closure phase=1 seen=120000 queued=134571
+closure_size=134662 direct=133085 additional_support=1577 modules=3861 oai_decls=21954
+inductives=2156 constructors=2375 recursors=2158 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+four_exponentials_conjecture_direct=true in_full_closure=true
+upstream_origin=AE.FourExponentials kind=theorem type_hash=531109685
+upstream_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+required_path=OEIS705.one_isSHC
+required_path=OEIS705.two_isSHC
+required_path=OEIS705.member_iff
+required_path=OEIS705.has_maximum
+required_path=OEIS705.infinite
+required_path=OEIS705.consecutive
+required_path=OEIS705.first_factor
+required_path=OEIS705.a000705
+required_path=OEIS705.prefix_characterization
+required_path=OEIS705.same_exponent
+required_path=OEIS705.no_three
+required_path=OEIS705.all_iff_largest
+required_path=OEIS705.boundary_tie
+required_path=OEIS705.crossing_wins
+required_path=OEIS705.first_window_check
+required_path=OEIS705.parameter_windows
+required_path=OEIS705.valuation_visits
+required_path=OEIS705.threshold_order
+required_path=OMA.S_oeis_a000705.main -> OMA.R_oeis_a000705_R1.main
+required_path=OEIS705.crossing_wins -> OMA.R_oeis_a000705_R1.shc_common_exponent
+required_path=OEIS705.crossing_wins -> OMA.R_oeis_a000705_R1.shc_common_exponent -> OMA.R_oeis_a000705_R1.adjacent_common_support
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH1
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> OMA.threshold_base_two
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.originalH2
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled
+literal_application_of_R1_to_H1_and_H2=true
+final_type_matches_reduction=true
+preflight_success elapsed_ms=31052
+kernel_start empty=0 trust=0 declarations=134662
+kernel_success checked=134662 generated_extras=0 elapsed_ms=229551
+audit_success target=OMA.S_oeis_a000705.main mode=suite elapsed_ms=260612

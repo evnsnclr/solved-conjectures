@@ -1,0 +1,343 @@
+def OMA.S_oeis_a000705.expected :
+  Sort 0 :=
+  forall (m n : Nat),
+  OMA.S_oeis_a000705.IsSHC m → OMA.S_oeis_a000705.IsSHC n → LT.lt m n → (forall (k : Nat),
+    LT.lt m k → LT.lt k n → Not (OMA.S_oeis_a000705.IsSHC k)) →
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m)))
+
+def DeepReference.root :
+  Sort 0 :=
+  forall (p q : Nat) (x : Real),
+  Nat.Prime p → Nat.Prime q → Ne p q → Exists
+      (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)) →
+  Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂)) → Exists
+    (fun (k : Int) => Eq x (Int.cast k))
+
+def DeepReference.four :
+  Sort 0 :=
+  forall (x y : Fin (OfNat.ofNat 2) → Complex),
+  LinearIndependent Rat x → LinearIndependent Rat y → Exists
+    (fun (i : Fin (OfNat.ofNat 2)) =>
+    Exists (fun (j : Fin (OfNat.ofNat 2)) => Transcendental Rat (Complex.exp (HMul.hMul (x i) (y j)))))
+
+def Expected.member :
+  Sort 0 :=
+  forall (n : Nat), Iff (OEIS705.Member n) (And (LT.lt (OfNat.ofNat 1) n) (OMA.S_oeis_a000705.IsSHC n))
+
+def Expected.literal :
+  Sort 0 :=
+  forall (m n : Nat),
+  OEIS705.Member m → OEIS705.Member n → LT.lt m n → (forall (k : Nat),
+    LT.lt m k → LT.lt k n → Not (OEIS705.Member k)) →
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m)))
+
+def Expected.infinite : Sort 0 := Set.Infinite (Set.ofPred (fun (n : Nat) => OEIS705.Member n))
+
+def Expected.first : Sort 0 := Eq (OEIS705.factor (OfNat.ofNat 1)) (OfNat.ofNat 2)
+
+def Expected.product :
+  Sort 0 :=
+  forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → And (Nat.Prime (OEIS705.factor n))
+    (Eq (Nat.nth OEIS705.Member (HSub.hSub n (OfNat.ofNat 1)))
+      (Finset.prod (Finset.range n) (fun (i : Nat) => OEIS705.factor (HAdd.hAdd i (OfNat.ofNat 1)))))
+
+def Expected.prefixResult :
+  Sort 0 :=
+  And (ExistsUnique (fun (u : Nat → Nat) => OEIS705.Prefix u))
+    (forall (u : Nat → Nat),
+    OEIS705.Prefix u → And (Eq (u (OfNat.ofNat 0)) (OfNat.ofNat 2)) (forall (i : Nat), Nat.Prime (u i)))
+
+def Expected.historical : Sort 0 := forall (n : Nat), Iff (OMA.S_oeis_a000705.IsSHC n) (OEIS705.Largest n)
+
+def Expected.boundary :
+  Sort 0 :=
+  And (OEIS705.Wins (OfNat.ofNat 1) (OfNat.ofNat 1))
+    (And (OEIS705.Wins (OfNat.ofNat 1) (OfNat.ofNat 2))
+      (Eq (OEIS705.score (OfNat.ofNat 1) (OfNat.ofNat 1)) (OEIS705.score (OfNat.ofNat 1) (OfNat.ofNat 2))))
+
+def Expected.initialAligned :
+  Sort 0 :=
+  And (Eq (OEIS705.crossing (OfNat.ofNat 0)) (OfNat.ofNat 1)) (Not (OEIS705.Wins (OfNat.ofNat 2) (OfNat.ofNat 2)))
+
+def Expected.windows :
+  Sort 0 :=
+  forall (j : Nat),
+  And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))))
+    (And (LT.lt (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) (OEIS705.crossing j))
+      (forall (s : Real),
+      And
+        (Iff (OEIS705.Wins s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))
+          (And (LE.le (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) s) (LE.le s (OEIS705.crossing j))))
+        (And
+          (Iff
+            (And (OEIS705.Wins s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))
+              (forall (x : Nat),
+              LT.lt (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))) x → LT.lt (OEIS705.score s x)
+                (OEIS705.score s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))))
+            (And (LT.lt (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) s) (LE.le s (OEIS705.crossing j))))
+          (Iff
+            (And (OEIS705.Wins s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))
+              (forall (x : Nat),
+              LE.le (OfNat.ofNat 1) x → Ne x (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))) → LT.lt
+                (OEIS705.score s x) (OEIS705.score s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))))
+            (And (LT.lt (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) s) (LT.lt s (OEIS705.crossing j)))))))
+
+def Expected.valuation :
+  Sort 0 :=
+  forall (b j : Nat), Eq (DFunLike.coe (Nat.factorization (OEIS705.productAt j)) b) (OEIS705.visits b j)
+
+def Expected.enumeration :
+  Sort 0 :=
+  And (StrictAnti OEIS705.crossing)
+    (And
+      (forall (j : Nat),
+      And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing j))
+        (forall (q k : Nat),
+        Eq (OEIS705.factor (HAdd.hAdd j (OfNat.ofNat 1))) q → Eq (HAdd.hAdd (OEIS705.visits q j) (OfNat.ofNat 1))
+            k →
+        Eq (HPow.hPow (Nat.cast q) (OEIS705.crossing j))
+          (HDiv.hDiv (HAdd.hAdd (Nat.cast k) (OfNat.ofNat 1)) (Nat.cast k))))
+      (forall (q k : Nat),
+      Nat.Prime q → LT.lt (OfNat.ofNat 0) k → ExistsUnique
+        (fun (j : Nat) =>
+        And (Eq (OEIS705.factor (HAdd.hAdd j (OfNat.ofNat 1))) q)
+          (Eq (HAdd.hAdd (OEIS705.visits q j) (OfNat.ofNat 1)) k))))
+
+def Expected.singleton : Sort 0 := OMA.S_oeis_a000705.IsSHC (OfNat.ofNat 1)
+
+def Expected.double : Sort 0 := OMA.S_oeis_a000705.IsSHC (OfNat.ofNat 2)
+
+def Expected.attaining :
+  Sort 0 :=
+  forall (t : Real),
+  LT.lt (OfNat.ofNat 0) t → Exists
+    (fun (x : Nat) =>
+    And (LE.le (OfNat.ofNat 1) x)
+      (And
+        (forall (m : Nat),
+        LE.le (OfNat.ofNat 1) m → LE.le
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors m))) (HPow.hPow (Nat.cast m) t))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors x))) (HPow.hPow (Nat.cast x) t)))
+        (forall (p : Nat),
+        Nat.Prime p → Eq (DFunLike.coe (Nat.factorization x) p)
+          (Nat.floor (HDiv.hDiv (OfNat.ofNat 1) (HSub.hSub (HPow.hPow (Nat.cast p) t) (OfNat.ofNat 1)))))))
+
+def Expected.joint :
+  Sort 0 :=
+  forall {x y : Nat} {t : Real},
+  LT.lt (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 1) x → LT.lt x y → OEIS705.Wins t x → OEIS705.Wins t y → Exists
+    (fun (p : Nat) => And (Nat.Prime p) (Eq y (HMul.hMul p x)))
+
+def Expected.atMostTwo :
+  Sort 0 :=
+  forall {x y z : Nat} {t : Real},
+  LT.lt (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 1) x → LT.lt x y → LT.lt y z → OEIS705.Wins t x → OEIS705.Wins
+      t y →
+  OEIS705.Wins t z → False
+
+def Expected.atCrossing :
+  Sort 0 :=
+  forall (j : Nat),
+  And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing j))
+    (And (OEIS705.Wins (OEIS705.crossing j) (OEIS705.productAt j))
+      (OEIS705.Wins (OEIS705.crossing j) (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1)))))
+
+def ExpectedH1 :
+  Sort 0 :=
+  forall (m n : Nat),
+  LE.le (OfNat.ofNat 1) m → LE.le (OfNat.ofNat 1) n → LT.lt m n → (forall (ε : Real),
+  LT.lt (OfNat.ofNat 0) ε → (forall (k : Nat),
+    LE.le (OfNat.ofNat 1) k → LE.le (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+      (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors m))) (HPow.hPow (Nat.cast m) ε))) →
+  (forall (k : Nat),
+    LE.le (OfNat.ofNat 1) k → LE.le (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+      (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors n))) (HPow.hPow (Nat.cast n) ε))) →
+  Or (Exists (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m))))
+    (Exists
+      (fun (p : Nat) =>
+      Exists
+        (fun (q : Nat) =>
+        Exists
+          (fun (a : Nat) =>
+          Exists
+            (fun (b : Nat) =>
+            And (Nat.Prime p)
+              (And (Nat.Prime q)
+                (And (Ne p q)
+                  (And (LT.lt (OfNat.ofNat 0) a)
+                    (And (LT.lt (OfNat.ofNat 0) b)
+                      (And
+                        (Eq (HPow.hPow (Nat.cast p) ε)
+                          (HDiv.hDiv (HAdd.hAdd (Nat.cast a) (OfNat.ofNat 1)) (Nat.cast a)))
+                        (Eq (HPow.hPow (Nat.cast q) ε)
+                          (HDiv.hDiv (HAdd.hAdd (Nat.cast b) (OfNat.ofNat 1)) (Nat.cast b))))))))))))))
+
+def ExpectedH2 :
+  Sort 0 :=
+  forall (p q a b : Nat),
+  Nat.Prime p → Nat.Prime q → Ne p q → LT.lt (OfNat.ofNat 0) a → LT.lt (OfNat.ofNat 0) b → (forall (ε :
+      Real),
+  LT.lt (OfNat.ofNat 0) ε → Eq (HPow.hPow (Nat.cast p) ε)
+      (HDiv.hDiv (HAdd.hAdd (Nat.cast a) (OfNat.ofNat 1)) (Nat.cast a)) →
+  Ne (HPow.hPow (Nat.cast q) ε) (HDiv.hDiv (HAdd.hAdd (Nat.cast b) (OfNat.ofNat 1)) (Nat.cast b)))
+
+def OMA.S_oeis_a000705.IsSHC (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  And (LE.le (OfNat.ofNat 1) a._@._internal._hyg.0)
+    (Exists
+      (fun (ε : Real) =>
+      And (LT.lt (OfNat.ofNat 0) ε)
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors a._@._internal._hyg.0)))
+            (HPow.hPow (Nat.cast a._@._internal._hyg.0) ε)))))
+
+def OEIS705.Largest (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  And (LE.le (OfNat.ofNat 1) a._@._internal._hyg.0)
+    (Exists
+      (fun (ε : Real) =>
+      And (LT.lt (OfNat.ofNat 0) ε)
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → And
+          (LT.lt k a._@._internal._hyg.0 → LE.le
+            (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+            (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors a._@._internal._hyg.0)))
+              (HPow.hPow (Nat.cast a._@._internal._hyg.0) ε)))
+          (LT.lt a._@._internal._hyg.0 k → LT.lt
+            (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+            (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors a._@._internal._hyg.0)))
+              (HPow.hPow (Nat.cast a._@._internal._hyg.0) ε))))))
+
+def OEIS705.Member (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  And (LT.lt (OfNat.ofNat 1) a._@._internal._hyg.0)
+    (Exists
+      (fun (ε : Real) =>
+      And (LT.lt (OfNat.ofNat 0) ε)
+        (forall (k : Nat),
+        LT.lt (OfNat.ofNat 1) k → LE.le
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors a._@._internal._hyg.0)))
+            (HPow.hPow (Nat.cast a._@._internal._hyg.0) ε)))))
+
+def OEIS705.productAt (n : Nat) : Nat :=
+  OEIS705.productAt.match_1 (fun (x._@.Init.Prelude.427477602._hygCtx._hyg.10 : Nat) => Nat) n
+    (fun (_ : Unit) => OfNat.ofNat 1) (fun (j : Nat) => Nat.nth OEIS705.Member j)
+
+def OEIS705.factor (n : Nat) : Nat := HDiv.hDiv (OEIS705.productAt n) (OEIS705.productAt (HSub.hSub n (OfNat.ofNat 1)))
+
+def OEIS705.Prefix (u : Nat → Nat) : Sort 0 :=
+  forall (j : Nat),
+  Eq (Nat.nth OEIS705.Member j)
+    (Finset.prod (Finset.range (HAdd.hAdd j (OfNat.ofNat 1)))
+      (fun (a._@._internal._hyg.0 : Nat) => u a._@._internal._hyg.0))
+
+def OEIS705.score :
+  Real → Nat → Real :=
+  fun (t : Real) (n : Nat) => HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors n))) (HPow.hPow (Nat.cast n) t)
+
+def OEIS705.Wins (t : Real) (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  forall (k : Nat), LE.le (OfNat.ofNat 1) k → LE.le (OEIS705.score t k) (OEIS705.score t a._@._internal._hyg.0)
+
+def OEIS705.cut (m a._@._internal._hyg.0 : Nat) : Real :=
+  HDiv.hDiv
+    (HSub.hSub (Real.log (Nat.cast (Finset.card (Nat.divisors a._@._internal._hyg.0))))
+      (Real.log (Nat.cast (Finset.card (Nat.divisors m)))))
+    (HSub.hSub (Real.log (Nat.cast a._@._internal._hyg.0)) (Real.log (Nat.cast m)))
+
+def OEIS705.crossing (a._@._internal._hyg.0 : Nat) : Real :=
+  OEIS705.cut (OEIS705.productAt a._@._internal._hyg.0)
+    (OEIS705.productAt (HAdd.hAdd a._@._internal._hyg.0 (OfNat.ofNat 1)))
+
+def OEIS705.visits (a._@._internal._hyg.0 n : Nat) : Nat :=
+  Finset.card
+    (Finset.filter (fun (k : Nat) => Eq (OEIS705.factor (HAdd.hAdd k (OfNat.ofNat 1))) a._@._internal._hyg.0)
+      (Finset.range n))
+
+def OMA.S_oeis_a000705.noAdjacency :
+  Sort 0 :=
+  forall (m n : Nat),
+  OMA.S_oeis_a000705.IsSHC m → OMA.S_oeis_a000705.IsSHC n → LT.lt m n → Exists
+    (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m)))
+
+def OMA.S_oeis_a000705.wrongOrder :
+  Sort 0 :=
+  forall (m n : Nat),
+  OMA.S_oeis_a000705.IsSHC m → OMA.S_oeis_a000705.IsSHC n → LT.lt m n → (forall (k : Nat),
+    LT.lt m k → LT.lt k n → Not (OMA.S_oeis_a000705.IsSHC k)) →
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq m (HMul.hMul p n)))
+
+def OMA.S_oeis_a000705.differentTieRule (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  And (LE.le (OfNat.ofNat 1) a._@._internal._hyg.0)
+    (Exists
+      (fun (ε : Real) =>
+      And (LT.lt (OfNat.ofNat 0) ε)
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LT.lt
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors a._@._internal._hyg.0)))
+            (HPow.hPow (Nat.cast a._@._internal._hyg.0) ε)))))
+
+def RestrictedH2 :
+  Sort 0 :=
+  forall (p q a b : Nat),
+  Nat.Prime p → Nat.Prime q → Ne p q → LT.lt (OfNat.ofNat 0) a → LT.lt (OfNat.ofNat 0) b → (forall (ε :
+      Real),
+  LT.lt (OfNat.ofNat 0) ε → Irrational ε → Eq (HPow.hPow (Nat.cast p) ε)
+      (HDiv.hDiv (HAdd.hAdd (Nat.cast a) (OfNat.ofNat 1)) (Nat.cast a)) →
+  Ne (HPow.hPow (Nat.cast q) ε) (HDiv.hDiv (HAdd.hAdd (Nat.cast b) (OfNat.ofNat 1)) (Nat.cast b)))
+
+def Expected.shifted (u : Nat → Nat) : Sort 0 :=
+  forall (j : Nat),
+  Eq (Nat.nth OEIS705.Member j)
+    (Finset.prod (Finset.range j) (fun (a._@._internal._hyg.0 : Nat) => u a._@._internal._hyg.0))
+
+def DeepReference.badRoot :
+  Sort 0 :=
+  forall (p q : Nat) (x : Real),
+  Nat.Prime p → Nat.Prime q → Eq p q → Exists
+      (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)) →
+  Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂)) → Exists
+    (fun (k : Int) => Eq x (Int.cast k))
+
+def DeepReference.badFour :
+  Sort 0 :=
+  forall (x y : Fin (OfNat.ofNat 2) → Complex),
+  LinearIndependent Rat x → LinearIndependent Rat y → Exists
+    (fun (i : Fin (OfNat.ofNat 2)) =>
+    Exists (fun (j : Fin (OfNat.ofNat 2)) => Transcendental Rat (Complex.exp (HMul.hMul (x i) (y i)))))
+
+def Expected.tieSwapped :
+  Sort 0 :=
+  forall (j : Nat),
+  And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))))
+    (And (LT.lt (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) (OEIS705.crossing j))
+      (forall (s : Real),
+      And
+        (Iff (OEIS705.Wins s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))
+          (And (LE.le (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) s) (LE.le s (OEIS705.crossing j))))
+        (And
+          (Iff
+            (And (OEIS705.Wins s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))
+              (forall (x : Nat),
+              LT.lt (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))) x → LT.lt (OEIS705.score s x)
+                (OEIS705.score s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))))
+            (And (LE.le (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) s) (LT.lt s (OEIS705.crossing j))))
+          (Iff
+            (And (OEIS705.Wins s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))
+              (forall (x : Nat),
+              LE.le (OfNat.ofNat 1) x → Ne x (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))) → LT.lt
+                (OEIS705.score s x) (OEIS705.score s (OEIS705.productAt (HAdd.hAdd j (OfNat.ofNat 1))))))
+            (And (LT.lt (OEIS705.crossing (HAdd.hAdd j (OfNat.ofNat 1))) s) (LT.lt s (OEIS705.crossing j)))))))
+
+def Expected.wrongCount (a._@._internal._hyg.0 n : Nat) : Nat :=
+  Finset.card
+    (Finset.filter (fun (k : Nat) => Eq (OEIS705.factor (HAdd.hAdd k (OfNat.ofNat 1))) a._@._internal._hyg.0)
+      (Finset.range (HAdd.hAdd n (OfNat.ofNat 1))))
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

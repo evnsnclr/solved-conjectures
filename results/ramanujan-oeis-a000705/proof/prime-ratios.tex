@@ -1,0 +1,160 @@
+% !TEX program = pdflatex
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,top=0.92in,bottom=0.90in,left=0.94in,right=0.94in,headheight=24pt,headsep=14pt,footskip=32pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scaled=0.93]{sourcesanspro}
+\usepackage[scaled=0.92]{inconsolata}
+\usepackage{microtype,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{192637}
+\definecolor{teal}{HTML}{00625F}
+\definecolor{slate}{HTML}{485A6A}
+\definecolor{rulegrey}{HTML}{B2C5C7}
+\usepackage[unicode,colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={Prime ratios of consecutive superior highly composite numbers},
+pdfsubject={OEIS A000705, with every maximizer retained},pdfauthor={Evan Sinclair Smith}}
+\urlstyle{same}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{teal}\textls[75]{NUMBER THEORY}\enspace\textcolor{rulegrey}{/}\enspace OEIS A000705}
+\fancyhead[R]{\sffamily\small\color{slate}Proof and verification}
+\fancyfoot[L]{\sffamily\small\color{slate}Evan Sinclair Smith\quad\textcolor{rulegrey}{/}\quad With Codex assistance}
+\fancyfoot[R]{\sffamily\small\color{teal}\bfseries\thepage\quad\textcolor{rulegrey}{/}\quad 3}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegrey}\leaders\hrule height 0.45pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\linespread{1.026}\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.8pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\jot}{2pt}
+\newcommand{\bigtitle}[1]{{\raggedright\fontsize{23}{26}\selectfont\bfseries #1\par}\vspace{3pt}}
+\newcommand{\sect}[2]{\par\addvspace{10pt}\noindent{\sffamily\bfseries\large\textcolor{teal}{#1}\enspace #2}\par\nobreak\vspace{-2.5pt}}
+\newcommand{\markit}[1]{\textcolor{teal}{\sffamily\bfseries #1}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Sset}{\mathcal S}
+\newcommand{\e}{\varepsilon}
+\newcommand{\done}{\unskip\nobreak\hfill\textcolor{teal}{$\square$}}
+\renewcommand{\arraystretch}{1.13}
+\begin{document}
+\color{ink}
+\raggedbottom
+\bigtitle{Prime ratios of consecutive superior\\highly composite numbers}
+For $x\ge1$ an integer, let $d(x)$ count its positive divisors. Put $F_s(x)=d(x)/x^s$ and let
+\[
+  \Sset=\{x\ge1:\ \exists s>0\ \ \forall k\ge1,\ F_s(k)\le F_s(x)\}.
+\]
+Here $s$ is real and $k$ ranges over integers. At a tie \emph{every} maximizer belongs to $\Sset$.
+
+\markit{Theorem.} If $m,n\in\Sset$, $m<n$ and $\Sset\cap(m,n)=\varnothing$, then $n=pm$ for a prime $p$.
+
+\sect{1}{The endpoints maximize at the same exponent}
+Choose witnesses $\alpha$ for $m$ and $\beta$ for $n$. For $L_s(x)=\log d(x)-s\log x$, the graphs of $L_s(m)$ and $L_s(n)$ meet at
+\[
+ t=\frac{\log d(n)-\log d(m)}{\log n-\log m}.
+\]
+The denominator is positive. Comparing $m$ and $n$ at the witnesses gives $0<\beta\le t\le\alpha$. For all competitors outside the intervening interval we have
+\begin{align*}
+ L_t(k)-L_t(m)&=L_\alpha(k)-L_\alpha(m)+(\alpha-t)\log(k/m)\le0 && (k\le m),\\
+ L_t(k)-L_t(n)&=L_\beta(k)-L_\beta(n)+(\beta-t)\log(k/n)\le0 && (k\ge n).
+\end{align*}
+A maximum on $\{1,\ldots,n\}$ is therefore global. Its index belongs to $\Sset$, so cannot lie strictly between $m$ and $n$. Its score is at most the common endpoint score. Both endpoints win at $t$.
+
+\sect{2}{Where the prime exponents differ}
+If a maximizer has $p$-adic valuation $e$, comparing it to its multiple by $p$ gives $p^t\ge 1+1/(e+1)$. For $e>0$, comparison to its quotient by $p$ gives $p^t\le 1+1/e$. Indeed $d(p^e y)=(e+1)d(y)$ for $p\nmid y$.
+
+Take any prime for which the valuations of $m,n$ differ, and write them in increasing order as $u<v$. The two bounds force
+\[
+ 1+\frac1{u+1}\le p^t\le 1+\frac1v\le 1+\frac1{u+1}.
+\]
+Thus $v=u+1$ and $p^t=(v+1)/v$. This allows a change in either direction.
+
+\sect{3}{At most one valuation can change}
+Suppose the valuations differ at primes $p\ne q$. Step 2 gives positive integers $a,b$ with
+\[
+  p^t=\frac{a+1}{a},\qquad q^t=\frac{b+1}{b}.
+\]
+Both powers are rational. The Alaoglu--Erd\H{o}s theorem on page 2 gives $t\in\Z$. As $t>0$, we have $t\ge1$, whence
+\[
+ 2\le p\le p^t\le2,\qquad 2\le q\le q^t\le2.
+\]
+This forces $p=q=2$, a contradiction. Since $m\ne n$, exactly one valuation differs, and it differs by one. Unique factorization and $m<n$ give $n=pm$.\done
+
+\newpage
+\bigtitle{The two-prime input and the OEIS domain}
+\sect{4}{Why the exponent is an integer}
+\markit{Alaoglu--Erd\H{o}s.} For distinct natural primes $p,q$ and \emph{any} real $t$, if $p^t,q^t\in\Q$, then $t\in\Z$.
+
+The deep input to the verified two-prime theorem is the ordinary
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean\#L31-L34}{four exponentials theorem}.
+For two pairs $(x_1,x_2)$ and $(y_1,y_2)$ of complex numbers, each pair linearly independent over $\Q$, at least one $\exp(x_i y_j)$ is transcendental over $\Q$.
+
+If $t$ is irrational, use $(\log p,\log q)$ and $(1,t)$. A rational dependence of the logarithms would, on clearing denominators and exponentiating, give $p^a q^b=1$ for integers $a,b$, forcing $a=b=0$. The second pair is independent by irrationality. Yet the four values are
+\[
+  \begin{pmatrix}p & p^t\\ q & q^t\end{pmatrix},
+\]
+all rational, which is impossible. Thus $t=r/s$ with $r\in\Z$ and $s$ a positive integer. The usual valuation $v_p$ on nonzero rationals now gives
+\[
+  s\,v_p(p^t)=v_p\big((p^t)^s\big)=v_p(p^r)=r.
+\]
+Consequently $t=v_p(p^t)\in\Z$.\done
+
+The two-prime theorem supplies integrality. Positivity enters separately on page 1. In fact, for rational $t>0$ a \emph{single} threshold $p^t=1+1/a$ already suffices for the valuation argument. It gives $1\le t$ and hence $2\le p\le p^t\le 2$. Equality forces $p=2$, $t=1$ and $a=1$. Thus the first tie is the only rational one.
+
+\sect{5}{The effect of excluding 1 on both sides}
+The entry \href{https://oeis.org/A002201}{A002201} lists $n>1$ maximizing $F_s$ over $k>1$ for some $s>0$. Its set is exactly $\Sset\setminus\{1\}$. Restriction proves one inclusion. For the converse take a winning $n>1$ with witness $s$.
+
+\markit{If $0<s\le1$,} we have $F_s(n)\ge F_s(2)=2^{1-s}\ge1=F_s(1)$, so the same witness works on the full domain.
+
+\markit{If $s>1$,} for every $k>2$ the elementary bound $d(k)\le k$ gives
+\[
+ F_s(k)\le k^{1-s}<2^{1-s}=F_s(2).
+\]
+Thus $n=2$. At $s=1$ the same divisor bound makes 1 and 2 both global maximizers. Using this new witness finishes the converse. Deleting 1 preserves adjacency between members exceeding 1.
+
+\sect{6}{The initial multiplier}
+Write $N_0=1$ and let $N_1,N_2,\ldots$ be A002201 in increasing order. Page 3 proves infinitude. We have $N_1=2$ and every ratio $a_i=N_i/N_{i-1}$ is prime for $i\ge1$. Thus $N_j=\prod_{i=1}^j a_i$. Conversely these positive prefix products uniquely determine the sequence by division. This is precisely the one-based description of \href{https://oeis.org/A000705}{A000705}.
+
+\newpage
+\bigtitle{Why the multipliers occur in this order}
+\sect{7}{All prime thresholds, counted once}
+For each prime $p$ and integer $a\ge1$, put $T(p,a)=\log(1+1/a)/\log p$. Raising the valuation at $p$ from $a-1$ to $a$ multiplies $F_s$ by
+\[
+   \frac{a+1}{a\,p^s}.
+\]
+This factor is at least one exactly when $s\le T(p,a)$. The thresholds decrease strictly with $a$, and step 3 rules out equal thresholds at distinct primes. For any fixed $s>0$, only finitely many satisfy $T(p,a)\ge s$, since then $p\le2^{1/s}$ and $a\le1/(p^s-1)$.
+
+By unique factorization, $F_s(x)=\prod_p (v_p(x)+1)p^{-s v_p(x)}$. At a fixed $s>0$, each local optimum uses every level with $T(p,a)>s$ and may use a level with $T(p,a)=s$. Their product is a global maximum by the finite bound. Every global maximizer arises this way, since replacing any inferior local choice strictly improves its score.
+
+There are infinitely many thresholds already for $p=2$. Local finiteness allows all thresholds to be listed in decreasing order. Above the first threshold only 1 wins. Starting at 1, multiply by the corresponding prime at each step. The products increase strictly. Between successive thresholds the resulting product is the unique winner, and at a threshold precisely the products before and after it tie. This accounts for all of $\Sset$ and proves infinitude.
+
+\begin{center}
+\small
+\begin{tabular*}{0.96\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+\textsf{Index $i$}&1&2&3&4&5&6&7&8\\
+\midrule
+\textsf{Prime $a_i$}&2&3&2&5&2&3&7&2\\
+\textsf{Level at $a_i$}&1&1&2&1&3&2&1&4\\
+\textsf{Product $N_i$}&2&6&12&60&120&360&2520&5040\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\sect{8}{Which ties are retained?}
+Write $c_i$ for the threshold from $N_i$ to $N_{i+1}$, so $c_0=1$. With all positive competitors, the exponents giving $N_{i+1}$ are $[c_{i+1},c_i]$ for the weak rule, $(c_{i+1},c_i]$ for the largest winner and $(c_{i+1},c_i)$ for a unique winner. The interiors are nonempty. Hence the sets agree \emph{after} the two-prime exclusion. The same exponent can still distinguish the rules. At $s=1$, 1 wins weakly and 2 is the largest winner. For $s>1$, 1 is the unique winner. This derivation needs no equivalence with the MathOverflow formulation.
+
+\sect{9}{Sources and credit}
+{\small
+\href{https://doi.org/10.1112/plms/s2_14.1.347}{S. Ramanujan, \emph{Highly Composite Numbers} (1915)}, \S\S32, 36, uses the largest winner and asserts the prime ratio.
+\href{https://wwwhomes.uni-bielefeld.de/achim/HCN/hcnHR.pdf\#page=17}{J.-L. Nicolas, \emph{Highly composite numbers and the Riemann hypothesis}}, manuscript \S3, Remark 3.4 and Proposition 3.7, isolates the double threshold for weak winners.
+
+The \href{https://github.com/lefttosolve2/open-math-agents/tree/efd9f219734fd1719e0741ccba32058836d4cb1f}{formal statement} is by @Dugongue, the reduction by @Gallium71 and H1 by @DPS0340. The two-prime proof combines @LordMike's reduction, @ppleskov's rational case and OpenAI's four exponentials theorem. The formal construction of maxima draws on @julianibarz. The local proof supplies H2 and the OEIS conclusions. Full revisions and credits accompany the Lean sources. The root is \texttt{OMA.S\_oeis\_a000705.main} and the indexed result is \texttt{OEIS705.a000705}.
+\par}
+\end{document}

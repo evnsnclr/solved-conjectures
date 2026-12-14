@@ -1,0 +1,240 @@
+theorem OMA.S_oeis_a000705.main :
+  forall (m n : Nat),
+  OMA.S_oeis_a000705.IsSHC m → OMA.S_oeis_a000705.IsSHC n → LT.lt m n → (forall (k : Nat),
+    LT.lt m k → LT.lt k n → Not (OMA.S_oeis_a000705.IsSHC k)) →
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m))) :=
+  _
+
+theorem OEIS705.one_isSHC : OMA.S_oeis_a000705.IsSHC (OfNat.ofNat 1) := _
+
+theorem OEIS705.two_isSHC : OMA.S_oeis_a000705.IsSHC (OfNat.ofNat 2) := _
+
+theorem OEIS705.member_iff (n : Nat) :
+  Iff (OEIS705.Member n) (And (LT.lt (OfNat.ofNat 1) n) (OMA.S_oeis_a000705.IsSHC n)) :=
+  _
+
+theorem OEIS705.has_maximum (ε : Real) (hε : LT.lt (OfNat.ofNat 0) ε) :
+  Exists
+    (fun (n : Nat) =>
+    And (LE.le (OfNat.ofNat 1) n)
+      (And
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors n))) (HPow.hPow (Nat.cast n) ε)))
+        (forall (p : Nat),
+        Nat.Prime p → Eq (DFunLike.coe (Nat.factorization n) p)
+          (Nat.floor (HDiv.hDiv (OfNat.ofNat 1) (HSub.hSub (HPow.hPow (Nat.cast p) ε) (OfNat.ofNat 1))))))) :=
+  _
+
+theorem OEIS705.infinite : Set.Infinite (Set.ofPred (fun (n : Nat) => OEIS705.Member n)) := _
+
+theorem OEIS705.consecutive (m n : Nat) (hm : OEIS705.Member m) (hn : OEIS705.Member n) (hmn : LT.lt m n)
+  (hnext : (forall (k : Nat), LT.lt m k → LT.lt k n → Not (OEIS705.Member k))) :
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m))) :=
+  _
+
+theorem OEIS705.first_factor : Eq (OEIS705.factor (OfNat.ofNat 1)) (OfNat.ofNat 2) := _
+
+theorem OEIS705.a000705 (n : Nat) (hn : LT.lt (OfNat.ofNat 0) n) :
+  And (Nat.Prime (OEIS705.factor n))
+    (Eq (Nat.nth OEIS705.Member (HSub.hSub n (OfNat.ofNat 1)))
+      (Finset.prod (Finset.range n) (fun (i : Nat) => OEIS705.factor (HAdd.hAdd i (OfNat.ofNat 1))))) :=
+  _
+
+theorem OEIS705.prefix_characterization :
+  And (ExistsUnique (fun (u : Nat → Nat) => OEIS705.Prefix u))
+    (forall (u : Nat → Nat),
+    OEIS705.Prefix u → And (Eq (u (OfNat.ofNat 0)) (OfNat.ofNat 2)) (forall (i : Nat), Nat.Prime (u i))) :=
+  _
+
+theorem OEIS705.same_exponent :
+  forall {m n : Nat} {t : Real},
+  LT.lt (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 1) m → LT.lt m n → OEIS705.Wins t m → OEIS705.Wins t n → Exists
+    (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m))) :=
+  _
+
+theorem OEIS705.no_three :
+  forall {i m n : Nat} {t : Real},
+  LT.lt (OfNat.ofNat 0) t → LE.le (OfNat.ofNat 1) i → LT.lt i m → LT.lt m n → OEIS705.Wins t i → OEIS705.Wins
+      t m →
+  OEIS705.Wins t n → False :=
+  _
+
+theorem OEIS705.all_iff_largest (m : Nat) : Iff (OMA.S_oeis_a000705.IsSHC m) (OEIS705.Largest m) := _
+
+theorem OEIS705.boundary_tie :
+  And (OEIS705.Wins (OfNat.ofNat 1) (OfNat.ofNat 1))
+    (And (OEIS705.Wins (OfNat.ofNat 1) (OfNat.ofNat 2))
+      (Eq (OEIS705.score (OfNat.ofNat 1) (OfNat.ofNat 1)) (OEIS705.score (OfNat.ofNat 1) (OfNat.ofNat 2)))) :=
+  _
+
+theorem OEIS705.crossing_wins (i : Nat) :
+  And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing i))
+    (And (OEIS705.Wins (OEIS705.crossing i) (OEIS705.productAt i))
+      (OEIS705.Wins (OEIS705.crossing i) (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))))) :=
+  _
+
+theorem OEIS705.first_window_check :
+  And (Eq (OEIS705.crossing (OfNat.ofNat 0)) (OfNat.ofNat 1)) (Not (OEIS705.Wins (OfNat.ofNat 2) (OfNat.ofNat 2))) :=
+  _
+
+theorem OEIS705.parameter_windows (i : Nat) :
+  And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing (HAdd.hAdd i (OfNat.ofNat 1))))
+    (And (LT.lt (OEIS705.crossing (HAdd.hAdd i (OfNat.ofNat 1))) (OEIS705.crossing i))
+      (forall (t : Real),
+      And
+        (Iff (OEIS705.Wins t (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))))
+          (And (LE.le (OEIS705.crossing (HAdd.hAdd i (OfNat.ofNat 1))) t) (LE.le t (OEIS705.crossing i))))
+        (And
+          (Iff
+            (And (OEIS705.Wins t (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))))
+              (forall (k : Nat),
+              LT.lt (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))) k → LT.lt (OEIS705.score t k)
+                (OEIS705.score t (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))))))
+            (And (LT.lt (OEIS705.crossing (HAdd.hAdd i (OfNat.ofNat 1))) t) (LE.le t (OEIS705.crossing i))))
+          (Iff
+            (And (OEIS705.Wins t (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))))
+              (forall (k : Nat),
+              LE.le (OfNat.ofNat 1) k → Ne k (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))) → LT.lt
+                (OEIS705.score t k) (OEIS705.score t (OEIS705.productAt (HAdd.hAdd i (OfNat.ofNat 1))))))
+            (And (LT.lt (OEIS705.crossing (HAdd.hAdd i (OfNat.ofNat 1))) t) (LT.lt t (OEIS705.crossing i))))))) :=
+  _
+
+theorem OEIS705.valuation_visits (p i : Nat) :
+  Eq (DFunLike.coe (Nat.factorization (OEIS705.productAt i)) p) (OEIS705.visits p i) :=
+  _
+
+theorem OEIS705.threshold_order :
+  And (StrictAnti OEIS705.crossing)
+    (And
+      (forall (i : Nat),
+      And (LT.lt (OfNat.ofNat 0) (OEIS705.crossing i))
+        (forall (p a : Nat),
+        Eq (OEIS705.factor (HAdd.hAdd i (OfNat.ofNat 1))) p → Eq (HAdd.hAdd (OEIS705.visits p i) (OfNat.ofNat 1))
+            a →
+        Eq (HPow.hPow (Nat.cast p) (OEIS705.crossing i))
+          (HDiv.hDiv (HAdd.hAdd (Nat.cast a) (OfNat.ofNat 1)) (Nat.cast a))))
+      (forall (p a : Nat),
+      Nat.Prime p → LT.lt (OfNat.ofNat 0) a → ExistsUnique
+        (fun (i : Nat) =>
+        And (Eq (OEIS705.factor (HAdd.hAdd i (OfNat.ofNat 1))) p)
+          (Eq (HAdd.hAdd (OEIS705.visits p i) (OfNat.ofNat 1)) a)))) :=
+  _
+
+theorem OMA.R_oeis_a000705_R1.main (a._@._internal._hyg.0 : OMA.R_oeis_a000705_R1.H1)
+  (a._@._internal._hyg.0 : OMA.R_oeis_a000705_R1.H2) (m n : Nat) (a._@._internal._hyg.0 : OMA.S_oeis_a000705.IsSHC m)
+  (a._@._internal._hyg.0 : OMA.S_oeis_a000705.IsSHC n) (a._@._internal._hyg.0 : LT.lt m n)
+  (a._@._internal._hyg.0 : (forall (k : Nat), LT.lt m k → LT.lt k n → Not (OMA.S_oeis_a000705.IsSHC k))) :
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m))) :=
+  _
+
+theorem OMA.R_oeis_a000705_R1.adjacent_common_support (A B : Nat → Real)
+  (hB : (forall (i j : Nat), LE.le (OfNat.ofNat 1) i → LT.lt i j → LT.lt (B i) (B j))) :
+  forall {m n : Nat},
+  LE.le (OfNat.ofNat 1) m → LE.le (OfNat.ofNat 1) n → LT.lt m n → Exists
+      (fun (α : Real) =>
+      And (LT.lt (OfNat.ofNat 0) α)
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le (HSub.hSub (A k) (HMul.hMul α (B k)))
+          (HSub.hSub (A m) (HMul.hMul α (B m))))) →
+  Exists
+      (fun (β : Real) =>
+      And (LT.lt (OfNat.ofNat 0) β)
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le (HSub.hSub (A k) (HMul.hMul β (B k)))
+          (HSub.hSub (A n) (HMul.hMul β (B n))))) →
+  (forall (j : Nat),
+    LT.lt m j → LT.lt j n → Not
+      (Exists
+        (fun (t : Real) =>
+        And (LT.lt (OfNat.ofNat 0) t)
+          (forall (k : Nat),
+          LE.le (OfNat.ofNat 1) k → LE.le (HSub.hSub (A k) (HMul.hMul t (B k)))
+            (HSub.hSub (A j) (HMul.hMul t (B j))))))) →
+  Exists
+    (fun (t : Real) =>
+    And (LT.lt (OfNat.ofNat 0) t)
+      (And
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le (HSub.hSub (A k) (HMul.hMul t (B k))) (HSub.hSub (A m) (HMul.hMul t (B m))))
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le (HSub.hSub (A k) (HMul.hMul t (B k)))
+          (HSub.hSub (A n) (HMul.hMul t (B n)))))) :=
+  _
+
+theorem OMA.R_oeis_a000705_R1.shc_common_exponent (m n : Nat) (hm : OMA.S_oeis_a000705.IsSHC m)
+  (hn : OMA.S_oeis_a000705.IsSHC n) (hmn : LT.lt m n)
+  (hnext : (forall (k : Nat), LT.lt m k → LT.lt k n → Not (OMA.S_oeis_a000705.IsSHC k))) :
+  Exists
+    (fun (ε : Real) =>
+    And (LT.lt (OfNat.ofNat 0) ε)
+      (And
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors m))) (HPow.hPow (Nat.cast m) ε)))
+        (forall (k : Nat),
+        LE.le (OfNat.ofNat 1) k → LE.le
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors k))) (HPow.hPow (Nat.cast k) ε))
+          (HDiv.hDiv (Nat.cast (Finset.card (Nat.divisors n))) (HPow.hPow (Nat.cast n) ε))))) :=
+  _
+
+theorem OMA.oeisH1 : OMA.R_oeis_a000705_R1.H1 := _
+
+theorem OMA.oeisH2 : OMA.R_oeis_a000705_R1.H2 := _
+
+theorem OMA.threshold_base_two :
+  forall {p a : Nat},
+  Nat.Prime p → LT.lt (OfNat.ofNat 0) a → (forall {ε : Real},
+  LE.le (OfNat.ofNat 1) ε → Eq (HPow.hPow (Nat.cast p) ε)
+      (HDiv.hDiv (HAdd.hAdd (Nat.cast a) (OfNat.ofNat 1)) (Nat.cast a)) →
+  Eq p (OfNat.ofNat 2)) :=
+  _
+
+theorem ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture (p q : Nat) (x : Real)
+  (hp : Nat.Prime p) (hq : Nat.Prime q) (hpq : Ne p q)
+  (hr₁ : Exists (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)))
+  (hr₂ : Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂))) :
+  Exists (fun (k : Int) => Eq x (Int.cast k)) :=
+  _
+
+theorem OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main (a._@._internal._hyg.0 :
+    OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H1)
+  (a._@._internal._hyg.0 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H2)
+  (p q : Nat) (x : Real) (hp : Nat.Prime p) (hq : Nat.Prime q) (hpq : Ne p q)
+  (hr₁ : Exists (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)))
+  (hr₂ : Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂))) :
+  Exists (fun (k : Int) => Eq x (Int.cast k)) :=
+  _
+
+theorem OMA.fourForR1 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H1 := _
+
+theorem OMA.originalH2 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H2 := _
+
+theorem OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture (x y : Fin (OfNat.ofNat 2) → Complex)
+  (a._@._internal._hyg.0 : LinearIndependent Rat x) (a._@._internal._hyg.0 : LinearIndependent Rat y) :
+  Exists
+    (fun (i : Fin (OfNat.ofNat 2)) =>
+    Exists (fun (j : Fin (OfNat.ofNat 2)) => Transcendental Rat (Complex.exp (HMul.hMul (x i) (y j))))) :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled.{u} :
+  OAI.NumberTheory.Transcendence.Exponential.LogAI :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled :
+  OAI.NumberTheory.Transcendence.MixedTate.FourExponentials :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep (a._@._internal._hyg.0 :
+    OAI.NumberTheory.Transcendence.Exponential.LogAI) :
+  OAI.NumberTheory.Transcendence.MixedTate.FourExponentials :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

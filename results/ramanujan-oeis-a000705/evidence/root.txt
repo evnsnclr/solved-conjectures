@@ -1,0 +1,44 @@
+loaded_modules=12076 import_ms=23310
+target=OMA.S_oeis_a000705.main origin=RamanujanOEIS kind=theorem type_hash=3913873535
+initial_targets=#[OMA.S_oeis_a000705.main]
+closure phase=0 seen=20000 queued=22458
+closure phase=0 seen=40000 queued=47602
+closure phase=0 seen=60000 queued=68645
+closure phase=0 seen=80000 queued=86657
+closure phase=0 seen=100000 queued=105224
+closure phase=0 seen=120000 queued=122119
+type_value_closure=132880
+closure phase=1 seen=20000 queued=133309
+closure phase=1 seen=40000 queued=133629
+closure phase=1 seen=60000 queued=133828
+closure phase=1 seen=80000 queued=134009
+closure phase=1 seen=100000 queued=134211
+closure phase=1 seen=120000 queued=134367
+closure_size=134457 direct=132880 additional_support=1577 modules=3850 oai_decls=21954
+inductives=2156 constructors=2375 recursors=2158 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+four_exponentials_conjecture_direct=true in_full_closure=true
+upstream_origin=AE.FourExponentials kind=theorem type_hash=531109685
+upstream_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+required_path=OMA.S_oeis_a000705.main -> OMA.R_oeis_a000705_R1.main
+required_path=OMA.S_oeis_a000705.main -> OMA.R_oeis_a000705_R1.main -> OMA.R_oeis_a000705_R1.shc_common_exponent
+required_path=OMA.S_oeis_a000705.main -> OMA.R_oeis_a000705_R1.main -> OMA.R_oeis_a000705_R1.shc_common_exponent -> OMA.R_oeis_a000705_R1.adjacent_common_support
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH1
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> OMA.threshold_base_two
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.originalH2
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep
+required_path=OMA.S_oeis_a000705.main -> OMA.oeisH2 -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled
+literal_application_of_R1_to_H1_and_H2=true
+final_type_matches_reduction=true
+preflight_success elapsed_ms=30904
+kernel_start empty=0 trust=0 declarations=134457
+kernel_success checked=134457 generated_extras=0 elapsed_ms=231199
+audit_success target=OMA.S_oeis_a000705.main mode=final elapsed_ms=262112

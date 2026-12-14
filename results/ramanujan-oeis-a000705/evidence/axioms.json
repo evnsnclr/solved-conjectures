@@ -1,0 +1,137 @@
+{
+  "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.a000705": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.all_iff_largest": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.boundary_tie": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.consecutive": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.crossing_wins": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.first_factor": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.first_window_check": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.has_maximum": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.infinite": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.member_iff": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.no_three": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.one_isSHC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.parameter_windows": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.prefix_characterization": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.same_exponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.threshold_order": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.two_isSHC": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OEIS705.valuation_visits": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OMA.R_oeis_a000705_R1.main": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OMA.R_oeis_a000705_R1.shc_common_exponent": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OMA.S_oeis_a000705.main": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OMA.oeisH1": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OMA.oeisH2": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "OMA.threshold_base_two": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

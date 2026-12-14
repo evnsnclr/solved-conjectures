@@ -1,0 +1,319 @@
+{
+  "target": "OMA.S_oeis_a000705.main",
+  "lean": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "openai": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "application": {
+    "AE/FourExponentials": {
+      "object": "c7e1fae3eee7360c7ddfde9d7035961b338333d93fce7bfd9f47c9cb19fb4019",
+      "source": "9d925ade608eae5ca15315a46cd9bb36b6011ed1e87fab2505113421c205eb27"
+    },
+    "AE/H1": {
+      "object": "abf08a20252dfae6593a395843e5273e88eca94bc4f376bb05cafb11d70a76bb",
+      "source": "b1465d73e3ae64bb976084d19f995e51e59bf9508286926c67a0d48b1c08a38e"
+    },
+    "AE/JointFour": {
+      "object": "4d8e18f9b757d2be99dfd019281198de87983d52ad072936b916a0bde928262e",
+      "source": "40bdea28cc42f5dff263279f7a369d6cdb7e4e53de97ec5c2061ed9f45aa4297"
+    },
+    "AE/Original": {
+      "object": "8f812fc22513a81ff1e57c948dc8d30b2784c5cc54aeba666c809f1dd7daa5c2",
+      "source": "b1f7cbc7b756cb7ce6fbbb6eeaa77262772c18d54e0f8350f08f700cfb0027ff"
+    },
+    "AE/Reduction": {
+      "object": "23fdbab9293fb2f8304ceca8d1926605a66020837782f5d1cfd438de8e7816d3",
+      "source": "8edae090ffe2e0735e71ac4e2b83ab4680a4787a0b36f25a8c506c5fd5574ccd"
+    },
+    "AlaogluErdos": {
+      "object": "2f2d8861b540924a3b4c640b6feedcafdb58dabc8403ad94eef0cc493ebf9927",
+      "source": "58a6563cd3455918d7e323b0e1f656da769fc896328a4be8250d57718f67d595"
+    },
+    "CheckEvents": {
+      "object": "6f131de2fe89aa609695507bc1b42805367072938925fa8248cdab8150b8ce21",
+      "source": "578dbd1ccee260bb61d58cadc2af0c63ec1d9d4050281dc0c824acc0d4c4ef4a"
+    },
+    "CheckRoot": {
+      "object": "8d204ce54ce5f98b813ee4dcc11614a24d6644fd4fbfbc1d89b99e6abd920a4b",
+      "source": "1dc4f7579013b79a5fa2079ce9e5ba2c24003e89cd6106a0da9ed99e9f1b2aa2"
+    },
+    "CheckSuite": {
+      "object": "a149742af34df22e6ffd4e5a642df0c2855963672fe95b15b67bcead3bedeab0",
+      "source": "20d08b42b63a2192bba89c520cbdc14aeacc821e34671dc0d24e4def1213ce08"
+    },
+    "DeepReference": {
+      "object": "7ede5348fd2d435740ce9dbb3021ff37d6a9f40861c593a80e2935bdd0eacab5",
+      "source": "9a802215c05b13eb2fc940a50cf0d208a63692b37bab46b777010e9ba309c811"
+    },
+    "Events": {
+      "object": "0e6367dc47748c59ea1230523b7841336cf914cdf02b6ffa03b2a2002ecd0006",
+      "source": "ff355a06cd570582accac845f5f922a82a2d46fd6df5c9d1cb85acdae02f9398"
+    },
+    "Historical": {
+      "object": "d25df6e00808e7cad1fa8d57d5b8eb21b7a203774c0b390f4511a38f9c5e11af",
+      "source": "b9df6107576223af5bfc013e56a66194c40d5fffb9d6c8319918b807325e82cf"
+    },
+    "Intervals": {
+      "object": "a90c3887e76be4c979aeacb679e381d8e5d0ac1df1d22d791f63370721ebed03",
+      "source": "81348b9bece66e3bc1c20729653cbfcfceda815eb71f4c0a5b532c04c6fb2fd3"
+    },
+    "OEIS/Definition": {
+      "object": "ec722aadb532eb45994e64018c86ac70ef030667364a0c3b02b5778b1765c9a5",
+      "source": "6dff62c5af87863190561baaf6b7392423e756fe60243afa8a0c1e97a214084f"
+    },
+    "OEIS/Domain": {
+      "object": "2c374ff1be1f56b424fd19c3d89282fa3f41b9bd2b847d491afdc11107491e01",
+      "source": "1f9409ad872d235ddfbcc1c78cd487da1aa2278a1192e004f61844640da79634"
+    },
+    "OEIS/Existence": {
+      "object": "fb5c1af17c05eada7fcaab29a77108a793c5aff0bf56b663659486f781aae789",
+      "source": "982ad91d55a8f52fcd942a45d4bb1ff872e09e2156924d1f0f76980507f70897"
+    },
+    "OEIS/H1": {
+      "object": "105454a1752920440171fa8ae34dcad29f9fbc65fb6bc609eb7cdaafc32e5f2b",
+      "source": "844be8693a6bdec9e37dbe8dc391da3a6bb5aad31d166c8ebb34fdfb3001c49e"
+    },
+    "OEIS/Reduction": {
+      "object": "2429660465db58e0af2f199e9db99dcfb38bcc785816b63f5d3617cbe0a46bb3",
+      "source": "508b47c5b900c7dfd1f5c16e06dcb62eb6852c0bed6dc0e9374b28be56032fe2"
+    },
+    "OEISAll": {
+      "object": "240e23f9f04a4f2650c1d92fb0449b3f5e09580401ab14ceadcd1889157aafb2",
+      "source": "fd72f04cf990c335fe30bbfb4950d7093a099e49f4316024ebcf36e4a1e993d4"
+    },
+    "Prefix": {
+      "object": "8ba4d6b772ae9adb70e7e407f7730ae63529f411f5a2dc7a56ac1cadc1751c44",
+      "source": "313a46849c39f20d63a2e4cf6b761e9d517abc7c85a8e74d34cc5b015b73f2f3"
+    },
+    "RamanujanOEIS": {
+      "object": "23b59cc1c5ce76ae0c04864cbe8349c9d3193844a8c840d707b7cf38940bdc1e",
+      "source": "da74863feba72c4517635f98982f7da4b9a3be35b14aeaac7bd06eb660e82847"
+    },
+    "Reference": {
+      "object": "b407c266c5146f731e309870eb4335c031d1356c5f165cccc3ffdf1200ba4034",
+      "source": "b093dd02a577beffa328c90a507bc3d56a27215d29158fc246e55ebf92432854"
+    },
+    "Sequence": {
+      "object": "b0c9db9a2f2f5932e6a14a1e296b0e15dc008df66d8680b9f14d0b4e5a704d57",
+      "source": "0e989cc0954d5d03a778a4c0e07fc3dc52eeffb8b152e0784ad50f82668e068d"
+    },
+    "Threshold": {
+      "object": "7ba04b4f7257a1d8f3a81c28ce9d4c42e3850bd06ddefddba7151fd6cf349687",
+      "source": "683da304c1fa166279eeefd944766b269fdd09a937a5202cf7c378b678f0a1a9"
+    },
+    "ThresholdTest": {
+      "object": "3d2c17809ec58f78eb2f63f5678b8b951ccce07083a5f9ebbfec744d22c98a8a",
+      "source": "1f47518479b1e68581928fe210e74652747aa0297668a4b4ff6f40518846b32f"
+    }
+  },
+  "suite": {
+    "declarations": 134662,
+    "end": "2026-12-14T04:30:06.143326+00:00",
+    "inventory": "17f521583c36bfb866c267810babbe74296bd47e9dcfe69e8e95429be189fdaa",
+    "log": "63f4d065149b56ba1982605644211bbb3a3c1a0117bcea14eb12b37d9a50ea09",
+    "mode": "suite",
+    "proof": "OMA.S_oeis_a000705.main",
+    "source": "913de8309cb5b9e96e1db2f52dd655df74e764892766deac8de3757cebb96f38"
+  },
+  "root": {
+    "counts": {
+      "direct": 132880,
+      "support": 1577
+    },
+    "declarations": "3ef4e0811e47a23fef6c755b9b268880edc01b23e709819e44bc5fa37eeabbc1",
+    "direct_path_overlap": 11,
+    "groups": {
+      "Lean distribution": 150,
+      "clean OpenAI": 597,
+      "clean application": 11,
+      "prebuilt Mathlib and packages": 3092
+    },
+    "job": "reviewroot1",
+    "module_digests_checked": 11532,
+    "module_order": true,
+    "module_origin_mismatches": 0,
+    "module_paths": "37eb8c946ec2d1831362a1302feefc8f9111ec0cd2f4bb1f87715ce654586ae3",
+    "named_native_paths": 14,
+    "old_declarations": "3ef4e0811e47a23fef6c755b9b268880edc01b23e709819e44bc5fa37eeabbc1",
+    "origin_job": "revieworigin1",
+    "paths_changed_by_original_location": {
+      "canary": 5,
+      "leanout": 597,
+      "targets": 6
+    },
+    "replay_end": "09f4ec715f6c25214baec337d681619bda8f04001e6da34a5fb4f59c1733dbd2",
+    "same_declarations": true,
+    "trace_end": "acd0eb80b538ae06a5868ffb454a12622b8e493c93af92ced4295d860298199d"
+  },
+  "export": {
+    "end": "2026-12-14T04:31:51.764557+00:00",
+    "mode": "proof",
+    "original": "db65887f62abdddb29f556cc40d13d35783f2b9be3ffa2c166e3f381582c5775",
+    "original_raw": "0703530df756bc6d9102797c429212b15fbbe2807fb0fc60271483d0c77c0c58",
+    "packed": "db65887f62abdddb29f556cc40d13d35783f2b9be3ffa2c166e3f381582c5775",
+    "raw": "0703530df756bc6d9102797c429212b15fbbe2807fb0fc60271483d0c77c0c58"
+  },
+  "nanoda": {
+    "proof": {
+      "stage": "Nanoda proof",
+      "started": "2026-12-14T03:28:29.982752+00:00",
+      "inputs": {
+        "verify.py": "f19c7f4b4c7d0e736eeb70b80a0a352c0cb3130071d1b8066059e091dcddba0d",
+        "claims.py": "805372d945e366f854ffe55573349ddc9c8af4b9a94eae02a14c44462b9026aa",
+        "config.json": "fa849ba5c5f35b55b39c120d6ac02526c340a5dacc0623c0a72af20d841d98c0",
+        "nanoda_bin": "d935f5b79604c0d529c30b9604f66a8d7ef379b66922b5007a2454b9313bc11f",
+        "proof.ndjson.zst": "db65887f62abdddb29f556cc40d13d35783f2b9be3ffa2c166e3f381582c5775"
+      },
+      "checker_code": 0,
+      "reader_code": 0,
+      "end": "2026-12-14T03:33:46.591199+00:00",
+      "verdict": "PASS",
+      "declarations": 134662,
+      "printed": "beedc5226539ee551b5f74f788124b99478d0bca83a9ac3d0d8a80cdcbc10da6",
+      "log": "f572032c0cc40eb2770a4ade73e3f81d5daa3dc3c3c5d8b64c080e96025c6bb3"
+    },
+    "reference": {
+      "stage": "Nanoda reference",
+      "started": "2026-12-14T03:08:43.994726+00:00",
+      "inputs": {
+        "verify.py": "f19c7f4b4c7d0e736eeb70b80a0a352c0cb3130071d1b8066059e091dcddba0d",
+        "claims.py": "805372d945e366f854ffe55573349ddc9c8af4b9a94eae02a14c44462b9026aa",
+        "config.json": "29e6cd272c6d777f9e9a7f082f148f347c8951463caeb9a248148d1ccde847f3",
+        "nanoda_bin": "d935f5b79604c0d529c30b9604f66a8d7ef379b66922b5007a2454b9313bc11f",
+        "reference.ndjson.zst": "da31877618238cbea9cb5f7550f647914cb37a0ece93cc92ab05540e977f9f3b"
+      },
+      "checker_code": 0,
+      "reader_code": 0,
+      "end": "2026-12-14T03:08:50.796838+00:00",
+      "verdict": "PASS",
+      "declarations": 18743,
+      "printed": "c843003f5315df2146d51816695b5046e63f8a2ef0e941feaaf281109680e5d6",
+      "log": "5f08e6191f4e43d207a3a7b29bf5f2cfabff75e585da5e5b4901c7b1ea6e9d1a"
+    }
+  },
+  "archive_replay": {
+    "archive": "2ce53c7663a1506ebf03f21dd4edd37471e3d98d2ea1c7a487082ff5ff67fb4a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "checker": "2f716c199f699d95a14ccc3650b6646bd3bff292c9044e6639d83a08a9e9758b",
+    "declarations": {
+      "proof": 134662,
+      "reference": 18743
+    },
+    "differences": 0,
+    "end": "2026-12-14T04:13:34.562413+00:00",
+    "plan": "ed63dd92afc29f13839190102ff83f8fd9b99dc44948e45c6dd7cb539608e537",
+    "receipts": {
+      "comparison": "3bdb8b5fb62e1edab0bb807c3f6c18e569f79b5379ad33cdca355998bb7a3eeb",
+      "proof": "913a01b1dd7b5b80c743f863fc3726ab6124e2ed770146c10ceded36637a477f",
+      "reference": "fb91b1176c8b7fedb95b14a77c0a440e44db7f3bd68c6f592dc74fe247bbb2a1"
+    },
+    "root": "OMA.S_oeis_a000705.main",
+    "shared": 18711,
+    "start": "2026-12-14T04:03:34.789050+00:00",
+    "steps": {
+      "build": "2be8c607f3260d86bda9e7aad53165bae730b5aa576e8faf59034534a5a6c84b",
+      "comparison": "551a954e4c406362218ea04481e24c51e38c34ea5584c665da27db7c91f5d7c2",
+      "proof": "8146776c2c5fc50d841498493036609e91f77527a44fb9aa735e9c3dd4bd8725",
+      "reference": "29288ffe74b71ad163ed3cd945a61346d9fd4614d141e738cc9058e0b15c7bdc"
+    },
+    "verdict": "PASS"
+  },
+  "independent_replay": {
+    "checker": "3f467f4fea2e0259ca4ac2c520b6c3819b2ea67d202cb135e939aeca267055a9",
+    "proof": "db65887f62abdddb29f556cc40d13d35783f2b9be3ffa2c166e3f381582c5775",
+    "reference": "da31877618238cbea9cb5f7550f647914cb37a0ece93cc92ab05540e977f9f3b",
+    "receipt": {
+      "proof": "72967b88c6ea178d1594aec3b00c064c42cc186e216b9664a09208b1677d68c8",
+      "reference": "2b9f5b5019ff2aca53186e813f4ca6292c208cd2349434dc066849faec9afc03",
+      "comparison": "fea6c09dfdca9fff209b85aa1ee188767b44627c28c3e99b707f069699dd6244"
+    }
+  },
+  "sha256": {
+    "lean/AE/FourExponentials.lean": "9d925ade608eae5ca15315a46cd9bb36b6011ed1e87fab2505113421c205eb27",
+    "lean/AE/H1.lean": "b1465d73e3ae64bb976084d19f995e51e59bf9508286926c67a0d48b1c08a38e",
+    "lean/AE/JointFour.lean": "40bdea28cc42f5dff263279f7a369d6cdb7e4e53de97ec5c2061ed9f45aa4297",
+    "lean/AE/Original.lean": "b1f7cbc7b756cb7ce6fbbb6eeaa77262772c18d54e0f8350f08f700cfb0027ff",
+    "lean/AE/Reduction.lean": "8edae090ffe2e0735e71ac4e2b83ab4680a4787a0b36f25a8c506c5fd5574ccd",
+    "lean/AlaogluErdos.lean": "58a6563cd3455918d7e323b0e1f656da769fc896328a4be8250d57718f67d595",
+    "lean/Events.lean": "ff355a06cd570582accac845f5f922a82a2d46fd6df5c9d1cb85acdae02f9398",
+    "lean/Historical.lean": "b9df6107576223af5bfc013e56a66194c40d5fffb9d6c8319918b807325e82cf",
+    "lean/Intervals.lean": "81348b9bece66e3bc1c20729653cbfcfceda815eb71f4c0a5b532c04c6fb2fd3",
+    "lean/LICENSE-FormalConjectures": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "lean/LICENSE-LTS": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "lean/LICENSE-Mathlib": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "lean/LICENSE-OpenAI-Lean": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "lean/NOTICE-LTS": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "lean/OEIS/Definition.lean": "6dff62c5af87863190561baaf6b7392423e756fe60243afa8a0c1e97a214084f",
+    "lean/OEIS/Domain.lean": "1f9409ad872d235ddfbcc1c78cd487da1aa2278a1192e004f61844640da79634",
+    "lean/OEIS/Existence.lean": "982ad91d55a8f52fcd942a45d4bb1ff872e09e2156924d1f0f76980507f70897",
+    "lean/OEIS/H1.lean": "844be8693a6bdec9e37dbe8dc391da3a6bb5aad31d166c8ebb34fdfb3001c49e",
+    "lean/OEIS/Reduction.lean": "508b47c5b900c7dfd1f5c16e06dcb62eb6852c0bed6dc0e9374b28be56032fe2",
+    "lean/OEISAll.lean": "fd72f04cf990c335fe30bbfb4950d7093a099e49f4316024ebcf36e4a1e993d4",
+    "lean/Prefix.lean": "313a46849c39f20d63a2e4cf6b761e9d517abc7c85a8e74d34cc5b015b73f2f3",
+    "lean/RamanujanOEIS.lean": "da74863feba72c4517635f98982f7da4b9a3be35b14aeaac7bd06eb660e82847",
+    "lean/Sequence.lean": "0e989cc0954d5d03a778a4c0e07fc3dc52eeffb8b152e0784ad50f82668e068d",
+    "lean/Threshold.lean": "683da304c1fa166279eeefd944766b269fdd09a937a5202cf7c378b678f0a1a9",
+    "lean/checks/CheckEvents.lean": "578dbd1ccee260bb61d58cadc2af0c63ec1d9d4050281dc0c824acc0d4c4ef4a",
+    "lean/checks/CheckRoot.lean": "1dc4f7579013b79a5fa2079ce9e5ba2c24003e89cd6106a0da9ed99e9f1b2aa2",
+    "lean/checks/CheckSuite.lean": "20d08b42b63a2192bba89c520cbdc14aeacc821e34671dc0d24e4def1213ce08",
+    "lean/checks/DeepReference.lean": "9a802215c05b13eb2fc940a50cf0d208a63692b37bab46b777010e9ba309c811",
+    "lean/checks/Reference.lean": "b093dd02a577beffa328c90a507bc3d56a27215d29158fc246e55ebf92432854",
+    "lean/checks/ReplaySuite.lean": "b455ae60b5321590dab294d8511c36eaa971caed80fe0853ab6f45ce1a0bce30",
+    "lean/checks/ThresholdTest.lean": "1f47518479b1e68581928fe210e74652747aa0297668a4b4ff6f40518846b32f",
+    "lean/lake-manifest.json": "ca377054455487a07335711dfdfd4dd6d06a5be14f5ffb37a64352692d28eb63",
+    "lean/lakefile.toml": "dfee94dfe1f22c6c3eb2e2a43c1f963a83b957a3756d65ef7a1b963f2a4796a9",
+    "lean/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "lean/rebuild.py": "1d38ea7153bbf71e3f30cf8eabe95571e28a121a5990b098a6f81dd47a5a3a64",
+    "lean/reproduce.py": "fbdbd70f55841ee809c99fa0523aacad1c369391ffaa65ca356ec1935d25cb9f",
+    "lean/selected.json": "9ac6c864b4559cb4ec60713d157954b17b0ab66cac4070412ca78a9868bdc23e",
+    "certificate/Aligned.lean": "ea8ee9773c021bef7d0c96ac42b6ce91cc5412a5052bded545b12d45c6b0a715",
+    "certificate/CheckEvery.lean": "a4b34450aa323b1746a1307feed1c5b19b4d5ff8940964ab734ff902dcc946b5",
+    "certificate/DeepReference.lean": "9a802215c05b13eb2fc940a50cf0d208a63692b37bab46b777010e9ba309c811",
+    "certificate/Entry.lean": "9b10ca85b296571f309684a1bc80cb1e3806c693ef2123f192ea61039b20028f",
+    "certificate/Every.lean": "c0b7d12c3d43d763958f256f1c3125b6292e582068ae28a23cd5e757c4158429",
+    "certificate/Exact.lean": "943ad041d7aa8931318f5aad225364beee6c0e15ff24a76c3423530fa59266c6",
+    "certificate/Extended.lean": "759675d04e616f1e7b8cd8ddb79e0bdf9b9d07a5951bea5b3d10c5eb8ec12480",
+    "certificate/LICENSE-FormalConjectures": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "certificate/LICENSE-LTS": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "certificate/LICENSE-Lean4Lean": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "certificate/LICENSE-Mathlib": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "certificate/LICENSE-Nanoda": "c8858a5a76440bbca484e134cf7df46385d090dd18b2c58e650f939258802e5b",
+    "certificate/LICENSE-OpenAI-Lean": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "certificate/LICENSE-lean4export": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "certificate/NOTICE-LTS": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "certificate/Recheck.lean": "a644a2e89e9ec87e964203096f051f9b2b6c5686fe522f6e0990abc172cacddb",
+    "certificate/SuiteReference.lean": "11d920ef5d1dbbe4a4c46342192dafbbbe465784bc2ef9831712f4c03ad45861",
+    "certificate/UseAll.lean": "c7f0d5a0e78aaae21ea3887ccb1a7f486f5d2c5009cf7ad962ed511215747088",
+    "certificate/build_checker.py": "176458547a59ea339c6a1a4f38a96bd77c534c2f8e7a0b9ed7bf918e70481272",
+    "certificate/claims.py": "805372d945e366f854ffe55573349ddc9c8af4b9a94eae02a14c44462b9026aa",
+    "certificate/lean4lean_replay.py": "cf98854d550800a7b1d637e1a31962a4a70e84407ce7d7ca20a053593fc6a98a",
+    "certificate/regenerate.py": "5b1790a7b075c4fdf03d000982e44af2df754a2af6aa5f5193f4719ba12b94e4",
+    "certificate/replay.py": "5823aab279e58020439f72322283e0bff14d2cedd0152ed04d66692cb476741c",
+    "certificate/terms.py": "5ca1792e672f811acc1cc956027c01624661518d4e120c0b4217778d6a069abc",
+    "certificate/verify.py": "f19c7f4b4c7d0e736eeb70b80a0a352c0cb3130071d1b8066059e091dcddba0d",
+    "evidence/axiom-rejection.txt": "b0c09c0a587a5c94182df4f36933efde6811a50ef9704b1a568cabc06e2efdf4",
+    "evidence/axioms.json": "ff29afe73e7912e562fb4d151953a3889417f735a4dba3613a8e0da5c8f63615",
+    "evidence/body-rejection.txt": "57bd8461a79b450edfb468209c7c0200ae6207f53ff224e4cb82805d789e6234",
+    "evidence/comparison.json": "2359dabc0bacd5b164d3d6f21bda2ffc0e00991f9f97f54b9e5ca9e649abee33",
+    "evidence/kernel.txt": "56b95a19e3307d647fa2683f051153e52174ee60e0709d469bb9648590bcdae8",
+    "evidence/mutations.json": "f36bd1aec6c924d0a7c85dc6e17acb733e1ceaa7ad4d20ef84b347964ebf03c3",
+    "evidence/proof-checker.txt": "f572032c0cc40eb2770a4ade73e3f81d5daa3dc3c3c5d8b64c080e96025c6bb3",
+    "evidence/proof-config.json": "fa849ba5c5f35b55b39c120d6ac02526c340a5dacc0623c0a72af20d841d98c0",
+    "evidence/proof-printed.txt": "beedc5226539ee551b5f74f788124b99478d0bca83a9ac3d0d8a80cdcbc10da6",
+    "evidence/reference-checker.txt": "5f08e6191f4e43d207a3a7b29bf5f2cfabff75e585da5e5b4901c7b1ea6e9d1a",
+    "evidence/reference-config.json": "29e6cd272c6d777f9e9a7f082f148f347c8951463caeb9a248148d1ccde847f3",
+    "evidence/reference-printed.txt": "c843003f5315df2146d51816695b5046e63f8a2ef0e941feaaf281109680e5d6",
+    "evidence/root.txt": "75dc921afef22679180118d8b3099951eb8bdbfae9e788c9f0d109f338846cf2",
+    "proof/prime-ratios.pdf": "69bfb30bf78a9cc9159c148b57f369ba4d90b93618bd03c8e99e2b8ca93be318",
+    "proof/prime-ratios.tex": "4f021d01230a4b6e82c1e0149de1b1527adef7378cf1e473cac9f21b868cde71",
+    "arithmetic/Extensional.lean": "ac18cab196671adc7addca370bc363030d7ebc038a30c642e21ed29cf04b072f",
+    "arithmetic/LICENSE-LTS": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "arithmetic/NOTICE-LTS": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "arithmetic/ReplayArithmetic.lean": "efbc3f4d15e2dd77f98b9ecf6cc6583dbffa5b4a410beb89e4ec49685054ac08",
+    "arithmetic/question.lean.txt": "2aeb7f3663d9ae936288fdbf04c0251a0e61210053d3b2344e61d4fc18b9a23b",
+    "arithmetic/reproduce.py": "d5a8cddb94c7ba0c4d7a93fb1d9d90eaecf3b081e3bd4d3eb9725c01e1ce1109"
+  }
+}

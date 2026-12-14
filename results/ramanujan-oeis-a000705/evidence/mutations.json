@@ -1,0 +1,18 @@
+{
+  "name": "OMA.S_oeis_a000705.main",
+  "total": 26268617,
+  "differences": [
+    [
+      26234261,
+      {
+        "all": [
+          866987
+        ],
+        "levelParams": [],
+        "name": 866987,
+        "type": 1228991,
+        "value": 25227440
+      }
+    ]
+  ]
+}
