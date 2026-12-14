@@ -1,0 +1,135 @@
+{
+  "end": "2026-12-14T05:26:26+00:00",
+  "id": "verify-02",
+  "lean_sha256": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+  "oai_inventory_sha256": "d64fc235f1e84ffd09c36e724784b78a806938548ed0476b91d5f2f28ce847c9",
+  "oai_oleans": 646,
+  "purpose": "standalone B\u00fcchi proof and replay",
+  "replay_sha256": {
+    "declarations.tsv": "fc434c9a7b510805d957f2f28e43861af436c414e94d2d32ddcb2b13722011e3",
+    "modules.tsv": "084a669526cd7e80de1ab9edf419be1f3c05f76158471feb8d00b89fb8bead76"
+  },
+  "result": "PASS",
+  "sources": {
+    "lean/SHA256SUMS": "e407893bc774b72be5ada5c418e38bc0558b9611dd3d6ece09db0df4337d21b0",
+    "lean/closure.json": "a95b82daa312264e3e0a6b0e10f0a86ae9bf6dde84c9684a98ee78a0b559ca65",
+    "lean/run.py": "9898762676d232adf0d4b30e0fef3fa09b484c2836955b009bc6066fc61e5dfd",
+    "results/buchi/lean/BuchiEquation.lean": "ba8be77b97c5377447fa949a5f038b79e68d08fa5def1103c828aeef439776be",
+    "results/buchi/lean/BuchiEscape.lean": "ba38b6ce01c816c2c958054d4440741f09bf77a01adb6fc1bccbeba02c1e5d06",
+    "results/buchi/lean/BuchiFinish.lean": "41ff7462b77f712b80baeb4d573f982b6c9b388cd15cab24d5ef737ebdf13547",
+    "results/buchi/lean/BuchiForms.lean": "64bcbe9a297dc5356e567afc770af65bd7e2871cec53e06e4e41b51070dbd013",
+    "results/buchi/lean/BuchiHeight.lean": "4b74e4bfe0a2203f08da011bebe6c15261947a115574ea2c0c09d4293ec10662",
+    "results/buchi/lean/BuchiLoss.lean": "50daf113a904d863cfd3ee0a21a67e78c85658a581662954657091974f229e83",
+    "results/buchi/lean/BuchiRadical.lean": "65e67cf68869570156349ad42beb78bdf6ac6b262ed27e958bfcc0b421d03d22",
+    "results/buchi/lean/BuchiReference.lean": "b16b50e7f210460f5ec6b373f3d4e379c2dc6bf5bad3f5feca3d464524aad00a",
+    "results/buchi/lean/BuchiRoot.lean": "eb65c4621cea6eb03bb2ad5974e191dc64203a7a452b9b15bd7a9bf9976260f1",
+    "results/buchi/lean/CompareBuchi.lean": "0a78cb64b65e96869be8cc1b6704421c451ade3e35bce06b4a301c9e797f2b08",
+    "results/buchi/verify.py": "5093450a3bb5970376a38d73cde477494d3e53cf21f6a6f9b136cd7e822ca2cc",
+    "scripts/DependencyReplay.lean": "c7b18cccecdd8a15ff5d9e9921e2e24e5be16e2e6d955ec89cd9766064c9e412"
+  },
+  "stages": [
+    {
+      "end": "2026-12-14T05:22:36+00:00",
+      "exit": 0,
+      "log_sha256": "20f42f897511ec814f7616bd9a193ae7504aa2f52fb05299eb752936eb77ca6e",
+      "stage": "version",
+      "start": "2026-12-14T05:22:36+00:00"
+    },
+    {
+      "end": "2026-12-14T05:22:36+00:00",
+      "exit": 0,
+      "log_sha256": "75954bf2c7f6eb23e655ba88991e270072b4a8bbf97f547cbe47277e1a163c09",
+      "stage": "pins",
+      "start": "2026-12-14T05:22:36+00:00"
+    },
+    {
+      "end": "2026-12-14T05:22:38+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "967999b5ce50f60faa661998027baae24a38dab4a3408f54bef523b67411aeee",
+      "stage": "BuchiReference",
+      "start": "2026-12-14T05:22:36+00:00"
+    },
+    {
+      "end": "2026-12-14T05:22:40+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "fdbfaa2f7eab589223eb449855f7cf65a3a6ad909cab93a1ec13cba5ba5efe0a",
+      "stage": "BuchiFinish",
+      "start": "2026-12-14T05:22:38+00:00"
+    },
+    {
+      "end": "2026-12-14T05:22:43+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "f5d193c371ab433cd4c59bc7fd1ebdbe41de3ba8b79b502c9ed4713d036f4343",
+      "stage": "BuchiEscape",
+      "start": "2026-12-14T05:22:40+00:00"
+    },
+    {
+      "end": "2026-12-14T05:22:51+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "4a4dc03f6a3cc581899da9b6344c2747ec55dcb64e0babbc933ee51f3857f114",
+      "stage": "BuchiForms",
+      "start": "2026-12-14T05:22:43+00:00"
+    },
+    {
+      "end": "2026-12-14T05:22:59+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "7d1023b87969552a10ad3cb383496ffbb8d566a188bdfc3c935aad0a4f330cbd",
+      "stage": "BuchiLoss",
+      "start": "2026-12-14T05:22:51+00:00"
+    },
+    {
+      "end": "2026-12-14T05:23:06+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "cab9015fcc21408fc0055c13ece23c39bde27528bc130e18b3b9ff707d2da12d",
+      "stage": "BuchiRadical",
+      "start": "2026-12-14T05:22:59+00:00"
+    },
+    {
+      "end": "2026-12-14T05:23:14+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "fd36d653ed4ef58331d18efe9d83b840a3de3d34225a4a062d53c9ae174da205",
+      "stage": "BuchiHeight",
+      "start": "2026-12-14T05:23:06+00:00"
+    },
+    {
+      "end": "2026-12-14T05:23:22+00:00",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "e81cbd042cd026aa3c687446d6c92dfe43adbe49fafc66f0fbea66c011f804bf",
+      "stage": "BuchiEquation",
+      "start": "2026-12-14T05:23:14+00:00"
+    },
+    {
+      "end": "2026-12-14T05:23:33+00:00",
+      "exit": 0,
+      "log_sha256": "1f56e3f84cf836a8408c956a5dcb5b175cb97b6027ba5cf33ce66b78b9e92bad",
+      "olean_sha256": "8b0c633703c8de7ac9f28570ff145e4a69beda458875674735e7ae7e079f58bf",
+      "stage": "BuchiRoot",
+      "start": "2026-12-14T05:23:22+00:00"
+    },
+    {
+      "end": "2026-12-14T05:23:50+00:00",
+      "exit": 0,
+      "log_sha256": "1b92c7c25ba129329f9e511ee555ff9e7d1e07a66e487b4e92088a1741957293",
+      "stage": "comparison",
+      "start": "2026-12-14T05:23:33+00:00"
+    },
+    {
+      "end": "2026-12-14T05:26:26+00:00",
+      "exit": 0,
+      "log_sha256": "2af61b0f67306285d61d789c026b8ab2bf89cca60961b7fac34ce36cd39e5a6e",
+      "stage": "kernel",
+      "start": "2026-12-14T05:23:50+00:00"
+    }
+  ],
+  "start": "2026-12-14T05:22:36+00:00",
+  "target": "Buchi.buchi_problem",
+  "version": "Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)"
+}

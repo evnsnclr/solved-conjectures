@@ -1,0 +1,29 @@
+id=lean4lean-01 input=verify-02
+start=2026-12-14T05:33:00Z
+604b836fcfaaef7f98c3439e5c55982c98f16c49004ea2d11fe11d7278bb8ad7  lean4lean.tar.gz
+c9b6f8adf2703d7dc136f142736cf86c9a5cf16e34925f5440a62da1851749e6  Recheck.lean
+ecdf36ea4f0e56b809e38054441077ad67d4d986e445306a645ed39f3f761bc7  recheck
+d4aa8192f4d987c1aa3b0c15e72f9b87177ac3005780ab3a8501797b35de504e  build/verify-02/receipt.json
+e81cbd042cd026aa3c687446d6c92dfe43adbe49fafc66f0fbea66c011f804bf  build/verify-02/objects/BuchiEquation.olean
+f5d193c371ab433cd4c59bc7fd1ebdbe41de3ba8b79b502c9ed4713d036f4343  build/verify-02/objects/BuchiEscape.olean
+fdbfaa2f7eab589223eb449855f7cf65a3a6ad909cab93a1ec13cba5ba5efe0a  build/verify-02/objects/BuchiFinish.olean
+4a4dc03f6a3cc581899da9b6344c2747ec55dcb64e0babbc933ee51f3857f114  build/verify-02/objects/BuchiForms.olean
+fd36d653ed4ef58331d18efe9d83b840a3de3d34225a4a062d53c9ae174da205  build/verify-02/objects/BuchiHeight.olean
+7d1023b87969552a10ad3cb383496ffbb8d566a188bdfc3c935aad0a4f330cbd  build/verify-02/objects/BuchiLoss.olean
+cab9015fcc21408fc0055c13ece23c39bde27528bc130e18b3b9ff707d2da12d  build/verify-02/objects/BuchiRadical.olean
+967999b5ce50f60faa661998027baae24a38dab4a3408f54bef523b67411aeee  build/verify-02/objects/BuchiReference.olean
+8b0c633703c8de7ac9f28570ff145e4a69beda458875674735e7ae7e079f58bf  build/verify-02/objects/BuchiRoot.olean
+Lean4Lean empty environment, target Buchi.buchi_problem from BuchiRoot
+BuchiRoot:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 1978
+BuchiRoot:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 2014
+BuchiRoot:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.embedding_valueGroupOrderIso: lean4lean took 1792
+required theorem found OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound
+required theorem found Buchi.finite_long_blocks
+required theorem found Buchi.Forms.equation
+required theorem found Buchi.finite_badPairs_of_polynomial_escape
+required theorem found Buchi.isBuchi_card_add
+axioms [Quot.sound, propext, Classical.choice]
+PASS 101006 declarations added by Lean4Lean with identical target type and body
+exit=0
+inputs_unchanged
+end=2026-12-14T05:36:08Z

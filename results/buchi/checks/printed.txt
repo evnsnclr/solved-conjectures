@@ -1,0 +1,41 @@
+theorem Buchi.buchi_problem : Exists (fun (M : Nat) => And (LE.le (OfNat.ofNat 1) M) (Buchi.IsBuchi M)) := _
+
+def Buchi.IsBuchi (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  forall (x a : Int),
+  (forall (n : Nat),
+    Membership.mem (Finset.range a._@._internal._hyg.0) n → IsSquare
+      (HAdd.hAdd (HPow.hPow (HAdd.hAdd x (Nat.cast n)) (OfNat.ofNat 2)) a)) →
+  Eq a (OfNat.ofNat 0)
+
+theorem Buchi.finite_long_blocks :
+  Exists (fun (N : Nat) => And (LE.le (OfNat.ofNat 27) N) (Set.Finite (Buchi.badPairs N))) :=
+  _
+
+theorem Buchi.Forms.equation :
+  forall {deg : Nat → Nat → Nat → Nat},
+  OAI.NumberTheory.Vojta.Unbounded.LinearForms.UniformFormsBound deg → Exists
+    (fun (d : Nat) =>
+    Exists
+      (fun (P : MvPolynomial (Fin (OfNat.ofNat 3)) Rat) =>
+      And (Ne P (OfNat.ofNat 0))
+        (And (MvPolynomial.IsHomogeneous P d)
+          (forall (x a : Int),
+          Membership.mem Buchi.B27 (Prod.mk x a) → Eq
+            (DFunLike.coe
+              (MvPolynomial.eval
+                (Matrix.vecCons (OfNat.ofNat 1)
+                  (Matrix.vecCons (HMul.hMul (OfNat.ofNat 2) (Int.cast x))
+                    (Matrix.vecCons (HAdd.hAdd (HPow.hPow (Int.cast x) (OfNat.ofNat 2)) (Int.cast a))
+                      Matrix.vecEmpty)))) P) (OfNat.ofNat 0))))) :=
+  _
+
+theorem OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound :
+  OAI.NumberTheory.Vojta.Unbounded.LinearForms.UniformFormsBound
+    OAI.NumberTheory.Vojta.Unbounded.LinearForms.JetCount.exceptionalDegree :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α

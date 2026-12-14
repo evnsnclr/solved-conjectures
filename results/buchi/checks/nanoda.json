@@ -1,0 +1,48 @@
+{
+  "archive_bytes": 160969398,
+  "archive_sha256": "6627810cfde2b8705003c5cac006d85344ef7bacd76b145a8707cf6ca8ead4a9",
+  "binaries_and_config": {
+    "config.json": "c26db1085fc37cc0d371e7f6ba814626c2ecc0df7879ba5eb0ffa81c0c26c813",
+    "external.py": "0214b98261ba2fc87d6fb0cb066eed764af1150347b1f3196d850e5c96699808",
+    "lean4export": "dbe1383b3539219dc7a8e77b6c3acba7683ceea9f349bcf5327df5628eeae275",
+    "nanoda_bin": "3c832fef784e92c79b4a06fc647534f79a540cde6da5e612dadc93202579a108",
+    "zstd": "d36baef4919b567feff3973ef2edc07e0373b8015495f0248b80e3646d383cee"
+  },
+  "check": {
+    "end": "2026-12-14T05:25:44+00:00",
+    "exit": [
+      0,
+      0
+    ],
+    "log": "d62939d0199e5b5a8d6f192050bd913e680442e2b275ec92e9266c5edb96d462",
+    "start": "2026-12-14T05:24:54+00:00"
+  },
+  "checked": 104407,
+  "end": "2026-12-14T05:25:44+00:00",
+  "export": {
+    "end": "2026-12-14T05:24:54+00:00",
+    "exit": [
+      0,
+      0
+    ],
+    "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "start": "2026-12-14T05:24:03+00:00"
+  },
+  "id": "nanoda-01",
+  "input_run": "verify-02",
+  "objects": {
+    "BuchiEquation": "e81cbd042cd026aa3c687446d6c92dfe43adbe49fafc66f0fbea66c011f804bf",
+    "BuchiEscape": "f5d193c371ab433cd4c59bc7fd1ebdbe41de3ba8b79b502c9ed4713d036f4343",
+    "BuchiFinish": "fdbfaa2f7eab589223eb449855f7cf65a3a6ad909cab93a1ec13cba5ba5efe0a",
+    "BuchiForms": "4a4dc03f6a3cc581899da9b6344c2747ec55dcb64e0babbc933ee51f3857f114",
+    "BuchiHeight": "fd36d653ed4ef58331d18efe9d83b840a3de3d34225a4a062d53c9ae174da205",
+    "BuchiLoss": "7d1023b87969552a10ad3cb383496ffbb8d566a188bdfc3c935aad0a4f330cbd",
+    "BuchiRadical": "cab9015fcc21408fc0055c13ece23c39bde27528bc130e18b3b9ff707d2da12d",
+    "BuchiReference": "967999b5ce50f60faa661998027baae24a38dab4a3408f54bef523b67411aeee",
+    "BuchiRoot": "8b0c633703c8de7ac9f28570ff145e4a69beda458875674735e7ae7e079f58bf"
+  },
+  "printed_sha256": "e5a0d7fe6674126a7a76a33c891168ec44a99c815ab1594cd93b557d361388ba",
+  "result": "PASS",
+  "start": "2026-12-14T05:24:03+00:00",
+  "target": "Buchi.buchi_problem"
+}

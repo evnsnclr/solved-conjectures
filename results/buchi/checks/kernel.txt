@@ -1,0 +1,25 @@
+loaded_modules=7557 import_ms=12407
+target=Buchi.buchi_problem origin=BuchiRoot kind=theorem type_hash=493831774
+closure phase=0 seen=20000 queued=27689
+closure phase=0 seen=40000 queued=49102
+closure phase=0 seen=60000 queued=67040
+closure phase=0 seen=80000 queued=83153
+closure phase=0 seen=100000 queued=100444
+type_value_closure=103221
+closure phase=1 seen=20000 queued=103704
+closure phase=1 seen=40000 queued=103951
+closure phase=1 seen=60000 queued=104139
+closure phase=1 seen=80000 queued=104220
+closure phase=1 seen=100000 queued=104378
+closure_size=104407 direct=103221 additional_support=1186 modules=3286 oai_decls=13837
+inductives=1621 constructors=1778 recursors=1623 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=true in_full_closure=true
+upstream_origin=OAI.NumberTheory.Vojta.Unbounded.LinearForms.Bounds kind=theorem type_hash=3338843639
+upstream_path=Buchi.buchi_problem -> Buchi.finite_long_blocks -> OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound
+preflight_success elapsed_ms=19306
+kernel_start empty=0 trust=0 declarations=104407
+kernel_success checked=104407 generated_extras=0 elapsed_ms=121621
+audit_success target=Buchi.buchi_problem mode=with-forms elapsed_ms=140932

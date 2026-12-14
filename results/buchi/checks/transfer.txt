@@ -1,0 +1,31 @@
+id=transfer-01 input=verify-02 purpose=conditional-transfer
+start=2026-12-14T05:29:38Z
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+0a619a03f28bdfb7aad90f10a664f1b515192a8cd355383e48bac4e1792074b5  results/buchi/supplement/PastenSpecialization.lean
+411046bb8d15c519f31b62ee21225602739a3ddaef0611fd660cfef676b197fb  results/buchi/supplement/Transfer.lean
+d31a2a8b56fe07f76a431d2d1c5293af2ee70ee36f2c1b5f56b43bfb17cf9c98  results/buchi/supplement/replay.sh
+c7b18cccecdd8a15ff5d9e9921e2e24e5be16e2e6d955ec89cd9766064c9e412  scripts/DependencyReplay.lean
+fdbfaa2f7eab589223eb449855f7cf65a3a6ad909cab93a1ec13cba5ba5efe0a  BuchiFinish.olean
+8039baa799be095a74783a1025591991b8ea72295d70d582eeb51253468a4688  PastenSpecialization.olean
+'Buchi.Pasten.from_pasten' depends on axioms: [propext, Classical.choice, Quot.sound]
+f24c7420f79ad4e363f9d070dac8182498ab7c2b304db96a9bcddda09c515376  Transfer.olean
+loaded_modules=3443 import_ms=2841
+target=Buchi.Pasten.from_pasten origin=Transfer kind=theorem type_hash=3425690499
+type_value_closure=17953
+closure_size=18349 direct=17953 additional_support=396 modules=705 oai_decls=0
+inductives=506 constructors=570 recursors=508 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=false in_full_closure=false
+preflight_success elapsed_ms=1572
+kernel_start empty=0 trust=0 declarations=18349
+kernel_success checked=18349 generated_extras=0 elapsed_ms=7526
+audit_success target=Buchi.Pasten.from_pasten mode=no-forms elapsed_ms=9099
+direct=Buchi.Pasten.finite_B27_of_finite_rationalQuadratics
+direct=Buchi.Pasten.finite_B27_of_finite_integerQuadratics
+direct=Buchi.of_finite_B27
+a87492eabf4ae2340ea3ec4cd0e26121da80512ed07947acfb33fac59116947b  kernel.log
+f576fa97212ef13e51b75560de8ef608b9e8eed036261efd029bbde5f10c8f09  replay/declarations.tsv
+d8ce663702c707690c1fdc47c66a498a6d6bd942809a154d0b1473924e6cf201  replay/modules.tsv
+success=2026-12-14T05:29:58Z

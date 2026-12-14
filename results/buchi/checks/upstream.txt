@@ -1,0 +1,11 @@
+0a7d702ba75db81ba09de7600adeefcd637588c1   lean/OAI 544a724ef26a588fb94664d82be9171941f72e35   NumberTheory 1f1b884d7553a170b9837512b13eea5394d9e210
+NumberTheory matches 643, other raw matches 3
+1b696d52e195a8accc5f7aee9c4504d6c5aaedb0 Vojta/Main.lean
+2d647d21bcbf2b213c548f38fda97186ba37f49f Vojta/Unbounded/SharpHigherAbc.lean
+b38ac5f344459b3a5b41079e9e8eb397b0c18d95 Vojta/Unbounded/BelyiPolynomial.lean
+c76bc24a6c5f2c403721fdd6595ae750e39eabf3 Vojta/Geometry/RationalReduction.lean
+443cc6f877beff12949138a2cafd3e55e5372db9 Vojta/Geometry/Jacobian/IntegerBound.lean
+fe8018a0e85c9214869a566ee5a190b92855c3c1 Vojta/Geometry/HeightAndFiniteness.lean
+6d9b948968a75541f8f9d212e8a2f582b0e64868 Vojta/Geometry/TruncatedBound.lean
+Buchi/Büchi in NumberTheory path names []
+Pasten SHA-256 80d6db5898e149e393331b40091afe2695d2a62b5bb56de3dcf6adfdc849272c

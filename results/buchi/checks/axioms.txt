@@ -1,0 +1,3 @@
+'Buchi.of_finite_B27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchi.finite_long_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Buchi.buchi_problem' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -12,6 +12,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 | [Alaoglu–Erdős](results/alaoglu-erdos/) | Verified corollary | [Two rational powers of distinct primes](results/alaoglu-erdos/PROOF.md) | [Verified](results/alaoglu-erdos/REVIEW.md) · [Source](results/alaoglu-erdos/lean/AlaogluErdos.lean) | [Nanoda](results/alaoglu-erdos/REVIEW.md#offline-check) | [BibTeX](results/alaoglu-erdos/CITATION.bib) |
 | [Ramanujan, MO 281938](results/ramanujan-mo-281938/) | Verified corollary | [Prime ratios of superior highly composite numbers](results/ramanujan-mo-281938/PROOF.md) | [Verified](results/ramanujan-mo-281938/REVIEW.md) · [Source](results/ramanujan-mo-281938/lean/RamanujanMO.lean) | [Nanoda](results/ramanujan-mo-281938/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-mo-281938/CITATION.bib) |
 | [Ramanujan, OEIS A000705](results/ramanujan-oeis-a000705/) | Verified corollary | [Prime ratios with every maximizer retained](results/ramanujan-oeis-a000705/PROOF.md) | [Verified](results/ramanujan-oeis-a000705/REVIEW.md) · [Source](results/ramanujan-oeis-a000705/lean/RamanujanOEIS.lean) | [Nanoda](results/ramanujan-oeis-a000705/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-oeis-a000705/CITATION.bib) |
+| [Büchi’s problem over the integers](results/buchi/) | Research proof | [A uniform square test](results/buchi/PROOF.md) | [Verified](results/buchi/VERIFICATION.md) · [Source](results/buchi/lean/BuchiRoot.lean) | [Nanoda and Lean4Lean](results/buchi/VERIFICATION.md#what-the-recorded-runs-establish) | [BibTeX](results/buchi/CITATION.bib) |
 
 ## How to read the categories
 
@@ -21,7 +22,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 
 The category describes the contribution. The verification columns link to machine checks. Each result documents its own scope, sources and review status. A kernel check establishes neither priority nor peer review.
 
-To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files), [Ramanujan MO 281938](results/ramanujan-mo-281938/REVIEW.md#offline-check) or [Ramanujan OEIS A000705](results/ramanujan-oeis-a000705/REVIEW.md#offline-check). All four entries include a separate offline check of the proof terms.
+To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files), [Ramanujan MO 281938](results/ramanujan-mo-281938/REVIEW.md#offline-check) or [Ramanujan OEIS A000705](results/ramanujan-oeis-a000705/REVIEW.md#offline-check). Those four entries include a separate offline check of the proof terms. For [Büchi’s problem](results/buchi/VERIFICATION.md), the source build also supports kernel replay and proof export.
 
 ## How to cite
 

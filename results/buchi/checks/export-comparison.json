@@ -1,0 +1,32 @@
+{
+  "end": "2026-12-14T05:34:56+00:00",
+  "export_exit": [
+    0,
+    0
+  ],
+  "id": "export-comparison-01",
+  "inputs": {
+    "compare_export.py": "174b4a1d5c891c62b0e72a13cc3a99c8d180171d845a37bb0c1fee54447c324d",
+    "lean_receipt": "d4aa8192f4d987c1aa3b0c15e72f9b87177ac3005780ab3a8501797b35de504e",
+    "nanoda_receipt": "6034c706556c8efcbf4f9c91a0ed80ba629230124d345ecd7fbfa817672f8abc",
+    "proof": "6627810cfde2b8705003c5cac006d85344ef7bacd76b145a8707cf6ca8ead4a9",
+    "reference_object": "967999b5ce50f60faa661998027baae24a38dab4a3408f54bef523b67411aeee",
+    "terms.py": "ffdb28f734b3c5b36951d01ae9ad5994d18577fec24bb05385d18294a026cc7d"
+  },
+  "predicate_body": "7964c58714304e86501e3687e785444fb5b46e0dffca979e20895a37ffa20c20",
+  "predicate_type": "b7ceb19f6208ecfa4de4cb1509fdfc12081cea8d537e931497fd9bb78254d3be",
+  "proof_declarations": 104407,
+  "reference_bodies": {
+    "BuchiReference.Fixed27": "4e97949822114c1f2fcc2d87135508fb6dd691610952b9b261ac9e2c4609e7e1",
+    "BuchiReference.OffByOne": "1e346edcca82e2bf8cee31682ce21aa5207cd877e5c4c8bcd6bd5ba63749ae1e",
+    "BuchiReference.Statement": "5395424b92d112bc2172d2e354fb261743512b209eb4707a39e6a1f33e786f2c"
+  },
+  "reference_declarations": 2038,
+  "reference_sha256": "572b70b89d7b7c31f7e724057c85665a4f110a640d02ce4df7bf7d330c8be4fa",
+  "result": "PASS",
+  "shared": 2034,
+  "start": "2026-12-14T05:34:05+00:00",
+  "target": "Buchi.buchi_problem",
+  "theorem_body": "68979b9cda48821839364f7018eb72ef2abf1a71392ec33157063455074e309f",
+  "theorem_type": "5395424b92d112bc2172d2e354fb261743512b209eb4707a39e6a1f33e786f2c"
+}

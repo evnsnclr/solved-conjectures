@@ -1,0 +1,5 @@
+predicate=Buchi.IsBuchi origin=BuchiFinish type_equal=true value_equal=true
+statement_equal=true off_by_one_equal=false fixed27_equal=false shared=2034
+expected=Exists.{1} Nat (fun (M : Nat) => And (LE.le.{0} Nat instLENat (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) M) (Buchi.IsBuchi M))
+predicate_body=fun (M : Nat) => forall (x : Int) (a : Int), (forall (n : Nat), (Membership.mem.{0, 0} Nat (Finset.{0} Nat) (SetLike.instMembership.{0, 0} (Finset.{0} Nat) Nat (Finset.instSetLike.{0} Nat)) (Finset.range M) n) -> (IsSquare.{0} Int Int.instMul (HAdd.hAdd.{0, 0, 0} Int Int Int (instHAdd.{0} Int Int.instAdd) (HPow.hPow.{0, 0, 0} Int Nat Int (instHPow.{0, 0} Int Nat (NPow.toPow.{0} Int (Monoid.toNPow.{0} Int Int.instMonoid))) (HAdd.hAdd.{0, 0, 0} Int Int Int (instHAdd.{0} Int Int.instAdd) x (Nat.cast.{0} Int instNatCastInt n)) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) a))) -> (Eq.{1} Int a (OfNat.ofNat.{0} Int 0 (instOfNat 0)))
+correspondence_success theorem=Buchi.buchi_problem origin=BuchiRoot
