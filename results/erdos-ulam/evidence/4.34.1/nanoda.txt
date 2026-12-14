@@ -1,0 +1,56 @@
+Checked 105373 declarations with no errors
+
+theorem OMA.disproof :
+  Not
+    (Exists
+      (fun (S : Set (EuclideanSpace Real (Fin (OfNat.ofNat 2)))) =>
+      And (Dense S) (ErdosUlamProblem.PairwiseRationalDistances S))) :=
+  _
+
+def ErdosUlamProblem.PairwiseRationalDistances (S : Set (EuclideanSpace Real (Fin (OfNat.ofNat 2)))) : Sort 0 :=
+  forall (p : EuclideanSpace Real (Fin (OfNat.ofNat 2))),
+  Membership.mem S p → (forall (q : EuclideanSpace Real (Fin (OfNat.ofNat 2))),
+  Membership.mem S q → Exists (fun (r : Rat) => Eq (Dist.dist p q) (Rat.cast r)))
+
+theorem Ulam.plane_nonexistence :
+  Not
+    (Exists
+      (fun (S : Set (EuclideanSpace Real (Fin (OfNat.ofNat 2)))) =>
+      And (Dense S)
+        (forall (p : EuclideanSpace Real (Fin (OfNat.ofNat 2))),
+        Membership.mem S p → (forall (q : EuclideanSpace Real (Fin (OfNat.ofNat 2))),
+        Membership.mem S q → Exists (fun (r : Rat) => Eq (Dist.dist p q) (Rat.cast r)))))) :=
+  _
+
+theorem Ulam.algebraic_obstruction : Ulam.Block := _
+
+theorem Ulam.absolute_triples : OAI.NumberTheory.Vojta.Unbounded.AbsoluteTriple := _
+
+theorem OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound :
+  OAI.NumberTheory.Vojta.Unbounded.LinearForms.UniformFormsBound
+    OAI.NumberTheory.Vojta.Unbounded.LinearForms.JetCount.exceptionalDegree :=
+  _
+
+theorem OAI.NumberTheory.Vojta.Unbounded.exists_belyi.{u_1} :
+  forall {K : Type u_1} [inst._@.OAI.NumberTheory.Vojta.Unbounded.BelyiPolynomial.2752993496._hygCtx._hyg.3 : Field K]
+    [inst._@.OAI.NumberTheory.Vojta.Unbounded.BelyiPolynomial.2752993496._hygCtx._hyg.6 : CharZero K]
+    [inst._@.OAI.NumberTheory.Vojta.Unbounded.BelyiPolynomial.2752993496._hygCtx._hyg.9 : IsAlgClosure Rat K]
+    (S : Finset K),
+  Exists
+    (fun (R : Polynomial Rat) =>
+    Exists
+      (fun (E : Polynomial Rat) =>
+      And (LT.lt (OfNat.ofNat 0) (Polynomial.natDegree R))
+        (And (Eq (Polynomial.natDegree E) (HAdd.hAdd (Polynomial.natDegree R) (OfNat.ofNat 1)))
+          (And (Eq (HMul.hMul R (HSub.hSub R (OfNat.ofNat 1))) (HMul.hMul (DFunLike.coe Polynomial.derivative R) E))
+            (And
+              (Dvd.dvd (HMul.hMul R (HSub.hSub R (OfNat.ofNat 1)))
+                (HPow.hPow E (Polynomial.natDegree (HMul.hMul R (HSub.hSub R (OfNat.ofNat 1))))))
+              (forall (x : K), Membership.mem S x → Eq (DFunLike.coe (Polynomial.aeval x) E) (OfNat.ofNat 0))))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α

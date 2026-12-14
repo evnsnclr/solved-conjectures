@@ -1,0 +1,3 @@
+theorem OMA.disproof : ¬∃ S, Dense S ∧ ErdosUlamProblem.PairwiseRationalDistances S :=
+Ulam.plane_nonexistence
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

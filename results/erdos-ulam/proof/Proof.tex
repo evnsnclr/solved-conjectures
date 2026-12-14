@@ -1,0 +1,272 @@
+% !TEX program = pdflatex
+\documentclass[12pt,letterpaper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.08in,headheight=15pt,headsep=23pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amsthm,newtxtext,newtxmath,microtype}
+\usepackage{xcolor,fancyhdr,enumitem}
+\usepackage[pdfencoding=auto,psdextra]{hyperref}
+\definecolor{ink}{HTML}{162D3B}
+\definecolor{teal}{HTML}{036B65}
+\definecolor{muted}{HTML}{425E6C}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+  pdftitle={The Erd\H{o}s--Ulam rational distance problem},
+  pdfauthor={Evan Sinclair Smith},pdfsubject={Proof and formal verification}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}Rational distances in the plane}
+\fancyhead[R]{\sffamily\small\color{muted}Evan Sinclair Smith}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}SOLVED CONJECTURES\enspace$\cdot$\enspace 14 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{1.5pt}
+\setlist{leftmargin=1.65em,topsep=4pt,itemsep=3pt,parsep=0pt}
+\newcommand{\heading}[2]{\par\vspace{9pt}\noindent
+  {\sffamily\color{teal}\bfseries\large #1\quad\color{ink}#2}\par\nobreak\vspace{4pt}\noindent\ignorespaces}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\pp}{\mathfrak p}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\Nm}{\mathrm{N}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\conj}[1]{\overline{#1}}
+\newcommand{\oaibase}{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded}
+\newcommand{\oaifile}[2]{\href{\oaibase/#1.lean}{#2}}
+\newcommand{\fcfile}{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ErdosUlamProblem.lean}
+\raggedbottom
+\begin{document}
+\thispagestyle{first}
+\vspace*{-26pt}
+\noindent{\sffamily\bfseries\color{teal}\small DISCRETE GEOMETRY\enspace /\enspace NUMBER THEORY}\par
+\vspace{8pt}
+\noindent{\fontsize{23}{27}\selectfont\bfseries\color{ink}The Erd\H{o}s--Ulam rational distance problem}\par
+\vspace{5pt}
+\noindent{\large Evan Sinclair Smith}\par
+\vspace{12pt}
+\noindent\rule{\linewidth}{.55pt}\par
+\noindent\tagline{Theorem.}\quad
+\emph{If every pair of points of $U\subseteq\R^2$ is at rational Euclidean distance,
+then $U$ is not dense in $\R^2$.}
+\par\noindent\rule{\linewidth}{.55pt}\par
+\smallskip
+\noindent
+The distinction between distances and squared distances is decisive.
+The dense set $\Q^2$ has rational squared distances. For the problem here,
+each squared distance is the \emph{square of a rational}. We use the resulting
+parity constraint at prime ideals.
+
+The proof specializes the argument of \href{https://people.math.harvard.edu/~hpasten/preprints/DefUlam.pdf}{Hector Pasten,
+Theorems 7.1 and 8.1} to points paired with their complex conjugates.
+We supply the number-field input from OpenAI's
+\oaifile{LinearForms/Bounds}{formal linear forms theorem}. The corresponding
+Lean proof derives the needed three-term inequality without an additional
+$abc$ hypothesis.
+
+\heading{1}{Putting all points in one field}
+Suppose that $U$ is dense. Identify the plane isometrically with $\C$.
+For distinct $p,q\in U$, send $z$ to $(z-p)/(q-p)$. This is a homeomorphism
+and it scales distances by $1/\abs{q-p}\in\Q$. The image $S$ is dense,
+contains $0,1$ and still has rational distances.
+
+For every $z\in S$ we have
+\[
+  z\conj z=\abs z^2\in\Q,\qquad
+  z+\conj z=\abs z^2+1-\abs{z-1}^2\in\Q.
+\]
+Density supplies a nonreal $w\in S$. It is a root of a monic quadratic
+over $\Q$ by the preceding identities, so $L=\Q(w)$ is imaginary quadratic
+and contains $\conj w$. For any $z\in S$, polarization gives
+\[
+ z\conj w+\conj z w=\abs z^2+\abs w^2-\abs{z-w}^2\in\Q.
+\]
+Together with $z+\conj z\in\Q$ this is a linear system over $L$ with
+determinant $w-\conj w\ne0$. Thus $z,\conj z\in L$ for \emph{every} $z\in S$.
+This is a complex-coordinate version of the normalization attributed to
+Kemnitz in \href{https://arxiv.org/pdf/0806.3095v2}{Solymosi and de Zeeuw, Lemma 3.4}.
+
+Fix 47 distinct points $a_1,\ldots,a_{47}\in S$ and put $b_j=\conj{a_j}$.
+For $x\in S$ write $y=\conj x$. The distance hypothesis now gives
+\begin{equation}\label{sq}
+ (x-a_j)(y-b_j)=\abs{x-a_j}^2\in\{r^2:r\in\Q\}
+ \qquad(1\leq j\leq47).
+\end{equation}
+We will show that all but finitely many pairs $(x,y)$ satisfy one fixed
+nonzero polynomial equation. That is incompatible with density.
+
+\newpage
+\heading{2}{The arithmetic input}
+Write $d=[L:\Q]$. For a prime ideal $\pp$ of $L$ let $\Nm\pp$ be its
+absolute norm, and normalize $\ord_{\pp}$ to have value group $\mathbb Z$.
+For a nonzero tuple $A=(A_i)$ use the absolute logarithmic projective height
+\[
+ h([A])=\frac{1}{d}\left(
+   \sum_{\sigma:L\hookrightarrow\C}\log\max_i\abs{\sigma A_i}
+    -\sum_{\pp}\min_i\ord_{\pp}(A_i)\log\Nm\pp\right),
+\]
+where $\ord_{\pp}(0)=+\infty$. Set $h(x)=h([x:1])$. The product formula
+gives $h(1/x)=h(x)$ for $x\ne0$, and conjugation gives $h(y)=h(x)$.
+For a tuple with no zero entry set
+\[
+ \rad[A]=\frac1d\sum_{\substack{\pp:\ \text{the orders of the }A_i\\
+                                      \text{are not all equal}}}\log\Nm\pp .
+\]
+In particular each contributing prime ideal appears once.
+
+\medskip
+\noindent\tagline{Three-term inequality.}
+For any $\delta>0$ there is a constant $B=B(L,\delta)$ such that every
+$t\in L\setminus\{0,1\}$ satisfies
+\begin{equation}\label{abc}
+ h(t)\le h([t:1-t:-1])\le(1+\delta)\rad[t:1-t:-1]+B .
+\end{equation}
+The first inequality follows place by place from the entry $-1$.
+For the second, the three entries are nonzero and sum to zero.
+Apply OpenAI's \oaifile{HigherAbc/ThreeTerms}{three-term deduction}
+from the \oaifile{HigherAbc/DegreeEstimate}{exceptional-degree bound}
+at $n=2$, with the latter supplied by
+\oaifile{LinearForms/Bounds}{\texttt{uniformFormsBound}}.
+Take $c=1+\delta$ and $u=1$ in
+\oaifile{HigherAbc/ExceptionalDegree}{\texttt{AbsoluteTriple}}.
+The field cost is constant since $L$ is fixed. There is no remaining
+exceptional polynomial in this specialization.
+
+\heading{3}{Two auxiliary polynomials}
+The space of polynomials in $L[X,Y]$ of degree at most six in each
+variable has dimension $7^2=49$. The 47 equations $Q(a_j,b_j)=0$ are
+linear in the coefficients. Choose a nonzero solution $Q$.
+
+Next put $A(X)=\prod_{j=1}^{47}(X-a_j)$. The polynomial Belyi construction,
+used here as in the approach Pasten credits to Elkies, gives $R,E\in\Q[X]$
+and $H\in L[X]$ such that, for $D=\deg R>0$,
+\begin{equation}\label{belyi}
+ \begin{gathered}
+ R(R-1)=R'E,\qquad R(R-1)\mid E^{2D},\\
+ E=AH,\qquad \deg H=D-46.
+ \end{gathered}
+\end{equation}
+Indeed, apply \oaifile{BelyiPolynomial}{\texttt{exists\_belyi}, lines 268--273}
+to the images of the $a_j$ in an algebraic closure of $\Q$.
+It gives the two relations on the first line and $\deg E=D+1$ with
+all the prescribed zeros. Injectivity brings these zeros back to $L$.
+Distinctness gives $A\mid E$, hence the second line and $D\ge46$.
+
+\newpage
+\heading{4}{Counting each prime once}
+Let $x\in S$, $y=\conj x$ and $t=R(x)$. Omit the finitely many $x$ with
+$t=0$ or $1$. The first identity in \eqref{belyi} then gives $E(x)\ne0$,
+so $H(x)\ne0$ and $x\ne a_j$ for every $j$.
+We restrict attention to $Q(x,y)\ne0$.
+
+For $u\in L^\times$ let
+\[
+ Z(u)=\frac1d\sum_{\pp}\max(\ord_{\pp}u,0)\log\Nm\pp,
+ \qquad P(u)=Z(1/u).
+\]
+Put $P(0)=0$. The finite-place contribution to $h(u)$ is $P(u)$.
+Consequently $P(u)\le h(u)$ and $Z(u)\le h(1/u)=h(u)$ for nonzero $u$.
+
+Exclude the finitely many primes where any $a_j$ or $b_j$ is nonintegral,
+or any coefficient of $Q,R,E,A,H$ or $E^{2D}/(R(R-1))$ is nonintegral.
+These primes contribute $O(1)$ to the radical, with a bound independent
+of $x$. In particular the two families of marks are integral at the
+\emph{same} remaining primes.
+
+Fix any other prime $\pp$ counted in $\rad[t:1-t:-1]$. A pole of either
+coordinate is covered by $P(x)+P(y)$. Otherwise $x,y$ and $t$ are integral
+at $\pp$. The last entry of the triple is a unit, so either $t$ or $1-t$
+vanishes modulo $\pp$. Since the quotient in \eqref{belyi} is integral
+there, $E(x)^{2D}$ and hence $E(x)$ vanish modulo $\pp$.
+If $H(x)$ vanishes modulo $\pp$, charge this prime to $Z(H(x))$.
+
+In the remaining case choose any $j$ with $x\equiv a_j\pmod{\pp}$.
+Such a $j$ exists since $E=AH$.
+\begin{enumerate}[label={\sffamily\bfseries\color{teal}\arabic*.}]
+ \item If $y\equiv b_j\pmod{\pp}$, then $Q(x,y)\equiv Q(a_j,b_j)=0$
+ modulo $\pp$. The term $Z(Q(x,y))$ covers the prime.
+ \item Otherwise $y-b_j$ is a unit at $\pp$. By \eqref{sq},
+ \[
+   \ord_{\pp}(x-a_j)=\ord_{\pp}((x-a_j)(y-b_j))\in 2\mathbb Z_{>0}.
+ \]
+ The prime is covered by $\frac12 Z(x-a_j)$. This is where we use
+ rational distances.
+\end{enumerate}
+The argument takes place at a single prime ideal throughout. It works even
+when conjugation moves that prime, or when several marks have the same
+reduction. Summing the individual bounds gives
+\begin{equation}\label{charge}
+\begin{aligned}
+ \rad[t:1-t:-1]\ \le {}&P(x)+P(y)+Z(H(x))+Z(Q(x,y))\\
+                        &{}+\tfrac12\sum_{j=1}^{47} Z(x-a_j)+O(1).
+\end{aligned}
+\end{equation}
+The single term $Z(Q(x,y))$ covers simultaneous contacts across all
+47 marks. Its contribution to the height estimate below is controlled
+by the two degrees of $Q$.
+
+\newpage
+\heading{5}{Height growth and the contradiction}
+For fixed $F\in L[X]$ of positive degree $m$,
+\begin{equation}\label{poly}
+ h(F(x))=m h(x)+O(1).
+\end{equation}
+Indeed, at a place $v$ consider the ratio
+$\max(1,\abs{F(x)}_v)/\max(1,\abs{x}_v)^m$.
+At finite places where the coefficients are integral and the leading one a
+unit, this ratio is one. At each remaining place it is bounded above and
+bounded away from zero. For large $\abs{x}_v$ the leading term dominates.
+On bounded inputs the numerator is at least one and has a fixed upper bound.
+Summing the weighted logarithms proves \eqref{poly}. The upper estimate holds
+for constants as well. Bounding each monomial of $Q$ locally gives
+\[
+ h(Q(x,y))\le 6h(x)+6h(y)+O(1)=12h(x)+O(1).
+\]
+Here the local upper factors can be the maximum coefficient norm at finite
+places and the sum of the coefficient norms at infinite places, each replaced
+by its maximum with one.
+
+Apply these bounds to \eqref{charge}. Since $h(y)=h(x)$, we obtain
+\[
+ \rad[t:1-t:-1]
+ \le\left(2+(D-46)+12+\frac{47}{2}\right)h(x)+O(1)
+ =\left(D-\frac{17}{2}\right)h(x)+O(1).
+\]
+On the other hand $h(t)\ge D h(x)-O(1)$ by \eqref{poly}.
+Taking $\delta=1/D$ in \eqref{abc} and rearranging yields
+\[
+ \left[D-\left(1+\frac1D\right)\left(D-\frac{17}{2}\right)\right]h(x)
+ =\left(\frac{15}{2}+\frac{17}{2D}\right)h(x)\le O(1).
+\]
+The coefficient is positive and all constants are fixed. Thus $h(x)$ is
+bounded. Northcott's theorem gives only finitely many such $x$ in $L$.
+
+Here finiteness can also be seen directly. Bounded height bounds $\abs x$
+and the norm $m$ of the denominator ideal $\{a\in\mathcal O_L:ax\in
+\mathcal O_L\}$. This ideal contains $m$ since its additive index is $m$.
+Hence $mx$ is integral. Its trace and norm are bounded integers because
+the other embedding sends $mx$ to its complex conjugate. There are only
+finitely many resulting quadratic equations and finitely many possible $m$.
+
+Together with the two omitted fibers, this shows that $Q(z,\conj z)=0$
+on $S$ outside a finite set. Removing finitely many points preserves density
+in $\C$, so continuity gives this equality everywhere. The polynomial
+$Q(U+iV,U-iV)$ vanishes for all real $U,V$. Applying the univariate
+root bound in each variable makes it the zero polynomial over $\C$.
+The substitution has determinant $-2i\ne0$, contradicting $Q\ne0$.
+\hfill$\square$
+
+\vfill
+\noindent\rule{\linewidth}{.3pt}\par
+{\small\noindent\tagline{Formal record and credit.}
+The accompanying \texttt{Ulam.lean} proves the negative answer to the
+\href{\fcfile}{Formal Conjectures statement} (revision \texttt{9097e2f}).
+The proof follows Pasten's conditional strategy with the
+\href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{OpenAI Lean library}
+(revision \texttt{0a7d702}). Its arithmetic inputs are included in the proof replay.
+Evan Sinclair Smith directed the project. Codex agents developed and checked
+the proof. This verified corollary makes no priority claim and has not been externally peer reviewed.\par}
+\end{document}

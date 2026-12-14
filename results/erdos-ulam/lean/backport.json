@@ -1,0 +1,375 @@
+{
+  "imports": {
+    "Mathlib.Analysis.Normed.Module.Seminorm.Basic": "Mathlib.Analysis.Seminorm",
+    "Mathlib.Basic.Complex.Basic": "Mathlib.Data.Complex.Basic",
+    "Mathlib.Basic.Finite.Prod": "Mathlib.Data.Finite.Prod",
+    "Mathlib.Basic.Finite.Sigma": "Mathlib.Data.Finite.Sigma",
+    "Mathlib.Basic.Finite.Sum": "Mathlib.Data.Finite.Sum",
+    "Mathlib.Basic.Real.Basic": "Mathlib.Data.Real.Basic"
+  },
+  "edits": {
+    "OAI.NumberTheory.ABC.Count.Concentration": [
+      [
+        "sum_le_sum_of_subset_of_nonpos",
+        "sum_le_sum_of_subset_of_nonpos'",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Decoder.PacketOption": [
+      [
+        "AddMonoidAlgebra.coeff_add, Finsupp.add_apply",
+        "MvPolynomial.coeff_add",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Polar.DualPairing": [
+      [
+        "congrArg (fun q => AddMonoidAlgebra.coeff q m) e",
+        "congrArg (MvPolynomial.coeff m) e",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Polar.RetractionDigit": [
+      [
+        "monomial_mul_monomial",
+        "MvPolynomial.monomial_mul",
+        2
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Polar.RetractionExtend": [
+      [
+        "  induction separate (K := K) ι f with\n",
+        "  induction separate (K := K) ι f with\n  | zero => simp only [mul_zero, map_zero]\n",
+        2
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Vanishing.Shear": [
+      [
+        "monomial_mul_monomial",
+        "MvPolynomial.monomial_mul",
+        1
+      ],
+      [
+        "AddMonoidAlgebra.coeff_add, Finsupp.add_apply",
+        "MvPolynomial.coeff_add",
+        2
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Witt.AxisPowers": [
+      [
+        "AddMonoidAlgebra.coeff_zero, Finsupp.zero_apply",
+        "MvPolynomial.coeff_zero",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Witt.WeightsSupport": [
+      [
+        "simp [keep, MvPolynomial, Finsupp.filterAddHom, Finsupp.filter_apply]",
+        "simp [keep, MvPolynomial.coeff, MvPolynomial, Finsupp.filterAddHom, Finsupp.filter_apply]",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Zero.Root": [
+      [
+        "congrArg (fun q => AddMonoidAlgebra.coeff q (m - Finsupp.single i 1)) (h i)",
+        "congrArg (MvPolynomial.coeff (m - Finsupp.single i 1)) (h i)",
+        1
+      ],
+      [
+        "AddMonoidAlgebra.coeff_zero, Finsupp.zero_apply",
+        "MvPolynomial.coeff_zero",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Int": [
+      [
+        "hv.apply_intCast_le_one (map_zero_le v 1) (map_one v) (map_neg_eq_map v)",
+        "hv.apply_intCast_le_one",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.Geometry.Lattice": [
+      [
+        "AddSubgroup.isClosed_of_discreteTopology",
+        "AddSubgroup.isClosed_of_discrete",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.Galois": [
+      [
+        "open IntermediateField Filter\nopen scoped Topology",
+        "attribute [local implicit_reducible] Rat.castHom\n\nopen IntermediateField Filter\nopen scoped Topology",
+        1
+      ],
+      [
+        "simpa using qPart_map ⊥",
+        "simpa only [IntermediateField.map_bot] using qPart_map ⊥",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Logs": [
+      [
+        "hv).apply_intCast_le_one\n      (map_zero_le v.abv 1) (map_one v.abv) (map_neg_eq_map v.abv)",
+        "hv).apply_intCast_le_one",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.Place.Budget": [
+      [
+        "apply_natCast_le_one (map_zero_le w.abv 1) (map_one w.abv)",
+        "apply_natCast_le_one",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Vojta.Statements": [
+      [
+        "PresheafOfModulesOfCommRing.Derivation",
+        "PresheafOfModules.Derivation",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient": [
+      [
+        "/-- Extract a coefficient with the exponent before the polynomial. -/\npublic abbrev coeff (m : σ →₀ ℕ) (p : MvPolynomial σ R) : R :=\n  AddMonoidAlgebra.coeff p m",
+        "-- Mathlib 4.33.1 already defines MvPolynomial.coeff with this argument order.",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Cost.MarkedResult": [
+      [
+        ".apply_intCast_le_one (by simp) (by simp) (by simp)",
+        ".apply_intCast_le_one",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Decoder.Inflate": [
+      [
+        "change AddMonoidAlgebra.coeff _ _ * piKronecker Q v b = 0",
+        "change MvPolynomial.coeff (joint addr v) (inBlocks f g) * piKronecker Q v b = 0",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Polar.DualAction": [
+      [
+        "rintro _ ⟨i, rfl⟩ _ ⟨j, rfl⟩ _; exact h i j",
+        "rintro _ ⟨i, rfl⟩ _ ⟨j, rfl⟩; exact (h i j).eq",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Polar.RetractionSlot": [
+      [
+        "simp [linForm, coeff_X, Finsupp.single_left_inj, hι.eq_iff]",
+        "simp [linForm, MvPolynomial.coeff_sum, coeff_X, Finsupp.single_left_inj, hι.eq_iff]",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Residual.HassePower": [
+      [
+        "change _ ∣ AddMonoidAlgebra.coeff _ i * AddMonoidAlgebra.coeff _ j",
+        "change _ ∣ MvPolynomial.coeff i (g ^ b) * MvPolynomial.coeff j g",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Roots": [
+      [
+        "hv.apply_sum_eq_of_lt _ v.map_neg",
+        "hv.apply_sum_eq_of_lt (fun a => (v.map_neg a).symm)",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.Gauge.Operations": [
+      [
+        "induction z with\n  | tmul x y => exact ⟨g x * h y,",
+        "induction z with\n  | zero => exact ⟨0, by rintro _ ⟨r, rfl⟩; exact r.2.1.map_zero.le⟩\n  | tmul x y => exact ⟨g x * h y,",
+        1
+      ],
+      [
+        "induction z with\n    | tmul x y => exact hb ..",
+        "induction z with\n    | zero => exact hr.map_zero.le\n    | tmul x y => exact hb ..",
+        1
+      ],
+      [
+        "induction z with\n  | tmul =>",
+        "induction z with\n  | zero => simp\n  | tmul =>",
+        3
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.Local.Adic": [
+      [
+        "(HenselianLocalRing.TFAE R).out 1 2 rfl rfl",
+        "(HenselianLocalRing.TFAE R).out 0 1 rfl rfl",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Descent": [
+      [
+        "(Complex.isIntegral_I ℚ)",
+        "Complex.isIntegral_rat_I",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.HeightPrice.Close": [
+      [
+        "(Complex.isIntegral_I ℚ)",
+        "Complex.isIntegral_rat_I",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.API": [
+      [
+        "p.ultra.apply_intCast_le_one (by simp) (map_one v) (by simp)",
+        "p.ultra.apply_intCast_le_one",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Relay": [
+      [
+        "p.ultra.apply_intCast_le_one (by simp) (map_one v) (by simp)",
+        "p.ultra.apply_intCast_le_one",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm": [
+      [
+        "MvPolynomial.monomial_mul_monomial",
+        "MvPolynomial.monomial_mul",
+        1
+      ],
+      [
+        "rw [AddMonoidAlgebra.coeff_zero]",
+        "rw [MvPolynomial.coeff_zero]",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support": [
+      [
+        "generalize AddMonoidAlgebra.coeff p d = a",
+        "generalize MvPolynomial.coeff d p = a",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep": [
+      [
+        "unfold width\n  gcongr\n",
+        "unfold width\n  gcongr <;> norm_num\n",
+        1
+      ],
+      [
+        "unfold area\n  gcongr\n",
+        "unfold area\n  gcongr <;> norm_num\n",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing": [
+      [
+        "convert hv using 1\n  · ring\n  · unfold cost; ring_nf",
+        "convert hv using 1 <;> first | rfl | (unfold cost; ring_nf) | ring",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.Ramification": [
+      [
+        "apply finsum_le_finsum",
+        "apply finsum_le_finsum'",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Vojta.Geometry.WittTransition.Filtration": [
+      [
+        "AddMonoidAlgebra.coeff_zero, Finsupp.zero_apply",
+        "MvPolynomial.coeff_zero",
+        1
+      ],
+      [
+        "AddMonoidAlgebra.coeff_add, Finsupp.add_apply",
+        "MvPolynomial.coeff_add",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Vojta.Unbounded.LinearForms.JetCount.Concentration": [
+      [
+        "show 10^6 ≤ 3^20 from by norm_num)\n  gcongr\n  · norm_num",
+        "show 10^6 ≤ 3^20 from by norm_num)\n  gcongr <;> omega",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.ABC.Polar.DualPush": [
+      [
+        "MvPolynomial.coeff, coeff_X_pow",
+        "coeff_X_pow",
+        2
+      ],
+      [
+        "MvPolynomial.coeff, coeff_mul_X'",
+        "coeff_mul_X'",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Mv": [
+      [
+        "AddMonoidAlgebra.coeff (X i : MvPolynomial ι K) j",
+        "MvPolynomial.coeff j (X i : MvPolynomial ι K)",
+        1
+      ],
+      [
+        "AddMonoidAlgebra.coeff (monomial j (f.coeff j) * g) i",
+        "MvPolynomial.coeff i (monomial j (f.coeff j) * g)",
+        1
+      ],
+      [
+        "AddMonoidAlgebra.coeff ((optionEquivLeft ℤ ι f).coeff j) i",
+        "MvPolynomial.coeff i ((optionEquivLeft ℤ ι f).coeff j)",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Exponential.RR.FieldSpanningCost": [
+      [
+        "Finset.prod_lt_prod_of_nonempty₀",
+        "Finset.prod_lt_prod_of_nonempty",
+        1
+      ]
+    ],
+    "OAI.NumberTheory.Transcendence.Shared.PolyAction.Basic": [
+      [
+        "simp [coeff_monomial,",
+        "simp [coeff_sum, coeff_monomial,",
+        2
+      ],
+      [
+        "simp [affine, coeff]",
+        "simp [affine, coeff_sum, coeff_C_mul]",
+        1
+      ],
+      [
+        "simp [affine, coeff, coeff_X, coeff_C",
+        "simp [affine, coeff_sum, coeff_C_mul, coeff_X, coeff_C",
+        2
+      ]
+    ],
+    "OAI.NumberTheory.Vojta.Unbounded.LinearForms.ExceptionalPolynomial": [
+      [
+        "simpa [hm] using congrArg (fun x : MvPolynomial α ℚ => x.coeff m) h",
+        "simpa [MvPolynomial.coeff_sum, MvPolynomial.coeff_monomial, hm] using congrArg (fun x : MvPolynomial α ℚ => x.coeff m) h",
+        1
+      ]
+    ],
+    "Ulam": [
+      [
+        "/-- Descent of the marked zeros",
+        "attribute [local implicit_reducible] Rat.castHom\n\n/-- Descent of the marked zeros",
+        1
+      ]
+    ]
+  },
+  "renames": {
+    "ite_eq_left": "if_pos",
+    "ite_eq_right": "if_neg",
+    "dite_eq_left": "dif_pos",
+    "dite_eq_right": "dif_neg",
+    "mapDomain_apply_of_injective": "mapDomain_apply",
+    "prod_le_prod": "prod_le_prod'",
+    "prod_le_prod₀": "prod_le_prod",
+    "prod_le_one₀": "prod_le_one",
+    "one_le_prod₀": "one_le_prod"
+  }
+}

@@ -1,0 +1,25 @@
+loaded_modules=11926 import_ms=17651
+target=OMA.disproof origin=Standalone kind=theorem type_hash=2291173753
+closure phase=0 seen=20000 queued=25050
+closure phase=0 seen=40000 queued=45354
+closure phase=0 seen=60000 queued=66145
+closure phase=0 seen=80000 queued=82919
+closure phase=0 seen=100000 queued=100563
+type_value_closure=104182
+closure phase=1 seen=20000 queued=104639
+closure phase=1 seen=40000 queued=104812
+closure phase=1 seen=60000 queued=105063
+closure phase=1 seen=80000 queued=105179
+closure phase=1 seen=100000 queued=105323
+closure_size=105373 direct=104182 additional_support=1191 modules=3315 oai_decls=13945
+inductives=1633 constructors=1791 recursors=1635 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=true in_full_closure=true
+upstream_origin=OAI.NumberTheory.Vojta.Unbounded.LinearForms.Bounds kind=theorem type_hash=3338843639
+upstream_path=OMA.disproof -> Ulam.plane_nonexistence -> Ulam.complex_nonexistence -> Ulam.algebraic_obstruction -> Ulam.finite_off_curve -> Ulam.affine_number_field -> Ulam.absolute_triples -> OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound
+preflight_success elapsed_ms=23265
+kernel_start empty=0 trust=0 declarations=105373
+kernel_success checked=105373 generated_extras=0 elapsed_ms=121666
+audit_success target=OMA.disproof mode=with-forms elapsed_ms=144937

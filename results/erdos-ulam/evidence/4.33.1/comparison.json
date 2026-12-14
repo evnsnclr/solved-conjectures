@@ -1,0 +1,86 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "controls": {
+    "ErdosUlamProblem.expanded": "b3dea1601335cdf1c1d423581f8ed09ed307662335c08b90d8652f569caacda2",
+    "ErdosUlamProblem.expected": "f4cc19dc44862db9adb4926c38582b9c5ec6f7f0924462862c4e7277cf66cb90",
+    "ErdosUlamProblem.opposite": "ad2acbd775be1bea9576736caa082cb50b2aa540cbd4046c50a39cc51f0a47a3",
+    "ErdosUlamProblem.squared": "7c7b7e10cb2f3dbd2c2cc73c24a220603b3e9c0f88b1d5146f394c6eb386a392"
+  },
+  "declarations": 105028,
+  "inventory": {
+    "direct": 103835,
+    "formal_conjectures": {
+      "ErdosUlamProblem.PairwiseRationalDistances": "FormalConjectures.Wikipedia.ErdosUlamProblem"
+    },
+    "modules": 3278,
+    "names_and_kinds_sha256": "21c6ad8850e7d3e4e8e5d75467e11be3aec59e16b1f05a973b26dd634efebb19",
+    "oai_declarations": 13941,
+    "oai_modules": 567,
+    "proof_table_sha256": "97d399ea612bc9d93fcd627feb34c8df838bb8672625f5b4037a273fa55d5dbd",
+    "reference_table_sha256": "b99b98d2d365521ef04bfca3ea441fda85887a51e42fe249496682692111a719",
+    "support": 1193
+  },
+  "nonmatching": [],
+  "predicate": [
+    "def",
+    "1684589383519eccf7445344091f45dde3901b1f239fb3dc8d07275582036d56",
+    "92a58a3b71d0aef235006d266e18b24bb80bf6a5200ef63a1166adb3403275cd",
+    "4ee3d3395ea739badaac2f7817bbbc25152a3e577cad52e5ac14598b6842faf3"
+  ],
+  "proof_archive": "eb85fe0b28781033ac31b6f1ee86ac356c0d8a5e8e68e32c168930adae8b60f8",
+  "proof_sha256": "0745b21992781e1f8269da36a266d96e793ca28050aaf45028f4a75faa9efc26",
+  "reference_archive": "c6cd54f433b15af71cf5338162473a4cb2e668654d28d2d284b32281e7f63d70",
+  "reference_declarations": 16731,
+  "required": {
+    "ErdosUlamProblem.PairwiseRationalDistances": [
+      "def",
+      "1684589383519eccf7445344091f45dde3901b1f239fb3dc8d07275582036d56",
+      "92a58a3b71d0aef235006d266e18b24bb80bf6a5200ef63a1166adb3403275cd",
+      "4ee3d3395ea739badaac2f7817bbbc25152a3e577cad52e5ac14598b6842faf3"
+    ],
+    "OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound": [
+      "thm",
+      "284bf0f95b61f4dd0b3fcdc365052427591321148641fb26c442b4aa91db3f35",
+      "cd1a3a90896a43f30f26b6ee3105b8f94c3022edbfb07b3718bd329dde38e457",
+      "1d16fe61e1d039cf6a7c6c5804007ea9ebb2e021f2fa33a4fac6dedac71297a2"
+    ],
+    "OAI.NumberTheory.Vojta.Unbounded.exists_belyi": [
+      "thm",
+      "3fe2a67f44ed329c5123e4bc874a70ada1e36413b2a0ca2b6674a50d57c4c28f",
+      "d555eb916d40940ea25dc01d33f0473d0d9988b34b7fe0b328b82d37ac7769bf",
+      "e52430b27098d14576283944da823f8490e68be7038b5b23b9729f65e2dd90d7"
+    ],
+    "OMA.disproof": [
+      "thm",
+      "f4cc19dc44862db9adb4926c38582b9c5ec6f7f0924462862c4e7277cf66cb90",
+      "0745b21992781e1f8269da36a266d96e793ca28050aaf45028f4a75faa9efc26",
+      "374fedd5254553e6ea2a541ffd611afedf508f857b250e96a5ba51b3f37dea5d"
+    ],
+    "Ulam.absolute_triples": [
+      "thm",
+      "93b01e62e94d5adcc0c1cc2403e29f8b1a6f2fbcafcbed90b375524e6ced019f",
+      "215ecd3e0e56fcfa7f2e1ba595f6ffb29a6e47f098bb524d8e8bf01bc94499a4",
+      "d2d2c6126a0d207e0be3c5dbb71b7337bbae65dd20fa79f7486cea11ba7921fb"
+    ],
+    "Ulam.algebraic_obstruction": [
+      "thm",
+      "243eb948c31ae5307375111107189a1df3f4900577883e60f51dfcef854c4e37",
+      "bbadcc35a599b0831648d13a16d368883d14deaf76eb0e4c5a958682a31649b3",
+      "d81349b41959127dc1ef2dc64921c6041d077ec188e48c0edd8f0a2c5db6a04b"
+    ],
+    "Ulam.plane_nonexistence": [
+      "thm",
+      "b3dea1601335cdf1c1d423581f8ed09ed307662335c08b90d8652f569caacda2",
+      "8fb47abcb74bfe898cf74f5735b19bffd8c4e32d736146932e21ecccca8464c6",
+      "98015aa27c55082ed0a2f8c4e55e50221d7bfdba7bfd11a2337c161c1b307966"
+    ]
+  },
+  "shared": 16727,
+  "shared_name_list_sha256": "c5972521167d6f8c68ea81fad5672a89d6c6d1b46081667893d03a39a63aec35",
+  "target": "OMA.disproof",
+  "theorem_type": "f4cc19dc44862db9adb4926c38582b9c5ec6f7f0924462862c4e7277cf66cb90"
+}

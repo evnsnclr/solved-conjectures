@@ -1,0 +1,139 @@
+{
+  "modules": {
+    "OAI.NumberTheory.Transcendence.Geo.Proj.AppLE": {
+      "bytes": 3474,
+      "git": "8658bf2fb5c511c6ca820228618ee6fd7d9fa7d3",
+      "imports": [
+        "Mathlib.AlgebraicGeometry.AffineScheme"
+      ],
+      "sha256": "57836dca8964b82b65a9a100a908050a25f800846cfa9c1d9a21567e9c09293c"
+    },
+    "OAI.NumberTheory.Transcendence.Geo.Proj.Chart": {
+      "bytes": 19255,
+      "git": "fee44f394a261f9072f409804a0bc795ea969ed9",
+      "imports": [
+        "OAI.NumberTheory.Transcendence.Geo.Proj.Defs",
+        "OAI.NumberTheory.Transcendence.Geo.Proj.AppLE",
+        "Mathlib.AlgebraicGeometry.AffineSpace"
+      ],
+      "sha256": "c76fd1439356e24fb8a1262c53813c38766930eca6467cbd412a461d9a3f7b5a"
+    },
+    "OAI.NumberTheory.Transcendence.Geo.Proj.Defs": {
+      "bytes": 4703,
+      "git": "7bf56e18f4193223b49bba445f3c0246e44981cf",
+      "imports": [
+        "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper",
+        "Mathlib.AlgebraicGeometry.Morphisms.Immersion",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous"
+      ],
+      "sha256": "86a35fbc3f5dedf683eb6a0a14f12171be875409788e3acda00ed27daaf7cd0f"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.BelyiPolynomial": {
+      "bytes": 14826,
+      "git": "b38ac5f344459b3a5b41079e9e8eb397b0c18d95",
+      "imports": [
+        "Mathlib.Algebra.Algebra.Rat",
+        "Mathlib.FieldTheory.IsAlgClosed.Basic",
+        "Mathlib.FieldTheory.Minpoly.Finite",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "sha256": "0282a947888dcce28c4a460e4b74f172245ee981964c81e70bd22d8b848ba7d7"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.CoordinateIndices": {
+      "bytes": 4027,
+      "git": "7e0b97922d524c893d011880ee6c7de07801dc52",
+      "imports": [
+        "Mathlib.LinearAlgebra.Alternating.Basic",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+      ],
+      "sha256": "b2986898afa16f259bb64dbaffa477ca03fa307ecade8c095d5309bfb6145994"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.DegreeEstimate": {
+      "bytes": 4369,
+      "git": "f1becf9852d3341ecebc311eaa9b9456d3722011",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ExceptionalDegree",
+        "OAI.NumberTheory.Vojta.Unbounded.LinearForms.UniformBound",
+        "OAI.NumberTheory.Vojta.Unbounded.RadicalProperties",
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.CoordinateIndices",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "sha256": "7e7612c3025b8186f9de8c251dbe1bc1361e383da8f9d5b7ab57fcedb3e6a516"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.Dehomogenization": {
+      "bytes": 1509,
+      "git": "a9b5004ac4255ab34de30040f181b3f286726500",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.HeightInequality",
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ProjectiveInvariance",
+        "OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support"
+      ],
+      "sha256": "17208a584b4c91e0a463c0ecd63bf9b8d5bfc5623fbad646785a35b5717790f8"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ExceptionalDegree": {
+      "bytes": 1542,
+      "git": "1cc0b3038a9d1d481a6ff00aa4a6ba8bcd09f4a5",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.HeightInequality",
+        "Mathlib.Computability.Partrec"
+      ],
+      "sha256": "6c9deabf5731641aead2ad9c11619d1cbccd92dae54a3cbb2aad576435b4b99f"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.HeightInequality": {
+      "bytes": 1256,
+      "git": "13ef67c6dfe45d23f2a70c7bb2875f909ca1bb20",
+      "imports": [
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+        "OAI.NumberTheory.Vojta.Unbounded.ProjectiveRadical",
+        "OAI.NumberTheory.Vojta.Unbounded.FieldTerms"
+      ],
+      "sha256": "745ed938f363e1471bb931b7ed5fab3e3e25f0dc527ce2b9d95d4b48c768c1a5"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.Normalization": {
+      "bytes": 7730,
+      "git": "7f353ad14c0770d3dea115fef828ab36d41411c7",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.HeightInequality",
+        "Mathlib.Algebra.MvPolynomial.Funext",
+        "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic",
+        "OAI.NumberTheory.Vojta.Unbounded.RadicalExtension",
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ProjectiveInvariance"
+      ],
+      "sha256": "9a77b7f01ea85a8e2ea05165693a7855955c09584aeb8d722ac3ae453e631e73"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ProjectiveInvariance": {
+      "bytes": 2215,
+      "git": "6df84c479d2f8e35c25e3a9de226110a715dbd7c",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.HeightInequality",
+        "Mathlib.Algebra.MvPolynomial.Funext",
+        "OAI.NumberTheory.Transcendence.Geo.Proj.Chart"
+      ],
+      "sha256": "2adf9c9f495d654aff0b4cff7997bdf7428cc0ad44d3652b5e5ee7e348f74915"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ThreeTerms": {
+      "bytes": 2286,
+      "git": "e3754163444b9944338830fd988cf57c9c613741",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ExceptionalDegree",
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.Normalization",
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.Dehomogenization",
+        "OAI.NumberTheory.Vojta.Unbounded.HigherAbc.ProjectiveInvariance",
+        "OAI.NumberTheory.Vojta.Unbounded.RadicalProperties",
+        "OAI.NumberTheory.Vojta.Unbounded.RamificationMean"
+      ],
+      "sha256": "c7cce4125033c74a9799a2fac180298050d9dce0f5f07dd3a066dd3265de963b"
+    },
+    "OAI.NumberTheory.Vojta.Unbounded.RadicalExtension": {
+      "bytes": 2276,
+      "git": "20def879bdf04212e762bde1980e19bc73c22afd",
+      "imports": [
+        "OAI.NumberTheory.Vojta.Unbounded.RamificationMean",
+        "OAI.NumberTheory.Vojta.Unbounded.RadicalProperties"
+      ],
+      "sha256": "5f6e41a4a1720404984fbf1e144e2376eac75a3e5933a221e38ac63d91728160"
+    }
+  },
+  "pin": "0a7d702ba75db81ba09de7600adeefcd637588c1"
+}

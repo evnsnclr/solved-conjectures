@@ -1,0 +1,30 @@
+Erdős–Ulam · The rational distance problem
+Evan Sinclair Smith, 2026. AI-assisted mathematics and implementation in OpenAI Codex.
+The collection also acknowledges Anthropic Claude Code.
+
+The proof specializes Hector Pasten's conditional argument in Sections 7
+and 8 of Definability of Frobenius orbits and a result on rational distance
+sets. See SOURCES.md for the mathematical, software and statement credits.
+
+OpenAI Lean library (Apache-2.0)
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+The 13 files in lean/extra/OAI and the 646 in the repository's lean/OAI
+are unmodified. See lean/extra.json and ../../lean/closure.json for the
+original Git blob identifiers and SHA-256 digests. The Lean 4.33.1 build
+creates adapted copies in its own output directory using lean/backport.json.
+The 4.34.1 build uses the original library. Original license text in
+../../lean/LICENSE-OpenAI-Lean.
+
+Formal Conjectures (Apache-2.0)
+Copyright 2026 The Formal Conjectures Authors.
+https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Standalone.lean and Reference.lean extract the distance predicate and
+proposition from FormalConjectures/Wikipedia/ErdosUlamProblem.lean.
+The former proves the negation. The latter defines reference propositions
+and controls. Official.lean uses the original module via a type query.
+Original license text in ../../lean/LICENSE-FormalConjectures.
+
+The checker drivers adapt work from the collection's Erdős 364 project.
+Replay33.lean adapts ../../scripts/DependencyReplay.lean to the earlier Lean
+replay API. Verification uses Mathlib, Lean, lean4export, Nanoda and Zstandard.
+No checker binary or compiled library is included. See VERIFY.md for versions.

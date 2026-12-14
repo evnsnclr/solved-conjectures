@@ -13,6 +13,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 | [Ramanujan, MO 281938](results/ramanujan-mo-281938/) | Verified corollary | [Prime ratios of superior highly composite numbers](results/ramanujan-mo-281938/PROOF.md) | [Verified](results/ramanujan-mo-281938/REVIEW.md) · [Source](results/ramanujan-mo-281938/lean/RamanujanMO.lean) | [Nanoda](results/ramanujan-mo-281938/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-mo-281938/CITATION.bib) |
 | [Ramanujan, OEIS A000705](results/ramanujan-oeis-a000705/) | Verified corollary | [Prime ratios with every maximizer retained](results/ramanujan-oeis-a000705/PROOF.md) | [Verified](results/ramanujan-oeis-a000705/REVIEW.md) · [Source](results/ramanujan-oeis-a000705/lean/RamanujanOEIS.lean) | [Nanoda](results/ramanujan-oeis-a000705/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-oeis-a000705/CITATION.bib) |
 | [OEIS A110464](results/oeis-a110464/) | Verified corollary | [Prime ratios of oddly colossally abundant numbers](results/oeis-a110464/PROOF.md) | [Verified](results/oeis-a110464/VERIFY.md) · [Source](results/oeis-a110464/lean/OddCA.lean) | [Nanoda](results/oeis-a110464/evidence/nanoda.txt) | [BibTeX](results/oeis-a110464/CITATION.bib) |
+| [Erdős–Ulam](results/erdos-ulam/) | Verified corollary | [Rational distances in the plane](results/erdos-ulam/PROOF.md) | [Verified](results/erdos-ulam/VERIFY.md) · [Source](results/erdos-ulam/lean/Official.lean) | [Nanoda](results/erdos-ulam/evidence/4.33.1/nanoda.txt) | [BibTeX](results/erdos-ulam/CITATION.bib) |
 
 ## How to read the categories
 
@@ -22,7 +23,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 
 The category describes the contribution. The verification columns link to machine checks. Each result documents its own scope, sources and review status. A kernel check establishes neither priority nor peer review.
 
-To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files), [Ramanujan MO 281938](results/ramanujan-mo-281938/REVIEW.md#offline-check) or [Ramanujan OEIS A000705](results/ramanujan-oeis-a000705/REVIEW.md#offline-check). Those four entries include offline proof certificates. For [OEIS A110464](results/oeis-a110464/VERIFY.md), the verification scripts regenerate the proof export from source.
+To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files), [Ramanujan MO 281938](results/ramanujan-mo-281938/REVIEW.md#offline-check) or [Ramanujan OEIS A000705](results/ramanujan-oeis-a000705/REVIEW.md#offline-check). Those four entries include offline proof certificates. For [OEIS A110464](results/oeis-a110464/VERIFY.md) and [Erdős–Ulam](results/erdos-ulam/VERIFY.md), the verification scripts regenerate the proof export from source.
 
 ## How to cite
 

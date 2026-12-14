@@ -1,6 +1,11 @@
 Solved Conjectures
 Collection maintained by Evan Sinclair Smith, https://github.com/evnsnclr
 
+Erdős–Ulam · Rational distances in the plane
+See results/erdos-ulam/NOTICE for Hector Pasten's conditional strategy,
+the OpenAI arithmetic library, the Formal Conjectures statement and
+compatibility changes for the direct proof.
+
 Oddly colossally abundant numbers · OEIS A110464
 See results/oeis-a110464/NOTICE for credit and the notices for reused proofs.
 

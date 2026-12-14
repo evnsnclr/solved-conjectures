@@ -1,0 +1,234 @@
+{
+  "builds": {
+    "4.33.1": {
+      "checker_binary": "3c832fef784e92c79b4a06fc647534f79a540cde6da5e612dadc93202579a108",
+      "entries": {
+        "FormalConjectures.Wikipedia.ErdosUlamProblem": {
+          "object": "1bb6cd2acbc588a1ae4774124df41a4e5f1ce178c3e472375fc54beeb702298a",
+          "run": "deps1",
+          "source": "4fdb4f835417cbf1cf346a74c892f5e4ac98af5bb3435821725d47f22256783f"
+        },
+        "Official": {
+          "object": "7ad707fd6ab247279b90d7587aa8adf9f296a4801260715a7d966eb9e5b59437",
+          "run": "fc-06",
+          "source": "88be9fa7a0d9d2176ffb3edc68ef66ad23aed5ed84ae4a899b3285bc1dede5ef"
+        },
+        "Reference": {
+          "object": "960c6826f166c94c0e21aec13c54267d30ea4985759c43c2e421589ee6a24aa3",
+          "run": "fc-public",
+          "source": "dbe50a2a7d050b5afe512df75a527176051c5043d6eb868e91b584cf20ab9bee"
+        },
+        "Ulam": {
+          "object": "cb75435e6a4741e841c6bdb0df48da9291f119098d784d19afee4fd0f1bab38e",
+          "run": "fc-06",
+          "source": "00539fa1885b4053436dfe4a46b9ed55b3c2d6b5d02da54aa1c8482a76dddb9c"
+        }
+      },
+      "entry_sha256": "88be9fa7a0d9d2176ffb3edc68ef66ad23aed5ed84ae4a899b3285bc1dede5ef",
+      "evidence": {
+        "axioms.txt": "a42d0411cbee6f954142f4fdae8b78844d30862de4b70759be3522b2757b1f2e",
+        "comparison.json": "874b1d396e130eb3e0f9cf4717a67315cd3c5dee8f1f092c8d3db5fa274f3c95",
+        "lean.txt": "ce94114a28a1866a28554c4820c167323b004b50680dd8a83c7c4685dbfcc963",
+        "nanoda.txt": "150def8189604f4f138398508386d9f2a21e530d6020d2d83bc52962bb1d249d",
+        "reference.txt": "c714cdf44cbc914c1eca077add4c4958e16e08b4dfcc44b7c37473151d736a66"
+      },
+      "exporter_binary": "24edeace6fc088dd1030a8633367b4274fb8cdb4f12cc42779c93b37042ec0b4",
+      "lean": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "module": "Official",
+      "proof_sha256": "eb85fe0b28781033ac31b6f1ee86ac356c0d8a5e8e68e32c168930adae8b60f8",
+      "reference_sha256": "c6cd54f433b15af71cf5338162473a4cb2e668654d28d2d284b32281e7f63d70",
+      "runs": {
+        "checked-proof": {
+          "completed": "2026-12-14T06:31:54.188039+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "nd-proof33-01",
+          "receipt_sha256": "2f54b91c18be22418f364dfada8218a13a06fb357e987c9b9f5ab900c3e20556",
+          "result": "PASS",
+          "started": "2026-12-14T06:31:02.505265+00:00"
+        },
+        "checked-reference": {
+          "completed": "2026-12-14T06:25:35.437213+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "nd-ref33-01",
+          "receipt_sha256": "36ae44051adb20fb2e4ba59113add16c6934d0d3141fafa43202251e8f8c9511",
+          "result": "PASS",
+          "started": "2026-12-14T06:25:33.196954+00:00"
+        },
+        "compare": {
+          "completed": "2026-12-14T06:42:46.915813+00:00",
+          "exits": [
+            0
+          ],
+          "id": "compare33-public-01",
+          "receipt_sha256": "c7d7314843969f87e67a6efae53090863bd632d53586a6c3ed9be4b4c104b8ca",
+          "result": "PASS",
+          "started": "2026-12-14T06:41:50.241472+00:00"
+        },
+        "kernel": {
+          "completed": "2026-12-14T06:33:06.496035+00:00",
+          "exits": [
+            0
+          ],
+          "id": "kernel33-02",
+          "receipt_sha256": "47714156672401a56be064b760291173fe9f621139d86454a35d790a6e691fcf",
+          "result": "PASS",
+          "started": "2026-12-14T06:30:10.067999+00:00"
+        },
+        "proof": {
+          "completed": "2026-12-14T06:31:02.276037+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "proof33-01",
+          "receipt_sha256": "ef9258a69cd6bde938ab35667e2d12b481fcbb54294136b8971d294748326bf1",
+          "result": "PASS",
+          "started": "2026-12-14T06:29:53.460742+00:00"
+        },
+        "reference": {
+          "completed": "2026-12-14T06:25:33.118965+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "ref33-01",
+          "receipt_sha256": "f31d46e88075cf066e2686e99dc4d86ff58657ffd7535c3d4d6002f7230925a9",
+          "result": "PASS",
+          "started": "2026-12-14T06:25:10.391387+00:00"
+        }
+      },
+      "sources_sha256": "593393147006dd74ce9342f7fee851db593cbfead970b9fd6783352abd2def7f",
+      "ulam_sha256": "00539fa1885b4053436dfe4a46b9ed55b3c2d6b5d02da54aa1c8482a76dddb9c"
+    },
+    "4.34.1": {
+      "checker_binary": "3c832fef784e92c79b4a06fc647534f79a540cde6da5e612dadc93202579a108",
+      "entries": {
+        "Reference": {
+          "object": "618531fef8f8d67bf0f0a48fa8b78684eaf05fe425f945880d381a41afd0fb2a",
+          "run": "Reference-20261214T061735347373Z",
+          "source": "dbe50a2a7d050b5afe512df75a527176051c5043d6eb868e91b584cf20ab9bee"
+        },
+        "Standalone": {
+          "object": "0297b453a9ef0a56599282c3e31037e605bb2b9ec8059fd679122fdb3c5b9c8b",
+          "run": "Standalone-20261214T060418050093Z",
+          "source": "97641b15685fdb80c200f3be1c7adb1cb81a6f9e22f4c1d1dfc607e8ed59f6e8"
+        },
+        "Ulam": {
+          "object": "48c4e2c96ebfd258e52acfe930ead819809b974062d2e0b61360c0296139c226",
+          "run": "Ulam-20261214T060348644424Z",
+          "source": "098958a8a75dc3091f85a03fd2430a629dec5c9ea115a1b731325ac76bc791f6"
+        }
+      },
+      "entry_sha256": "97641b15685fdb80c200f3be1c7adb1cb81a6f9e22f4c1d1dfc607e8ed59f6e8",
+      "evidence": {
+        "axioms.txt": "a42d0411cbee6f954142f4fdae8b78844d30862de4b70759be3522b2757b1f2e",
+        "comparison.json": "7ce943aa1d9e010f5d4646df2585e0d1e992e8bbdf975dcff688de020c7e0cdf",
+        "lean.txt": "2df94013e668bd285a258899b43f6a0bf9782ad17abec06a03d4f450c6650c01",
+        "nanoda.txt": "a92c30003627585f642795e4c448a35f9a7b24127b674db343e3c787f6719c3b",
+        "reference.txt": "7949f74acf1d3ff3c037e730fe2c65c51da5d599b51b8e0e6094bdf1348be420"
+      },
+      "exporter_binary": "dbe1383b3539219dc7a8e77b6c3acba7683ceea9f349bcf5327df5628eeae275",
+      "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "module": "Standalone",
+      "proof_sha256": "bb258c4b3c970d70995651868f91c37e148785e4767684a53a8dd785b5576e00",
+      "reference_sha256": "47d036331dc0b4fc5b68cb46720842b049be89ebd1cf9e0cbc9760d7698a6bd2",
+      "runs": {
+        "checked-proof": {
+          "completed": "2026-12-14T06:09:56.392284+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "nd-proof-01",
+          "receipt_sha256": "3c6876352898aca310a9a5c3b1d0f7bb2151a88f3ed95ee6f0168931adb2f111",
+          "result": "PASS",
+          "started": "2026-12-14T06:09:06.839271+00:00"
+        },
+        "checked-reference": {
+          "completed": "2026-12-14T06:18:20.470858+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "nd-ref-02",
+          "receipt_sha256": "62a08f4bf726c88655d4d0a2f6317a874c4133319c7c3be0a0d090e39f5bdf9b",
+          "result": "PASS",
+          "started": "2026-12-14T06:18:18.336793+00:00"
+        },
+        "compare": {
+          "completed": "2026-12-14T06:43:43.183707+00:00",
+          "exits": [
+            0
+          ],
+          "id": "compare34-public-01",
+          "receipt_sha256": "98498874e3fdf744f1ffefcb07533112d148747f223d38e338347825e888f01d",
+          "result": "PASS",
+          "started": "2026-12-14T06:42:47.094931+00:00"
+        },
+        "kernel": {
+          "completed": "2026-12-14T06:10:18.586887+00:00",
+          "exits": [
+            0
+          ],
+          "id": "kernel34-01",
+          "receipt_sha256": "56bec6524b2b1c44f9f96d6cf04e789914c5474d2e91cee93caaae2f0ddcc982",
+          "result": "PASS",
+          "started": "2026-12-14T06:07:31.954920+00:00"
+        },
+        "proof": {
+          "completed": "2026-12-14T06:08:55.276285+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "proof34-01",
+          "receipt_sha256": "3b6c10a3787e4f91ab67c097c9f8d11e34dedcbf0417c3554410aaa52f206249",
+          "result": "PASS",
+          "started": "2026-12-14T06:07:52.840060+00:00"
+        },
+        "reference": {
+          "completed": "2026-12-14T06:18:18.269353+00:00",
+          "exits": [
+            0,
+            0
+          ],
+          "id": "ref34-02",
+          "receipt_sha256": "d3fdffae5d2dcb8c6edad2bc7399ab56eaad977ae6d3496f4f6ae74e2ef0eb56",
+          "result": "PASS",
+          "started": "2026-12-14T06:17:57.721058+00:00"
+        }
+      },
+      "sources_sha256": "b4f09fbf05fb47ea579f9766f84ce981b4f1b8b57f97bdeb5ce0dbda93c59e92",
+      "ulam_sha256": "098958a8a75dc3091f85a03fd2430a629dec5c9ea115a1b731325ac76bc791f6"
+    }
+  },
+  "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "nanoda": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "openai_math": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "platform": "arm64 macOS",
+  "python": "3.14.3",
+  "shared_files": {
+    "lean/closure.json": "a95b82daa312264e3e0a6b0e10f0a86ae9bf6dde84c9684a98ee78a0b559ca65",
+    "results/ramanujan-oeis-a000705/lean/lake-manifest.json": "ca377054455487a07335711dfdfd4dd6d06a5be14f5ffb37a64352692d28eb63",
+    "scripts/DependencyReplay.lean": "c7b18cccecdd8a15ff5d9e9921e2e24e5be16e2e6d955ec89cd9766064c9e412",
+    "scripts/config.json": "11420092efcf26e435c3c4555734a5f8cc37c6dbc4529eeef357d5188a0da3cf",
+    "scripts/terms.py": "ffdb28f734b3c5b36951d01ae9ad5994d18577fec24bb05385d18294a026cc7d"
+  },
+  "target": {
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "git_blob": "ce20a409aad9a8e9f24f2088825b67c0d78e793b",
+    "path": "FormalConjectures/Wikipedia/ErdosUlamProblem.lean",
+    "root": "OMA.disproof",
+    "sha256": "4fdb4f835417cbf1cf346a74c892f5e4ac98af5bb3435821725d47f22256783f",
+    "type_source": "ErdosUlamProblem.erdos_ulam_problem"
+  },
+  "zstd": "1.5.7"
+}
