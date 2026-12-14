@@ -1,5 +1,9 @@
 # History
 
+## [v1.3.0](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.3.0) · 13 December 2026
+
+Added [Ramanujan prime ratios](results/ramanujan-mo-281938/) as a verified corollary of the Alaoglu–Erdős rational prime-powers theorem. The release includes the Lean source, offline Nanoda certificate, BibTeX and checksums.
+
 ## [v1.2.0](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.2.0) · 13 December 2026
 
 Added [Alaoglu–Erdős](results/alaoglu-erdos/) as a verified corollary of four exponentials. The release includes the Lean source, independent offline certificate, result citation and checksums. The index separates mathematical contributions from verification status. The Erdős 364 proof and its [v1.1.1 downloads](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.1) remain unchanged.

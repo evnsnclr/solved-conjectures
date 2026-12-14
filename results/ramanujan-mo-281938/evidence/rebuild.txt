@@ -1,0 +1,2 @@
+PASS all 800 source hashes, dependency order, compiler, input paths, commands, run records and 4000 matched OpenAI object hashes
+PASS all selected application outputs and both full declaration inventories reproduced byte for byte

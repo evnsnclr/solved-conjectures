@@ -10,6 +10,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 | --- | --- | --- | --- | --- | --- |
 | [Erdős 364, strong variant](results/erdos-364-strong/) | Research proof | [Gaps between powerful numbers](results/erdos-364-strong/PROOF.md) | [Verified](results/erdos-364-strong/REVIEW.md) · [Source](lean/GapStrong.lean) | [Nanoda](docs/verification.md#offline-proof-check) | [BibTeX](results/erdos-364-strong/CITATION.bib) |
 | [Alaoglu–Erdős](results/alaoglu-erdos/) | Verified corollary | [Two rational powers of distinct primes](results/alaoglu-erdos/PROOF.md) | [Verified](results/alaoglu-erdos/REVIEW.md) · [Source](results/alaoglu-erdos/lean/AlaogluErdos.lean) | [Nanoda](results/alaoglu-erdos/REVIEW.md#offline-check) | [BibTeX](results/alaoglu-erdos/CITATION.bib) |
+| [Ramanujan, MO 281938](results/ramanujan-mo-281938/) | Verified corollary | [Prime ratios of superior highly composite numbers](results/ramanujan-mo-281938/PROOF.md) | [Verified](results/ramanujan-mo-281938/REVIEW.md) · [Source](results/ramanujan-mo-281938/lean/RamanujanMO.lean) | [Nanoda](results/ramanujan-mo-281938/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-mo-281938/CITATION.bib) |
 
 ## How to read the categories
 
@@ -19,7 +20,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 
 The category describes the contribution. The verification columns link to machine checks. Each result documents its own scope, sources and review status. A kernel check establishes neither priority nor peer review.
 
-To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md) or [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files). Both entries include a separate offline check of the proof terms.
+To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files) or [Ramanujan](results/ramanujan-mo-281938/REVIEW.md#offline-check). All three entries include a separate offline check of the proof terms.
 
 ## How to cite
 

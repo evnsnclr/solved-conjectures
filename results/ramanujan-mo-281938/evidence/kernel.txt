@@ -1,0 +1,4 @@
+kernel_success checked=134589 generated_extras=0 elapsed_ms=546433
+audit_success target=OMA.S_mo_281938.main mode=final elapsed_ms=641216
+kernel_success checked=19363 generated_extras=0 elapsed_ms=18540
+audit_success target=MOObstruction.ratio_iff_noDouble mode=final elapsed_ms=29090
