@@ -1,0 +1,13 @@
+archive 18f4edc597bf49505bcf8c6159c9947e313f49b5a907cb3ffb4a4dde0469b307
+expressions 5000000
+expressions 10000000
+expressions 15000000
+expressions 20000000
+expressions 25000000
+expressions 30000000
+expressions 35000000
+expressions 40000000
+expressions 45000000
+stream 2627225434 88cec761e1e4c96f4685390318a261a48131ff28ced4ed1667fbb87e351181dc
+counts [1311231, 11436, 45925559] tags Counter({'app': 40024015, 'lam': 3148627, 'forallE': 2000367, 'str': 719767, 'const': 657219, 'num': 591463, 'thm': 188713, 'letE': 76037, 'def': 44120, 'proj': 16368, 'max': 9450, 'rules': 4241, 'ctors': 4238, 'recs': 3863, 'inductive': 3861, 'types': 3861, 'natVal': 1986, 'succ': 1618, 'sort': 590, 'imax': 233, 'bvar': 228, 'param': 134, 'strVal': 122, 'opaque': 113, 'quot': 4, 'axiom': 3})
+pack 629159972 981afda15d8647fa41a9eec90536bbc88cec0fc91c064c8b81fca4fe023e9555

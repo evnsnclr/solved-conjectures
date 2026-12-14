@@ -1,0 +1,60 @@
+LEAN 4.33.1 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+EMPTY trust=0 constants=0 records=236814
+AXIOM propext : forall {a : Prop} {b : Prop}, (Iff a b) -> (Eq.{1} Prop a b)
+AXIOM Quot.sound : forall {α : Sort.{u}} {r : α -> α -> Prop} {a : α} {b : α}, (r a b) -> (Eq.{u} (Quot.{u} α r) (Quot.mk.{u} α r a) (Quot.mk.{u} α r b))
+AXIOM Classical.choice : forall {α : Sort.{u}}, (Nonempty.{u} α) -> α
+CHECKED records=5000 constants=5619
+CHECKED records=10000 constants=10902
+CHECKED records=15000 constants=16182
+CHECKED records=20000 constants=21409
+CHECKED records=25000 constants=26491
+CHECKED records=30000 constants=31629
+CHECKED records=35000 constants=36753
+CHECKED records=40000 constants=41818
+CHECKED records=45000 constants=46888
+CHECKED records=50000 constants=52055
+CHECKED records=55000 constants=57226
+CHECKED records=60000 constants=62276
+CHECKED records=65000 constants=67364
+CHECKED records=70000 constants=72657
+CHECKED records=75000 constants=77938
+CHECKED records=80000 constants=83187
+CHECKED records=85000 constants=88319
+CHECKED records=90000 constants=93470
+CHECKED records=95000 constants=98570
+CHECKED records=100000 constants=103638
+CHECKED records=105000 constants=108714
+CHECKED records=110000 constants=113843
+CHECKED records=115000 constants=118988
+CHECKED records=120000 constants=124080
+CHECKED records=125000 constants=129193
+CHECKED records=130000 constants=134275
+CHECKED records=135000 constants=139409
+CHECKED records=140000 constants=144780
+CHECKED records=145000 constants=150001
+CHECKED records=150000 constants=155105
+CHECKED records=155000 constants=160215
+CHECKED records=160000 constants=165378
+CHECKED records=165000 constants=170498
+CHECKED records=170000 constants=175684
+CHECKED records=175000 constants=180853
+CHECKED records=180000 constants=186026
+CHECKED records=185000 constants=191195
+CHECKED records=190000 constants=196363
+CHECKED records=195000 constants=201614
+CHECKED records=200000 constants=206827
+CHECKED records=205000 constants=212116
+CHECKED records=210000 constants=217193
+CHECKED records=215000 constants=222355
+CHECKED records=220000 constants=227530
+CHECKED records=225000 constants=232744
+CHECKED records=230000 constants=237796
+CHECKED records=235000 constants=243019
+METADATA inductives=3861 constructors=4238 quotients=4 recursors=3863 reductionRules=4241
+ROOT TarskiExponentialFunctionProblem.tarski_exponential_function_problem : FirstOrder.Language.Theory.IsDecidable.{0, 0} FirstOrder.Language.orderedExpField (FirstOrder.Language.sum.encodableFunctions.{0, 0, 0, 0} FirstOrder.Language.ring (FirstOrder.Language.sum.{0, 0, 0, 0} FirstOrder.Language.exp FirstOrder.Language.order) FirstOrder.Language.ring.encodableFunctions (FirstOrder.Language.sum.encodableFunctions.{0, 0, 0, 0} FirstOrder.Language.exp FirstOrder.Language.order FirstOrder.Language.exp.encodableFunctions (FirstOrder.Language.IsRelational.encodableFunctions.{0, 0} FirstOrder.Language.order FirstOrder.Language.instIsRelationalOrder))) (FirstOrder.Language.sum.encodableRelations.{0, 0, 0, 0} FirstOrder.Language.ring (FirstOrder.Language.sum.{0, 0, 0, 0} FirstOrder.Language.exp FirstOrder.Language.order) (FirstOrder.Language.IsAlgebraic.encodableRelations.{0, 0} FirstOrder.Language.ring FirstOrder.Language.instIsAlgebraicRing) (FirstOrder.Language.sum.encodableRelations.{0, 0, 0, 0} FirstOrder.Language.exp FirstOrder.Language.order (FirstOrder.Language.IsAlgebraic.encodableRelations.{0, 0} FirstOrder.Language.exp FirstOrder.Language.instIsAlgebraicExp) FirstOrder.Language.order.encodableRelations)) (FirstOrder.Language.completeTheory.{0, 0, 0} FirstOrder.Language.orderedExpField Real (FirstOrder.Language.sumStructure.{0, 0, 0, 0, 0} FirstOrder.Language.ring (FirstOrder.Language.sum.{0, 0, 0, 0} FirstOrder.Language.exp FirstOrder.Language.order) Real (FirstOrder.Ring.CompatibleRing.toStructure.{0} Real Real.instAdd Real.instMul Real.instNeg Real.instOne Real.instZero FirstOrder.Language.compatibleRingReal) (FirstOrder.Language.sumStructure.{0, 0, 0, 0, 0} FirstOrder.Language.exp FirstOrder.Language.order Real FirstOrder.Language.expStructureReal FirstOrder.Language.orderStructureReal)))
+TarskiExponentialFunctionProblem.tarski_exponential_function_problem = TarskiDC.macintyre_wilkie TarskiExponentialFunctionProblem.realSchanuel
+TarskiExponentialFunctionProblem.realSchanuel = TarskiCross.from_source TarskiCross.source
+TarskiCross.source = MIT34.TarskiCross.represented MIT34.TarskiExponentialFunctionProblem.realSchanuel
+MIT34.TarskiExponentialFunctionProblem.realSchanuel = MIT34.TarskiExponentialFunctionProblem.realSchanuelConjecture_of_schanuelConjecture OAI.NumberTheory.Transcendence.schanuel
+unconditional target verified with all arguments
+ACCEPT trust=0 axioms=3 constants=244915

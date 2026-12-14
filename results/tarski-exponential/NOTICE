@@ -1,0 +1,24 @@
+Tarski’s exponential function problem
+Project direction and publication by Evan Sinclair Smith
+
+OpenAI Codex assisted with the proof and code. The lead integrated the
+model comparisons, arithmetic transfer, proof exports and final checks.
+The proof specialist developed mathematical and Lean arguments and wrote
+the exposition. The formal verification specialist worked on the statement,
+verification and replay instructions. The sources specialist investigated
+prior work and attribution. A separate Codex reviewer challenged the
+arguments and checked proof and verification records.
+
+Macintyre and Wilkie proved the conditional decidability theorem.
+The formal argument also draws on Berarducci and Gallinaro, Wilkie and Ax.
+OpenAI supplied the proof of Schanuel’s conjecture. Andrew V. Sutherland
+published the Schanuel verification record and export used here.
+
+Portions of the Lean sources and proof records incorporate or adapt work
+from the Formal Conjectures Authors, Guillaume Baud and the Left to Solve
+contributors (including justusklocke-cloud and ovolee37), OpenAI and the
+Lean and Mathlib contributors. See SOURCES.md for exact references,
+changes and credits, tarski/upstream/NOTICE for the upstream notice,
+tarski/upstream/LICENSE and tarski/formal/LICENSE for Apache 2.0, and
+../../lean/LICENSE-OpenAI-Lean and ../../docs/licenses for dependency
+licenses. Original copyrights and third-party terms remain in effect.

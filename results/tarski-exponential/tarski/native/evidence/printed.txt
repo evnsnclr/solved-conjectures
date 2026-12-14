@@ -1,0 +1,477 @@
+theorem OAI.NumberTheory.Transcendence.schanuel (n : Nat) (z : Fin n → MIT34.Complex)
+  (hz : MIT34.LinearIndependent Rat z) :
+  LE.le (Nat.cast n)
+    (MIT34.Algebra.trdeg Rat
+      (Subtype
+        (fun (x : MIT34.Complex) =>
+        Membership.mem
+          (MIT34.IntermediateField.adjoin Rat
+            (Union.union (MIT34.Set.range z) (MIT34.Set.range (Function.comp MIT34.Complex.exp z)))) x))) :=
+  _
+
+def MIT34.TarskiExponentialFunctionProblem.RealSchanuelConjecture :
+  Sort 0 :=
+  forall (n : Nat) (x : Fin n → MIT34.Real),
+  MIT34.LinearIndependent Rat x → LE.le (Nat.cast n)
+    (MIT34.Algebra.trdeg Rat
+      (Subtype
+        (fun (x : MIT34.Real) =>
+        Membership.mem
+          (MIT34.IntermediateField.adjoin Rat
+            (Union.union (MIT34.Set.range x) (MIT34.Set.range (Function.comp MIT34.Real.exp x)))) x)))
+
+theorem MIT34.TarskiExponentialFunctionProblem.realSchanuelConjecture_of_schanuelConjecture (h :
+    (forall (n : Nat) (z : Fin n → MIT34.Complex),
+    MIT34.LinearIndependent Rat z → LE.le (Nat.cast n)
+      (MIT34.Algebra.trdeg Rat
+        (Subtype
+          (fun (x : MIT34.Complex) =>
+          Membership.mem
+            (MIT34.IntermediateField.adjoin Rat
+              (Union.union (MIT34.Set.range z) (MIT34.Set.range (Function.comp MIT34.Complex.exp z)))) x))))) :
+  MIT34.TarskiExponentialFunctionProblem.RealSchanuelConjecture :=
+  _
+
+theorem MIT34.TarskiExponentialFunctionProblem.realSchanuel :
+  forall (n : Nat) (x : Fin n → MIT34.Real),
+  MIT34.LinearIndependent Rat x → LE.le (Nat.cast n)
+    (MIT34.Algebra.trdeg Rat
+      (Subtype
+        (fun (x : MIT34.Real) =>
+        Membership.mem
+          (MIT34.IntermediateField.adjoin Rat
+            (Union.union (MIT34.Set.range x) (MIT34.Set.range (Function.comp MIT34.Real.exp x)))) x))) :=
+  _
+
+theorem MIT34.TarskiRaw.iff_statement :
+  Iff MIT34.TarskiExponentialFunctionProblem.RealSchanuelConjecture
+    (TarskiRaw.Statement MIT34.Real (OfNat.ofNat 0) (OfNat.ofNat 1)
+      (fun (x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41
+          x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41 :
+          MIT34.Real) =>
+      HAdd.hAdd x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41
+        x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41)
+      (fun (x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81
+          x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81 :
+          MIT34.Real) =>
+      HMul.hMul x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81
+        x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81) Neg.neg MIT34.Real.exp) :=
+  _
+
+theorem MIT34.TarskiCross.real_raw :
+  TarskiCross.Raw MIT34.Real
+    (fun (x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41
+        x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41 :
+        MIT34.Real) =>
+    HAdd.hAdd x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41
+      x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.41)
+    (fun (x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81
+        x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81 :
+        MIT34.Real) =>
+    HMul.hMul x1._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81
+      x2._@.Mathlib.Basic.Real.Basic.2614265405._hygCtx._hyg.81) (OfNat.ofNat 0) (OfNat.ofNat 1) Neg.neg
+    (fun (x1._@.Mathlib.Basic.Real.Basic.3607857167._hygCtx._hyg.11
+        x2._@.Mathlib.Basic.Real.Basic.3607857167._hygCtx._hyg.11 :
+        MIT34.Real) =>
+    LE.le x1._@.Mathlib.Basic.Real.Basic.3607857167._hygCtx._hyg.11
+      x2._@.Mathlib.Basic.Real.Basic.3607857167._hygCtx._hyg.11) MIT34.Real.exp Inv.inv :=
+  _
+
+theorem MIT34.TarskiCross.represented (sc : MIT34.TarskiExponentialFunctionProblem.RealSchanuelConjecture) :
+  Exists
+    (fun (R : Type 0) =>
+    Exists
+      (fun (add : R → R → R) =>
+      Exists
+        (fun (mul : R → R → R) =>
+        Exists
+          (fun (zero : R) =>
+          Exists
+            (fun (one : R) =>
+            Exists
+              (fun (neg : R → R) =>
+              Exists
+                (fun (le : R → R → Sort 0) =>
+                Exists
+                  (fun (e : R → R) =>
+                  Exists
+                    (fun (inv : R → R) =>
+                    And (TarskiCross.Raw R add mul zero one neg le e inv)
+                      (TarskiRaw.Statement R zero one add mul neg e)))))))))) :=
+  _
+
+def TarskiRaw.Statement (R : Type 0) (zero one : R) (add : R → R → R) (mul : R → R → R) (neg : R → R)
+  (a._@._internal._hyg.0 : R → R) :
+  Sort 0 :=
+  forall (n : Nat) (x : Fin n → R),
+  (forall (m : Fin n → Int),
+    Eq (TarskiRaw.sum zero add (fun (i : Fin n) => mul (TarskiRaw.ofInt zero one add neg (m i)) (x i))) zero →
+    (forall (i : Fin n),
+    Eq (m i) (Int.ofNat (OfNat.ofNat 0)))) →
+  Exists
+    (fun (v : Fin n → R) =>
+    And (forall (i : Fin n), Exists (fun (j : Fin n) => Or (Eq (v i) (x j)) (Eq (v i) (a._@._internal._hyg.0 (x j)))))
+      (forall (p : TarskiRaw.Expr n),
+      Eq (TarskiRaw.eval zero one add mul neg p v) zero → (forall (w : Fin n → R),
+      Eq (TarskiRaw.eval zero one add mul neg p w) zero)))
+
+theorem TarskiRaw.iff_statement :
+  Iff TarskiExponentialFunctionProblem.RealSchanuelConjecture
+    (TarskiRaw.Statement Real (OfNat.ofNat 0) (OfNat.ofNat 1)
+      (fun (x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41
+          x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41 :
+          Real) =>
+      HAdd.hAdd x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41
+        x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41)
+      (fun (x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81
+          x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81 :
+          Real) =>
+      HMul.hMul x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81
+        x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81) Neg.neg Real.exp) :=
+  _
+
+theorem TarskiRaw.transfer :
+  forall {R : Type 0} {zero one : R} {add : R → R → R} {mul : R → R → R} {neg : R → R} {e : R → R}
+    (g : R → Real),
+  Eq (g zero) (OfNat.ofNat 0) → Eq (g one) (OfNat.ofNat 1) → (forall (x y : R),
+    Eq (g (add x y)) (HAdd.hAdd (g x) (g y))) →
+  (forall (x y : R), Eq (g (mul x y)) (HMul.hMul (g x) (g y))) → (forall (x : R), Eq (g (neg x)) (Neg.neg (g x))) →
+  (forall (x y : R), Eq (g x) (g y) → Eq x y) → (forall (y : Real), Exists (fun (x : R) => Eq (g x) y)) →
+  (forall (x : R), Eq (g (e x)) (Real.exp (g x))) → TarskiRaw.Statement R zero one add mul neg e →
+  TarskiRaw.Statement Real (OfNat.ofNat 0) (OfNat.ofNat 1)
+    (fun (x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41
+        x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41 :
+        Real) =>
+    HAdd.hAdd x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41
+      x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.41)
+    (fun (x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81
+        x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81 :
+        Real) =>
+    HMul.hMul x1._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81
+      x2._@.Mathlib.Data.Real.Basic.2614265405._hygCtx._hyg.81) Neg.neg Real.exp :=
+  _
+
+def TarskiCross.Source :
+  Sort 0 :=
+  Exists
+    (fun (R : Type 0) =>
+    Exists
+      (fun (add : R → R → R) =>
+      Exists
+        (fun (mul : R → R → R) =>
+        Exists
+          (fun (zero : R) =>
+          Exists
+            (fun (one : R) =>
+            Exists
+              (fun (neg : R → R) =>
+              Exists
+                (fun (le : R → R → Sort 0) =>
+                Exists
+                  (fun (e : R → R) =>
+                  Exists
+                    (fun (inv : R → R) =>
+                    And (TarskiCross.Raw R add mul zero one neg le e inv)
+                      (TarskiRaw.Statement R zero one add mul neg e))))))))))
+
+theorem TarskiCross.source : TarskiCross.Source := _
+
+theorem TarskiCross.Raw.iso :
+  forall {R : Type 0} {add mul : R → R → R} {zero one : R} {neg : R → R} {le : R → R → Sort 0}
+    {e inv : R → R},
+  TarskiCross.Raw R add mul zero one neg le e inv → Exists
+    (fun (g : R → Real) =>
+    And (forall (x y : R), Eq (g x) (g y) → Eq x y)
+      (And (forall (y : Real), Exists (fun (x : R) => Eq (g x) y))
+        (And (forall (x y : R), Eq (g (add x y)) (HAdd.hAdd (g x) (g y)))
+          (And (forall (x y : R), Eq (g (mul x y)) (HMul.hMul (g x) (g y)))
+            (And (Eq (g zero) (OfNat.ofNat 0))
+              (And (Eq (g one) (OfNat.ofNat 1))
+                (And (forall (x : R), Eq (g (neg x)) (Neg.neg (g x)))
+                  (And (forall (x y : R), Iff (le x y) (LE.le (g x) (g y)))
+                    (And (forall (x : R), Eq (g (e x)) (Real.exp (g x)))
+                      (forall (x : R), Eq (g (inv x)) (Inv.inv (g x)))))))))))) :=
+  _
+
+theorem TarskiCross.from_source (h : TarskiCross.Source) : TarskiExponentialFunctionProblem.RealSchanuelConjecture := _
+
+def TarskiExponentialFunctionProblem.RealSchanuelConjecture :
+  Sort 0 :=
+  forall (n : Nat) (x : Fin n → Real),
+  LinearIndependent Rat x → LE.le (Nat.cast n)
+    (Algebra.trdeg Rat
+      (Subtype
+        (fun (x : Real) =>
+        Membership.mem (IntermediateField.adjoin Rat (Union.union (Set.range x) (Set.range (Function.comp Real.exp x))))
+          x)))
+
+theorem TarskiExponentialFunctionProblem.realSchanuel : TarskiExponentialFunctionProblem.RealSchanuelConjecture := _
+
+def TarskiDC.dcTheory : FirstOrder.Language.Theory OMA.TarskiH3.L := Union.union TarskiDC.base TarskiDC.scheme
+
+theorem TarskiDC.embedded (sc : TarskiExponentialFunctionProblem.RealSchanuelConjecture) (M : Type 0) :
+  forall [inst._@.Embedding.3156712820._hygCtx._hyg.4 : FirstOrder.Language.Structure OMA.TarskiH3.L M],
+  FirstOrder.Language.Theory.Model M TarskiDC.dcTheory → Exists
+    (fun (N : Type 0) =>
+    Exists
+      (fun (x._@.Embedding.3156712820._hygCtx._hyg.31 : FirstOrder.Language.Structure OMA.TarskiH3.L N) =>
+      Exists
+        (fun (x._@.Embedding.3156712820._hygCtx._hyg.39 : Field N) =>
+        Exists
+          (fun (x._@.Embedding.3156712820._hygCtx._hyg.47 : LinearOrder N) =>
+          Exists
+            (fun (x._@.Embedding.3156712820._hygCtx._hyg.55 : IsOrderedRing N) =>
+            And (FirstOrder.Language.ElementarilyEquivalent OMA.TarskiH3.L M N)
+              (And (TarskiDC.Agrees N)
+                (And (TarskiDC.ExpLaws TarskiDC.E)
+                  (And (TarskiDC.DC N)
+                    (And (TarskiDC.ContainsReal N) (And (TarskiDC.ReductEmb N TarskiDC.E) (TarskiDC.DC N))))))))))) :=
+  _
+
+theorem TarskiAx.independent :
+  forall {ι J C K : Type 0} [inst._@.Ax.1859393351._hygCtx._hyg.6 : Fintype ι]
+    [inst._@.Ax.1859393351._hygCtx._hyg.9 : Field K] [inst._@.Ax.1859393351._hygCtx._hyg.12 : CharZero K]
+    [inst._@.Ax.1859393351._hygCtx._hyg.15 : Field C] [inst._@.Ax.1859393351._hygCtx._hyg.18 : CharZero C]
+    [inst._@.Ax.1859393351._hygCtx._hyg.21 : Algebra C K] (D : J → Derivation C K K),
+  (forall (a : K),
+    (forall (j : J), Eq (DFunLike.coe (D j) a) (OfNat.ofNat 0)) → Exists
+      (fun (c : C) => Eq (DFunLike.coe (Algebra.algebraMap C K) c) a)) →
+  (forall (x y : ι → K),
+  (forall (i : ι), Ne (y i) (OfNat.ofNat 0)) → (forall (j : J) (i : ι),
+    Eq (DFunLike.coe (D j) (y i)) (HMul.hMul (y i) (DFunLike.coe (D j) (x i)))) →
+  (forall (m : ι → Int),
+    Exists
+        (fun (c : C) =>
+        Eq (Finset.sum Finset.univ (fun (i : ι) => HMul.hMul (Int.cast (m i)) (x i)))
+          (DFunLike.coe (Algebra.algebraMap C K) c)) →
+    Eq m (OfNat.ofNat 0)) →
+  LinearIndependent K
+    (fun (i : ι) =>
+    HSub.hSub (HSMul.hSMul (Inv.inv (y i)) (DFunLike.coe (KaehlerDifferential.D C K) (y i)))
+      (DFunLike.coe (KaehlerDifferential.D C K) (x i)))) :=
+  _
+
+theorem TarskiDC.Rank.regular_finite (bound : TarskiDC.Level.FiniteBound) : TarskiDC.Reg.RegularFinite := _
+
+def TarskiDC.NoEscape :
+  Sort 0 :=
+  forall (N : Type 0) [inst._@.Passage.3048415508._hygCtx._hyg.6 : FirstOrder.Language.Structure OMA.TarskiH3.L N]
+    [inst._@.Passage.3048415508._hygCtx._hyg.9 : Field N] [inst._@.Passage.3048415508._hygCtx._hyg.12 : LinearOrder N]
+    [inst._@.Passage.3048415508._hygCtx._hyg.15 : IsOrderedRing N],
+  TarskiDC.Agrees N → FirstOrder.Language.Theory.Model N TarskiDC.dcTheory → (forall (f : RingHom Real N),
+  StrictMono (DFunLike.coe f) → (forall (x : Real),
+    Eq (DFunLike.coe f (Real.exp x)) (TarskiDC.E (DFunLike.coe f x))) →
+  TarskiDC.BoundedRoots TarskiDC.E f)
+
+theorem TarskiDC.no_escape : TarskiDC.NoEscape := _
+
+def TarskiDC.TrueBack (T : FirstOrder.Language.Theory OMA.TarskiH3.L) (M : Type 0) :
+  forall [inst._@.Passage.351309732._hygCtx._hyg.8 : FirstOrder.Language.Structure OMA.TarskiH3.L M], Sort 0 :=
+  fun [inst._@.Passage.2931614014._hygCtx._hyg.4 : FirstOrder.Language.Structure OMA.TarskiH3.L M] =>
+  forall (M N : Type 0) [inst._@.Passage.2931614014._hygCtx._hyg.12 : FirstOrder.Language.Structure OMA.TarskiH3.L M]
+    [inst._@.Passage.2931614014._hygCtx._hyg.15 : FirstOrder.Language.Structure OMA.TarskiH3.L N]
+    [inst._@.Passage.2931614014._hygCtx._hyg.18 : Field M] [inst._@.Passage.2931614014._hygCtx._hyg.21 : LinearOrder M]
+    [inst._@.Passage.2931614014._hygCtx._hyg.24 : IsOrderedRing M]
+    [inst._@.Passage.2931614014._hygCtx._hyg.27 : Field N] [inst._@.Passage.2931614014._hygCtx._hyg.30 : LinearOrder N]
+    [inst._@.Passage.2931614014._hygCtx._hyg.33 : IsOrderedRing N],
+  TarskiDC.Agrees M → TarskiDC.Agrees N → TarskiDC.Above T M M → FirstOrder.Language.ElementarilyEquivalent
+      OMA.TarskiH3.L N M →
+  (forall (f : RingHom M N),
+  StrictMono (DFunLike.coe f) → (forall (x : M),
+    Eq (DFunLike.coe f (TarskiDC.E x)) (TarskiDC.E (DFunLike.coe f x))) →
+  TarskiDC.PolynomialBack TarskiDC.E TarskiDC.E f)
+
+theorem TarskiDC.bounds_step : TarskiDC.Reg.Signed.BoundsStep := _
+
+theorem TarskiDC.descent_step : TarskiDC.Reg.Signed.DescentStep := _
+
+theorem TarskiDC.regular_range : TarskiDC.Reg.RegularRange := _
+
+theorem TarskiDC.true_back : TarskiDC.TrueBack TarskiDC.dcTheory Real := _
+
+theorem TarskiDC.of_semantic (sc : TarskiExponentialFunctionProblem.RealSchanuelConjecture)
+  (h : TarskiDC.SemanticStep) :
+  FirstOrder.Language.Theory.IsDecidable
+    (FirstOrder.Language.completeTheory FirstOrder.Language.orderedExpField Real) :=
+  _
+
+theorem TarskiDC.of_two_pass (sc : TarskiExponentialFunctionProblem.RealSchanuelConjecture) (out : TarskiDC.NoEscape)
+  (ret : TarskiDC.TrueBack TarskiDC.dcTheory Real) :
+  FirstOrder.Language.Theory.IsDecidable
+    (FirstOrder.Language.completeTheory FirstOrder.Language.orderedExpField Real) :=
+  _
+
+theorem TarskiDC.recursive_base : FirstOrder.Language.Theory.IsRecursive (TarskiDC.theory TarskiDC.base) := _
+
+theorem TarskiDC.decidable_of_true_back (sc : TarskiExponentialFunctionProblem.RealSchanuelConjecture)
+  (ret : TarskiDC.TrueBack TarskiDC.dcTheory Real) :
+  FirstOrder.Language.Theory.IsDecidable
+    (FirstOrder.Language.completeTheory FirstOrder.Language.orderedExpField Real) :=
+  _
+
+def FirstOrder.Language.orderedExpField :
+  FirstOrder.Language :=
+  FirstOrder.Language.sum FirstOrder.Language.ring
+    (FirstOrder.Language.sum FirstOrder.Language.exp FirstOrder.Language.order)
+
+def FirstOrder.Language.compatibleRingReal :
+  FirstOrder.Ring.CompatibleRing Real :=
+  FirstOrder.Ring.compatibleRingOfRing Real
+
+def FirstOrder.Language.expStructureReal :
+  FirstOrder.Language.Structure FirstOrder.Language.exp Real :=
+  FirstOrder.Language.Structure.mk
+    (fun {n : Nat} (f : FirstOrder.Language.Functions FirstOrder.Language.exp n) =>
+    FirstOrder.Language.expStructureReal.match_1
+      (fun (n._@.FormalConjecturesForMathlib.ModelTheory.Real.1451459718._hygCtx._hyg.22 : Nat)
+        (f._@.FormalConjecturesForMathlib.ModelTheory.Real.1451459718._hygCtx._hyg.24 :
+          FirstOrder.Language.Functions FirstOrder.Language.exp
+            n._@.FormalConjecturesForMathlib.ModelTheory.Real.1451459718._hygCtx._hyg.22) =>
+      (Fin n._@.FormalConjecturesForMathlib.ModelTheory.Real.1451459718._hygCtx._hyg.22 → Real) → Real) n f
+      (fun (_ : Unit) (x : Fin (OfNat.ofNat 1) → Real) => Real.exp (x (OfNat.ofNat 0))))
+    (fun {n : Nat} (a : FirstOrder.Language.Relations FirstOrder.Language.exp n) => isEmptyElim a)
+
+def FirstOrder.Language.orderStructureReal :
+  FirstOrder.Language.Structure FirstOrder.Language.order Real :=
+  FirstOrder.Language.orderStructure Real
+
+def FirstOrder.Language.ring.encodableFunctions :
+  Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions FirstOrder.Language.ring n)) :=
+  Encodable.ofLeftInjection
+    (fun (f : Sigma (fun (n : Nat) => FirstOrder.Language.Functions FirstOrder.Language.ring n)) =>
+    FirstOrder.Language.ring.encodableFunctions.match_1
+      (fun (f._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525225._hygCtx._hyg.46 :
+          Sigma (fun (n : Nat) => FirstOrder.Language.Functions FirstOrder.Language.ring n)) =>
+      Nat) f (fun (_ : Unit) => OfNat.ofNat 0) (fun (_ : Unit) => OfNat.ofNat 1) (fun (_ : Unit) => OfNat.ofNat 2)
+      (fun (_ : Unit) => OfNat.ofNat 3) (fun (_ : Unit) => OfNat.ofNat 4))
+    (fun (n : Nat) =>
+    FirstOrder.Language.ring.encodableFunctions.match_3
+      (fun (n._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525225._hygCtx._hyg.118 : Nat) =>
+      Option (Sigma (fun (n : Nat) => FirstOrder.Language.Functions FirstOrder.Language.ring n))) n
+      (fun (_ : Unit) => Option.some (Sigma.mk (OfNat.ofNat 2) FirstOrder.Ring.addFunc))
+      (fun (_ : Unit) => Option.some (Sigma.mk (OfNat.ofNat 2) FirstOrder.Ring.mulFunc))
+      (fun (_ : Unit) => Option.some (Sigma.mk (OfNat.ofNat 1) FirstOrder.Ring.negFunc))
+      (fun (_ : Unit) => Option.some (Sigma.mk (OfNat.ofNat 0) FirstOrder.Ring.zeroFunc))
+      (fun (_ : Unit) => Option.some (Sigma.mk (OfNat.ofNat 0) FirstOrder.Ring.oneFunc))
+      (fun (x._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525225._hygCtx._hyg.157 : Nat) => Option.none)) _
+
+def FirstOrder.Language.exp.encodableFunctions :
+  Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions FirstOrder.Language.exp n)) :=
+  Encodable.ofLeftInjection
+    (fun (x._@.FormalConjecturesForMathlib.ModelTheory.Real.3197525223._hygCtx._hyg.18 :
+        Sigma (fun (n : Nat) => FirstOrder.Language.Functions FirstOrder.Language.exp n)) =>
+    OfNat.ofNat 0)
+    (fun (x._@.FormalConjecturesForMathlib.ModelTheory.Real.3197525223._hygCtx._hyg.30 : Nat) =>
+    Option.some (Sigma.mk (OfNat.ofNat 1) FirstOrder.expFunc.exp)) _
+
+def FirstOrder.Language.order.encodableRelations :
+  Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations FirstOrder.Language.order n)) :=
+  Encodable.ofLeftInjection
+    (fun (x._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3436326230._hygCtx._hyg.20 :
+        Sigma (fun (n : Nat) => FirstOrder.Language.Relations FirstOrder.Language.order n)) =>
+    OfNat.ofNat 0)
+    (fun (x._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3436326230._hygCtx._hyg.32 : Nat) =>
+    Option.some Inhabited.default) _
+
+def FirstOrder.Language.sum.encodableFunctions.{u_2 u_3 u_4 u_5} :
+  forall {L : FirstOrder.Language} {L' : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525223._hygCtx._hyg.5 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525223._hygCtx._hyg.17 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L' n))],
+  Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions (FirstOrder.Language.sum L L') n)) :=
+  fun {L : FirstOrder.Language} {L' : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525223._hygCtx._hyg.5 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3197525223._hygCtx._hyg.17 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L' n))] =>
+  Encodable.ofEquiv
+    (Sum (Sigma (fun (i : Nat) => FirstOrder.Language.Functions L i))
+      (Sigma (fun (i : Nat) => FirstOrder.Language.Functions L' i)))
+    (Equiv.sigmaSumDistrib (FirstOrder.Language.Functions L) (FirstOrder.Language.Functions L'))
+
+def FirstOrder.Language.sum.encodableRelations.{u_2 u_3 u_4 u_5} :
+  forall {L : FirstOrder.Language} {L' : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3436326228._hygCtx._hyg.5 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3436326228._hygCtx._hyg.17 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L' n))],
+  Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations (FirstOrder.Language.sum L L') n)) :=
+  fun {L : FirstOrder.Language} {L' : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3436326228._hygCtx._hyg.5 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Encoding.3436326228._hygCtx._hyg.17 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L' n))] =>
+  Encodable.ofEquiv
+    (Sum (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))
+      (Sigma (fun (i : Nat) => FirstOrder.Language.Relations L' i)))
+    (Equiv.sigmaSumDistrib (FirstOrder.Language.Relations L) (FirstOrder.Language.Relations L'))
+
+def FirstOrder.Language.completeTheory.{u v w} (L : FirstOrder.Language) (M : Type w) :
+  forall [inst._@.Mathlib.ModelTheory.Semantics.3714439728._hygCtx._hyg.7 : FirstOrder.Language.Structure L M],
+  FirstOrder.Language.Theory L :=
+  fun [inst._@.Mathlib.ModelTheory.Semantics.3714439728._hygCtx._hyg.7 : FirstOrder.Language.Structure L M] =>
+  Set.ofPred (fun (φ : FirstOrder.Language.Sentence L) => FirstOrder.Language.Sentence.Realize M φ)
+
+def FirstOrder.Language.Theory.IsRecursive.{u_1 u_2} :
+  forall {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))],
+  FirstOrder.Language.Theory L → Sort 0 :=
+  fun {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))] (T : FirstOrder.Language.Theory L) =>
+  Exists
+    (fun (f : Nat → Bool) =>
+    And (Computable f)
+      (forall (φ : FirstOrder.Language.Sentence L),
+      Iff (Eq (f (Encodable.encode φ)) Bool.true) (Membership.mem T φ)))
+
+def FirstOrder.Language.Theory.IsDecidable.{u_1 u_2} :
+  forall {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))],
+  FirstOrder.Language.Theory L → Sort 0 :=
+  fun {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.581357285._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.581357285._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))] (T : FirstOrder.Language.Theory L) =>
+  FirstOrder.Language.Theory.IsRecursive
+    (Set.ofPred (fun (φ : FirstOrder.Language.Sentence L) => FirstOrder.Language.Theory.ModelsBoundedFormula T φ))
+
+def Computable.{u_1 u_2} :
+  forall {α : Type u_1} {σ : Type u_2}
+    [inst._@.Mathlib.Computability.Partrec.3670421030._hygCtx._hyg.4 : Primcodable α]
+    [inst._@.Mathlib.Computability.Partrec.3670421030._hygCtx._hyg.7 : Primcodable σ],
+  (α → σ) → Sort 0 :=
+  fun {α : Type u_1} {σ : Type u_2} [inst._@.Mathlib.Computability.Partrec.3670421030._hygCtx._hyg.4 : Primcodable α]
+    [inst._@.Mathlib.Computability.Partrec.3670421030._hygCtx._hyg.7 : Primcodable σ] (f : α → σ) =>
+  Partrec (PFun.lift f)
+
+def Real.exp (a._@._internal._hyg.0 : Real) : Real := Complex.re (Complex.exp (Complex.ofReal a._@._internal._hyg.0))
+
+theorem TarskiDC.macintyre_wilkie (a._@._internal._hyg.0 : TarskiExponentialFunctionProblem.RealSchanuelConjecture) :
+  FirstOrder.Language.Theory.IsDecidable
+    (FirstOrder.Language.completeTheory FirstOrder.Language.orderedExpField Real) :=
+  _
+
+theorem TarskiExponentialFunctionProblem.tarski_exponential_function_problem :
+  FirstOrder.Language.Theory.IsDecidable
+    (FirstOrder.Language.completeTheory FirstOrder.Language.orderedExpField Real) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 244915 declarations with no errors
+uncompressed bytes 2627225434 sha256 88cec761e1e4c96f4685390318a261a48131ff28ced4ed1667fbb87e351181dc

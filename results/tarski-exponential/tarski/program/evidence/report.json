@@ -1,0 +1,24 @@
+{
+  "native_sha256": "88cec761e1e4c96f4685390318a261a48131ff28ced4ed1667fbb87e351181dc",
+  "native_bytes": 2627225434,
+  "extra_bytes": 80051,
+  "extension_sha256": "e5548b2b31b04983325b62b0c1faab944ea902e33d798a88fcb599eb32d6d1f1",
+  "result_sha256": "0136c897514d5243cc989f6b427e79e60677102b25225cf353b3f6df589d29b9",
+  "archive_sha256": "1008f8a4803b2e70beab0383e79e6f449749d1506912d7f8af90eae05c5231b5",
+  "native_id": 1311230,
+  "reference_index": 45925906,
+  "program": {
+    "all": [
+      1311283
+    ],
+    "levelParams": [],
+    "name": 1311283,
+    "type": 45925899,
+    "value": 45926890
+  },
+  "extension_kinds": {
+    "def": 4,
+    "thm": 6
+  },
+  "extra_constants": 10
+}

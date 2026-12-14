@@ -1,0 +1,5 @@
+'TarskiExponentialFunctionProblem.realSchanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem OMA.solution : (FirstOrder.Language.orderedExpField.completeTheory ℝ).IsDecidable :=
+TarskiDC.macintyre_wilkie TarskiExponentialFunctionProblem.realSchanuel

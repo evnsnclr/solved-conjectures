@@ -1,0 +1,38 @@
+loading=Program file=$REPO/build/program-clean-01/Program.olean mode=inspect
+loaded_modules=10666 import_ms=43597
+target=TarskiExponentialFunctionProblem.exists_total_program origin=Program kind=theorem type_hash=1567708729
+closure phase=0 seen=20000 queued=27363
+closure phase=0 seen=40000 queued=49367
+closure phase=0 seen=60000 queued=73224
+closure phase=0 seen=80000 queued=96784
+closure phase=0 seen=100000 queued=117315
+closure phase=0 seen=120000 queued=136855
+closure phase=0 seen=140000 queued=155326
+closure phase=0 seen=160000 queued=173348
+closure phase=0 seen=180000 queued=190556
+closure phase=0 seen=200000 queued=207559
+closure phase=0 seen=220000 queued=223893
+closure phase=0 seen=240000 queued=240398
+type_value_closure=242022
+closure phase=1 seen=20000 queued=242644
+closure phase=1 seen=40000 queued=242893
+closure phase=1 seen=60000 queued=243273
+closure phase=1 seen=80000 queued=243584
+closure phase=1 seen=100000 queued=243872
+closure phase=1 seen=120000 queued=244098
+closure phase=1 seen=140000 queued=244229
+closure phase=1 seen=160000 queued=244417
+closure phase=1 seen=180000 queued=244569
+closure phase=1 seen=200000 queued=244683
+closure phase=1 seen=220000 queued=244790
+closure phase=1 seen=240000 queued=244905
+closure_size=244925 direct=242022 additional_support=2903 modules=2337 oai_decls=0
+inductives=3861 constructors=4238 recursors=3863 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=false in_full_closure=false
+preflight_success elapsed_ms=101880
+kernel_start empty=0 trust=0 declarations=244925
+kernel_success checked=244925 generated_extras=0 elapsed_ms=724665
+audit_success target=TarskiExponentialFunctionProblem.exists_total_program mode=inspect elapsed_ms=826580

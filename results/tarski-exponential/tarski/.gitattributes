@@ -1,0 +1,9 @@
+# Preserve the exact upstream source blobs and bytes used in source comparisons.
+upstream/** -text -whitespace
+formal/** -text -whitespace
+*.zst binary
+checker/build.py -text whitespace=-blank-at-eof
+native/literal/Frozen.lean -text whitespace=-blank-at-eof
+native/literal/Literal.lean -text whitespace=-blank-at-eof
+native/literal/LiteralCheck.lean -text whitespace=-blank-at-eof
+native/literal/literal.py -text whitespace=-blank-at-eof

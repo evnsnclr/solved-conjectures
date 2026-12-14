@@ -1,0 +1,8 @@
+{
+  "modules": [
+    "Full"
+  ],
+  "declarations": [
+    "TarskiExponentialFunctionProblem.tarski_exponential_function_problem"
+  ]
+}

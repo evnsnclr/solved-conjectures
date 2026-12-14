@@ -1,0 +1,1 @@
+CONTROL accepted the identity proof and rejected a term of the wrong type

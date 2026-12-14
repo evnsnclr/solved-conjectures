@@ -1,0 +1,30 @@
+{
+  "modules": [
+    "Passage",
+    "BoxDecision",
+    "RealReflection",
+    "TrueReflection"
+  ],
+  "roots": [
+    "TarskiExponentialFunctionProblem.realSchanuelConjecture_of_schanuelConjecture",
+    "TarskiDC.embedded",
+    "TarskiDC.existential_iff",
+    "TarskiDC.existential_search",
+    "TarskiDC.of_equations",
+    "TarskiDC.of_two_pass",
+    "TarskiDC.of_restricted_equations",
+    "TarskiDC.box_decision",
+    "TarskiAx.rank_one",
+    "TarskiDC.Level.finite_bound",
+    "TarskiDC.Reg.real_regular_finite",
+    "TarskiDC.no_escape",
+    "TarskiDC.real_reflection",
+    "TarskiDC.decidable_of_true_back",
+    "TarskiDC.decidable_of_regular_range",
+    "TarskiDC.bounds_step",
+    "TarskiDC.descent_step",
+    "TarskiDC.regular_range",
+    "TarskiDC.true_back",
+    "TarskiDC.macintyre_wilkie"
+  ]
+}

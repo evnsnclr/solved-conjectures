@@ -1,0 +1,51 @@
+{
+  "repository": "https://github.com/openai/math",
+  "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "files": {
+    "lean/OAI/NumberTheory/Transcendence/Schanuel/Counterexample.lean": {
+      "blob": "49da91b39232b0d24aefcf1ffa5905df7ae3b06d",
+      "sha256": "88dfac34b8370c36091efc58217e389faf411d1865cdbc218be02db85304caad",
+      "size": 3026
+    },
+    "lean/OAI/NumberTheory/Transcendence/Shared/FieldDerivation.lean": {
+      "blob": "c70dceab763c4452a4f188e3018f026b881a758f",
+      "sha256": "664d512c5c1ef08dc1a915c82087e67bd4bf3c301a6cd8b655bffb9b52a51f09",
+      "size": 10953
+    },
+    "lean/OAI/NumberTheory/Transcendence/Fields/Core.lean": {
+      "blob": "3562342af61715680037748290f9875f10905c36",
+      "sha256": "80a5df15e603f0f778f5cd563ea85833486641a100004b4de43176408a0f9def",
+      "size": 22450
+    },
+    "lean/OAI/NumberTheory/Transcendence/Fields/Automorphism.lean": {
+      "blob": "f8cb903bedca013f3f3531ba1e0b496fb8b88ceb",
+      "sha256": "aadad3ec315dde5edd3d50e5743ce023f4084874cc1de9d8bdf8c0db06e4670a",
+      "size": 8622
+    },
+    "lean/OAI/NumberTheory/Transcendence/MumfordTate/Laurent/Basic.lean": {
+      "blob": "64a5f4107450d7afdecc5b0ee89aa1f7f7dd7b3a",
+      "sha256": "4b304a2129d163f50e2ded42f4a158a44f8651b881a23f089a63b4de1ccf39b4",
+      "size": 21241
+    },
+    "lean/OAI/NumberTheory/Transcendence/MumfordTate/Laurent/Puiseux.lean": {
+      "blob": "d8f1ad7ad29621ac5cdf36b29a9055ccee0012e8",
+      "sha256": "ac71d52102595dd52f12a462a9f2befe44e4c7e993fd094132116de78d0bf044",
+      "size": 14135
+    },
+    "lean/OAI/NumberTheory/Transcendence/Curves/Cover/Different.lean": {
+      "blob": "7f176ad3251e3a8764499012fe1859105f9814bc",
+      "sha256": "d2bf0ff9f8e80d0aad4c1d7fcf1e2aa0cd6036f2d098fdc3f3f297acbfa4e7fb",
+      "size": 29180
+    },
+    "lean/OAI/NumberTheory/Transcendence/Schanuel/Ax/Residue.lean": {
+      "blob": "5d5db98c82fd53e2ceacd50b49f038a12f37a101",
+      "sha256": "67513575a33706d0f00cf8bf8cace4a2bc0cd51bf77bd163a7b7036836a26201",
+      "size": 9500
+    },
+    "lean/OAI/NumberTheory/Transcendence/Schanuel/Ax/Tangents.lean": {
+      "blob": "5ddf1bb935540ddf5e1f9dbf5f3991e9f76c2e9d",
+      "sha256": "6efc65751006d719c42d5ac6ceb708e891641ecd4d8d67d94a887f8ac8112b65",
+      "size": 12574
+    }
+  }
+}

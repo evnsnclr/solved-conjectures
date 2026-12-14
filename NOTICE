@@ -1,6 +1,10 @@
 Solved Conjectures
 Collection maintained by Evan Sinclair Smith, https://github.com/evnsnclr
 
+Tarski’s exponential function problem
+See results/tarski-exponential/NOTICE for Macintyre and Wilkie, OpenAI’s
+Schanuel theorem, Formal Conjectures, Left to Solve and verification credits.
+
 Szpiro’s discriminant inequality over the rationals
 See results/szpiro/NOTICE for the Hindry–Oesterlé implication, OpenAI’s
 integer abc proof, the Left to Solve statement and Sigurd Høystad’s

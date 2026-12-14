@@ -1,0 +1,25 @@
+{
+  "root": "TarskiExponentialFunctionProblem.tarski_exponential_function_problem",
+  "input_sha256": "e6ebb0748c4568f94949433fc63b8a362b21dbc1e0b4087bb0279e4c30b8b6dd",
+  "root_record": {
+    "all": [
+      1208440
+    ],
+    "levelParams": [],
+    "name": 1208440,
+    "type": 37058802,
+    "value": 37659134
+  },
+  "applications": [
+    [
+      "TarskiDC.macintyre_wilkie",
+      "TarskiExponentialFunctionProblem.realSchanuel"
+    ],
+    [
+      "TarskiExponentialFunctionProblem.realSchanuelConjecture_of_schanuelConjecture",
+      "OAI.NumberTheory.Transcendence.schanuel"
+    ]
+  ],
+  "explicit_target": "Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.Theory.IsDecidable [Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.orderedExpField [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum.encodableFunctions [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.ring [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.order []))) (Lean.Expr.const `FirstOrder.Language.ring.encodableFunctions [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum.encodableFunctions [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.order [])) (Lean.Expr.const `FirstOrder.Language.exp.encodableFunctions [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.IsRelational.encodableFunctions [Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.order [])) (Lean.Expr.const `FirstOrder.Language.instIsRelationalOrder []))))) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum.encodableRelations [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.ring [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.order []))) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.IsAlgebraic.encodableRelations [Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.ring [])) (Lean.Expr.const `FirstOrder.Language.instIsAlgebraicRing []))) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum.encodableRelations [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.order [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.IsAlgebraic.encodableRelations [Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.instIsAlgebraicExp []))) (Lean.Expr.const `FirstOrder.Language.order.encodableRelations [])))) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.completeTheory [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.orderedExpField [])) (Lean.Expr.const `Real [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sumStructure [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.ring [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sum [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.order []))) (Lean.Expr.const `Real [])) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Ring.CompatibleRing.toStructure [Lean.Level.zero]) (Lean.Expr.const `Real [])) (Lean.Expr.const `Real.instAdd [])) (Lean.Expr.const `Real.instMul [])) (Lean.Expr.const `Real.instNeg [])) (Lean.Expr.const `Real.instOne [])) (Lean.Expr.const `Real.instZero [])) (Lean.Expr.const `FirstOrder.Language.compatibleRingReal []))) (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.app (Lean.Expr.const `FirstOrder.Language.sumStructure [Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero, Lean.Level.zero]) (Lean.Expr.const `FirstOrder.Language.exp [])) (Lean.Expr.const `FirstOrder.Language.order [])) (Lean.Expr.const `Real [])) (Lean.Expr.const `FirstOrder.Language.expStructureReal [])) (Lean.Expr.const `FirstOrder.Language.orderStructureReal []))))",
+  "lean_repr_sha256": "2210d466bfaa3b25ea8e8c5b7b1f3255803cd9067de988bd0550b353a16399bb"
+}

@@ -1,0 +1,38 @@
+loading=Literal file=$REPO/build/literal/lib/Literal.olean mode=inspect
+loaded_modules=11459 import_ms=48519
+target=OMA.solution origin=Literal kind=theorem type_hash=2326180070
+closure phase=0 seen=20000 queued=27832
+closure phase=0 seen=40000 queued=49612
+closure phase=0 seen=60000 queued=73233
+closure phase=0 seen=80000 queued=96821
+closure phase=0 seen=100000 queued=117324
+closure phase=0 seen=120000 queued=136847
+closure phase=0 seen=140000 queued=155341
+closure phase=0 seen=160000 queued=173341
+closure phase=0 seen=180000 queued=190549
+closure phase=0 seen=200000 queued=207553
+closure phase=0 seen=220000 queued=223887
+closure phase=0 seen=240000 queued=240393
+type_value_closure=242014
+closure phase=1 seen=20000 queued=242648
+closure phase=1 seen=40000 queued=242889
+closure phase=1 seen=60000 queued=243265
+closure phase=1 seen=80000 queued=243577
+closure phase=1 seen=100000 queued=243864
+closure phase=1 seen=120000 queued=244089
+closure phase=1 seen=140000 queued=244222
+closure phase=1 seen=160000 queued=244409
+closure phase=1 seen=180000 queued=244562
+closure phase=1 seen=200000 queued=244675
+closure phase=1 seen=220000 queued=244782
+closure phase=1 seen=240000 queued=244897
+closure_size=244917 direct=242014 additional_support=2903 modules=2337 oai_decls=0
+inductives=3861 constructors=4238 recursors=3863 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=false in_full_closure=false
+preflight_success elapsed_ms=99762
+kernel_start empty=0 trust=0 declarations=244917
+kernel_success checked=244917 generated_extras=0 elapsed_ms=705403
+audit_success target=OMA.solution mode=inspect elapsed_ms=805203

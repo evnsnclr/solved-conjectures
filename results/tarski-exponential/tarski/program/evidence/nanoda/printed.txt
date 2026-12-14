@@ -1,0 +1,69 @@
+def FirstOrder.Language.Theory.IsRecursive.{u_1 u_2} :
+  forall {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))],
+  FirstOrder.Language.Theory L → Sort 0 :=
+  fun {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))] (T : FirstOrder.Language.Theory L) =>
+  Exists
+    (fun (f : Nat → Bool) =>
+    And (Computable f)
+      (forall (φ : FirstOrder.Language.Sentence L),
+      Iff (Eq (f (Encodable.encode φ)) Bool.true) (Membership.mem T φ)))
+
+def FirstOrder.Language.Theory.IsDecidable.{u_1 u_2} :
+  forall {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.3319555601._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))],
+  FirstOrder.Language.Theory L → Sort 0 :=
+  fun {L : FirstOrder.Language}
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.581357285._hygCtx._hyg.3 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Functions L n))]
+    [inst._@.FormalConjecturesForMathlib.ModelTheory.Decidability.581357285._hygCtx._hyg.15 :
+      Encodable (Sigma (fun (n : Nat) => FirstOrder.Language.Relations L n))] (T : FirstOrder.Language.Theory L) =>
+  FirstOrder.Language.Theory.IsRecursive
+    (Set.ofPred (fun (φ : FirstOrder.Language.Sentence L) => FirstOrder.Language.Theory.ModelsBoundedFormula T φ))
+
+def Nat.Partrec.Code.eval (a._@._internal._hyg.0 : Nat.Partrec.Code) : PFun Nat Nat :=
+  Nat.Partrec.Code.brecOn a._@._internal._hyg.0 Nat.Partrec.Code.eval._f
+
+theorem Nat.Partrec.Code.exists_code :
+  forall {f : PFun Nat Nat},
+  Iff (Nat.Partrec f) (Exists (fun (c : Nat.Partrec.Code) => Eq (Nat.Partrec.Code.eval c) f)) :=
+  _
+
+theorem TarskiExponentialFunctionProblem.tarski_exponential_function_problem :
+  FirstOrder.Language.Theory.IsDecidable
+    (FirstOrder.Language.completeTheory FirstOrder.Language.orderedExpField Real) :=
+  _
+
+def TarskiExponentialFunctionProblem.TrueCode (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  Exists
+    (fun (φ : FirstOrder.Language.Sentence FirstOrder.Language.orderedExpField) =>
+    And (Eq (Encodable.encode φ) a._@._internal._hyg.0) (FirstOrder.Language.Sentence.Realize Real φ))
+
+theorem TarskiExponentialFunctionProblem.exists_total_program :
+  Exists
+    (fun (c : Nat.Partrec.Code) =>
+    forall (n : Nat),
+    And (Part.Dom (Nat.Partrec.Code.eval c n))
+      (And
+        (Iff (Eq (Nat.Partrec.Code.eval c n) (Part.some (OfNat.ofNat 1))) (TarskiExponentialFunctionProblem.TrueCode n))
+        (Iff (Eq (Nat.Partrec.Code.eval c n) (Part.some (OfNat.ofNat 0)))
+          (Not (TarskiExponentialFunctionProblem.TrueCode n))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 244925 declarations with no errors

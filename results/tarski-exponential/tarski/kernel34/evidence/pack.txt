@@ -1,0 +1,10 @@
+expressions 0
+expressions 5000000
+expressions 10000000
+expressions 15000000
+expressions 20000000
+expressions 25000000
+expressions 30000000
+expressions 35000000
+counts [1208441, 11081, 37659135] tags Counter({'app': 32991383, 'lam': 2527068, 'forallE': 1574339, 'str': 643271, 'num': 565169, 'const': 484515, 'thm': 141893, 'letE': 65077, 'def': 33328, 'proj': 13833, 'max': 9145, 'rules': 3312, 'ctors': 3309, 'recs': 2973, 'inductive': 2971, 'types': 2971, 'natVal': 1986, 'succ': 1577, 'sort': 584, 'bvar': 228, 'imax': 224, 'param': 134, 'strVal': 122, 'opaque': 75, 'quot': 4, 'axiom': 3})
+sha256 e7ad046d6689d7e31d07cb572450c8cb790ed5bcc9e37a0bab768b9e58a37830

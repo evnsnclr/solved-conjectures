@@ -1,0 +1,681 @@
+{
+  "root": "OMA.solution",
+  "verified_against": "cee8fb2a2eca8d675d78c2735529904ca56a29f6c8ae0bda374db71a0ae808a3",
+  "projection_sha256": "43e7d7cf5f07712b9dbce180050e4df8860ac44309c9e22a9b37f3f655368554",
+  "proof_sha256": "2aedaec1078e3b162758e667deb380e81034f764a5a85781f1d25776c9530a31",
+  "prefix_sha256": "1d0810b4d5e562115d067008ea384af5eaa53d94a0e9fd0123a1640673f34f89",
+  "prefix_bytes": 50564559,
+  "prefix_declarations": 12820,
+  "prefix_kinds": {
+    "types": 465,
+    "ctors": 554,
+    "recs": 467,
+    "def": 3602,
+    "thm": 7711,
+    "axiom": 3,
+    "quot": 4,
+    "opaque": 14
+  },
+  "prefix_axioms": [
+    [
+      "propext"
+    ],
+    [
+      "Quot",
+      "sound"
+    ],
+    [
+      "Classical",
+      "choice"
+    ]
+  ],
+  "prefix_expressions": 869051,
+  "fc_type_index": 869111,
+  "proof_type_index": 2997322,
+  "equal": true,
+  "expression": [
+    [
+      [
+        [
+          {
+            "index": 23420,
+            "name": [
+              "FirstOrder",
+              "Language",
+              "Theory",
+              "IsDecidable"
+            ],
+            "levels": [
+              0,
+              0
+            ]
+          },
+          {
+            "index": 23451,
+            "name": [
+              "FirstOrder",
+              "Language",
+              "orderedExpField"
+            ],
+            "levels": []
+          }
+        ],
+        [
+          [
+            [
+              [
+                {
+                  "index": 23481,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "sum",
+                    "encodableFunctions"
+                  ],
+                  "levels": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "index": 23434,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "ring"
+                  ],
+                  "levels": []
+                }
+              ],
+              [
+                [
+                  {
+                    "index": 23426,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "sum"
+                    ],
+                    "levels": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "index": 23446,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "exp"
+                    ],
+                    "levels": []
+                  }
+                ],
+                {
+                  "index": 23450,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "order"
+                  ],
+                  "levels": []
+                }
+              ]
+            ],
+            {
+              "index": 23488,
+              "name": [
+                "FirstOrder",
+                "Language",
+                "ring",
+                "encodableFunctions"
+              ],
+              "levels": []
+            }
+          ],
+          [
+            [
+              [
+                [
+                  {
+                    "index": 23481,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "sum",
+                      "encodableFunctions"
+                    ],
+                    "levels": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "index": 23446,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "exp"
+                    ],
+                    "levels": []
+                  }
+                ],
+                {
+                  "index": 23450,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "order"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 23569,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "exp",
+                  "encodableFunctions"
+                ],
+                "levels": []
+              }
+            ],
+            [
+              [
+                {
+                  "index": 23599,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "IsRelational",
+                    "encodableFunctions"
+                  ],
+                  "levels": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "index": 23450,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "order"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 23612,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "instIsRelationalOrder"
+                ],
+                "levels": []
+              }
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            [
+              {
+                "index": 23614,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "sum",
+                  "encodableRelations"
+                ],
+                "levels": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "index": 23434,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "ring"
+                ],
+                "levels": []
+              }
+            ],
+            [
+              [
+                {
+                  "index": 23426,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "sum"
+                  ],
+                  "levels": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "index": 23446,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "exp"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 23450,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "order"
+                ],
+                "levels": []
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "index": 23621,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "IsAlgebraic",
+                  "encodableRelations"
+                ],
+                "levels": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "index": 23434,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "ring"
+                ],
+                "levels": []
+              }
+            ],
+            {
+              "index": 23634,
+              "name": [
+                "FirstOrder",
+                "Language",
+                "instIsAlgebraicRing"
+              ],
+              "levels": []
+            }
+          ]
+        ],
+        [
+          [
+            [
+              [
+                {
+                  "index": 23614,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "sum",
+                    "encodableRelations"
+                  ],
+                  "levels": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "index": 23446,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "exp"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 23450,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "order"
+                ],
+                "levels": []
+              }
+            ],
+            [
+              [
+                {
+                  "index": 23621,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "IsAlgebraic",
+                    "encodableRelations"
+                  ],
+                  "levels": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "index": 23446,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "exp"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 23636,
+                "name": [
+                  "FirstOrder",
+                  "Language",
+                  "instIsAlgebraicExp"
+                ],
+                "levels": []
+              }
+            ]
+          ],
+          {
+            "index": 23726,
+            "name": [
+              "FirstOrder",
+              "Language",
+              "order",
+              "encodableRelations"
+            ],
+            "levels": []
+          }
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          {
+            "index": 23734,
+            "name": [
+              "FirstOrder",
+              "Language",
+              "completeTheory"
+            ],
+            "levels": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "index": 23451,
+            "name": [
+              "FirstOrder",
+              "Language",
+              "orderedExpField"
+            ],
+            "levels": []
+          }
+        ],
+        {
+          "index": 33841,
+          "name": [
+            "Real"
+          ],
+          "levels": []
+        }
+      ],
+      [
+        [
+          [
+            [
+              [
+                {
+                  "index": 33846,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "sumStructure"
+                  ],
+                  "levels": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "index": 23434,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "ring"
+                  ],
+                  "levels": []
+                }
+              ],
+              [
+                [
+                  {
+                    "index": 23426,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "sum"
+                    ],
+                    "levels": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "index": 23446,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "exp"
+                    ],
+                    "levels": []
+                  }
+                ],
+                {
+                  "index": 23450,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "order"
+                  ],
+                  "levels": []
+                }
+              ]
+            ],
+            {
+              "index": 33841,
+              "name": [
+                "Real"
+              ],
+              "levels": []
+            }
+          ],
+          [
+            [
+              [
+                [
+                  [
+                    [
+                      [
+                        {
+                          "index": 33881,
+                          "name": [
+                            "FirstOrder",
+                            "Ring",
+                            "CompatibleRing",
+                            "toStructure"
+                          ],
+                          "levels": [
+                            0
+                          ]
+                        },
+                        {
+                          "index": 33841,
+                          "name": [
+                            "Real"
+                          ],
+                          "levels": []
+                        }
+                      ],
+                      {
+                        "index": 34059,
+                        "name": [
+                          "Real",
+                          "instAdd"
+                        ],
+                        "levels": []
+                      }
+                    ],
+                    {
+                      "index": 34140,
+                      "name": [
+                        "Real",
+                        "instMul"
+                      ],
+                      "levels": []
+                    }
+                  ],
+                  {
+                    "index": 34203,
+                    "name": [
+                      "Real",
+                      "instNeg"
+                    ],
+                    "levels": []
+                  }
+                ],
+                {
+                  "index": 34241,
+                  "name": [
+                    "Real",
+                    "instOne"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 34260,
+                "name": [
+                  "Real",
+                  "instZero"
+                ],
+                "levels": []
+              }
+            ],
+            {
+              "index": 34319,
+              "name": [
+                "FirstOrder",
+                "Language",
+                "compatibleRingReal"
+              ],
+              "levels": []
+            }
+          ]
+        ],
+        [
+          [
+            [
+              [
+                [
+                  {
+                    "index": 33846,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "sumStructure"
+                    ],
+                    "levels": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "index": 23446,
+                    "name": [
+                      "FirstOrder",
+                      "Language",
+                      "exp"
+                    ],
+                    "levels": []
+                  }
+                ],
+                {
+                  "index": 23450,
+                  "name": [
+                    "FirstOrder",
+                    "Language",
+                    "order"
+                  ],
+                  "levels": []
+                }
+              ],
+              {
+                "index": 33841,
+                "name": [
+                  "Real"
+                ],
+                "levels": []
+              }
+            ],
+            {
+              "index": 34320,
+              "name": [
+                "FirstOrder",
+                "Language",
+                "expStructureReal"
+              ],
+              "levels": []
+            }
+          ],
+          {
+            "index": 70806,
+            "name": [
+              "FirstOrder",
+              "Language",
+              "orderStructureReal"
+            ],
+            "levels": []
+          }
+        ]
+      ]
+    ]
+  ]
+}

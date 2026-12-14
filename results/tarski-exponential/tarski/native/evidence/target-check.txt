@@ -1,0 +1,5 @@
+TarskiExponentialFunctionProblem.tarski_exponential_function_problem = TarskiDC.macintyre_wilkie TarskiExponentialFunctionProblem.realSchanuel
+TarskiExponentialFunctionProblem.realSchanuel = TarskiCross.from_source TarskiCross.source
+TarskiCross.source = MIT34.TarskiCross.represented MIT34.TarskiExponentialFunctionProblem.realSchanuel
+MIT34.TarskiExponentialFunctionProblem.realSchanuel = MIT34.TarskiExponentialFunctionProblem.realSchanuelConjecture_of_schanuelConjecture OAI.NumberTheory.Transcendence.schanuel
+unconditional target verified with all arguments

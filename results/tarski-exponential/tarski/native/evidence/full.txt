@@ -1,0 +1,10 @@
+'TarskiExponentialFunctionProblem.realSchanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TarskiExponentialFunctionProblem.tarski_exponential_function_problem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem TarskiExponentialFunctionProblem.tarski_exponential_function_problem : (FirstOrder.Language.orderedExpField.completeTheory
+    ℝ).IsDecidable :=
+TarskiDC.macintyre_wilkie TarskiExponentialFunctionProblem.realSchanuel

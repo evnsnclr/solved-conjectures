@@ -9,6 +9,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 | Problem | Contribution | Proof | Lean 4 | Independent kernel | Citation |
 | --- | --- | --- | --- | --- | --- |
 | [Erdős 364, strong variant](results/erdos-364-strong/) | Research proof | [Gaps between powerful numbers](results/erdos-364-strong/PROOF.md) | [Verified](results/erdos-364-strong/REVIEW.md) · [Source](lean/GapStrong.lean) | [Nanoda](docs/verification.md#offline-proof-check) | [BibTeX](results/erdos-364-strong/CITATION.bib) |
+| [Tarski’s exponential function problem](results/tarski-exponential/) | Formalization | [Decidability of the real exponential field](results/tarski-exponential/PROOF.md) | [Verified](results/tarski-exponential/VERIFY.md) · [Source](results/tarski-exponential/tarski/native/lean/Full.lean) | [Nanoda](results/tarski-exponential/tarski/root/evidence/printed.txt) | [BibTeX](results/tarski-exponential/CITATION.bib) |
 | [Alaoglu–Erdős](results/alaoglu-erdos/) | Verified corollary | [Two rational powers of distinct primes](results/alaoglu-erdos/PROOF.md) | [Verified](results/alaoglu-erdos/REVIEW.md) · [Source](results/alaoglu-erdos/lean/AlaogluErdos.lean) | [Nanoda](results/alaoglu-erdos/REVIEW.md#offline-check) | [BibTeX](results/alaoglu-erdos/CITATION.bib) |
 | [Ramanujan, MO 281938](results/ramanujan-mo-281938/) | Verified corollary | [Prime ratios of superior highly composite numbers](results/ramanujan-mo-281938/PROOF.md) | [Verified](results/ramanujan-mo-281938/REVIEW.md) · [Source](results/ramanujan-mo-281938/lean/RamanujanMO.lean) | [Nanoda](results/ramanujan-mo-281938/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-mo-281938/CITATION.bib) |
 | [Ramanujan, OEIS A000705](results/ramanujan-oeis-a000705/) | Verified corollary | [Prime ratios with every maximizer retained](results/ramanujan-oeis-a000705/PROOF.md) | [Verified](results/ramanujan-oeis-a000705/REVIEW.md) · [Source](results/ramanujan-oeis-a000705/lean/RamanujanOEIS.lean) | [Nanoda](results/ramanujan-oeis-a000705/REVIEW.md#offline-check) | [BibTeX](results/ramanujan-oeis-a000705/CITATION.bib) |
@@ -25,6 +26,8 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 The category describes the contribution. The verification columns link to machine checks. Each result documents its own scope, sources and review status. A kernel check establishes neither priority nor peer review.
 
 To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files), [Ramanujan MO 281938](results/ramanujan-mo-281938/REVIEW.md#offline-check) or [Ramanujan OEIS A000705](results/ramanujan-oeis-a000705/REVIEW.md#offline-check). Those four entries include offline proof certificates. For [OEIS A110464](results/oeis-a110464/VERIFY.md), [Erdős–Ulam](results/erdos-ulam/VERIFY.md) and [Szpiro](results/szpiro/VERIFY.md), the verification scripts regenerate the proof export from source.
+
+For [Tarski’s exponential function problem](results/tarski-exponential/VERIFY.md), combine the included proof extension with the pinned public Schanuel export or rebuild the proof in the original Formal Conjectures environment.
 
 ## How to cite
 
