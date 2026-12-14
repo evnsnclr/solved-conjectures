@@ -1,0 +1,4 @@
+Native primary inventory 134316 two-root export 134319 overlap 134316
+Kind mismatches 0 []
+Only in native 0 []
+Only in union 3 [('OMA.currentH2', 'thm'), ('OMA.currentH2.match_1_1', 'def'), ('OMA.rootWithCurrentH2', 'thm')]

@@ -1,3 +1,14 @@
+Solved Conjectures
+Collection maintained by Evan Sinclair Smith, https://github.com/evnsnclr
+
+Alaoglu–Erdős · Two rational powers of distinct primes
+The contribution is the formal integration and verification of a corollary.
+See results/alaoglu-erdos/NOTICE for authors, sources and adaptations and
+results/alaoglu-erdos/lean/NOTICE-LTS for the original Left to Solve notice.
+OpenAI's Lean terms, the Formal Conjectures statements and Left to Solve
+proofs retain their respective credits. The Apache-2.0 license texts are in
+results/alaoglu-erdos/lean/ and dependency notices are in docs/licenses/.
+
 Erdős 364 strong · A power gap across three powerful numbers
 
 Proof credit: Evan Sinclair Smith

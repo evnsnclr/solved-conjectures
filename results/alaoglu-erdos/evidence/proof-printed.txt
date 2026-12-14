@@ -1,0 +1,56 @@
+theorem ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture (p q : Nat) (x : Real)
+  (hp : Nat.Prime p) (hq : Nat.Prime q) (hpq : Ne p q)
+  (hr₁ : Exists (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)))
+  (hr₂ : Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂))) :
+  Exists (fun (k : Int) => Eq x (Int.cast k)) :=
+  _
+
+theorem OMA.rootWithCurrentH2 :
+  forall (p q : Nat) (x : Real),
+  Nat.Prime p → Nat.Prime q → Ne p q → Exists
+      (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)) →
+  Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂)) → Exists
+    (fun (k : Int) => Eq x (Int.cast k)) :=
+  _
+
+theorem OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main (a._@._internal._hyg.0 :
+    OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H1)
+  (a._@._internal._hyg.0 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H2)
+  (p q : Nat) (x : Real) (hp : Nat.Prime p) (hq : Nat.Prime q) (hpq : Ne p q)
+  (hr₁ : Exists (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)))
+  (hr₂ : Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂))) :
+  Exists (fun (k : Int) => Eq x (Int.cast k)) :=
+  _
+
+theorem OMA.fourForR1 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H1 := _
+
+theorem OMA.originalH2 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H2 := _
+
+theorem OMA.currentH2 : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H2 := _
+
+theorem OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture (x y : Fin (OfNat.ofNat 2) → Complex)
+  (a._@._internal._hyg.0 : LinearIndependent Rat x) (a._@._internal._hyg.0 : LinearIndependent Rat y) :
+  Exists
+    (fun (i : Fin (OfNat.ofNat 2)) =>
+    Exists (fun (j : Fin (OfNat.ofNat 2)) => Transcendental Rat (Complex.exp (HMul.hMul (x i) (y j))))) :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled.{u} :
+  OAI.NumberTheory.Transcendence.Exponential.LogAI :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled :
+  OAI.NumberTheory.Transcendence.MixedTate.FourExponentials :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep (a._@._internal._hyg.0 :
+    OAI.NumberTheory.Transcendence.Exponential.LogAI) :
+  OAI.NumberTheory.Transcendence.MixedTate.FourExponentials :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

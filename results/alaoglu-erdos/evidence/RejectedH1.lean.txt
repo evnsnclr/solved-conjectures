@@ -1,0 +1,6 @@
+import OMAReductions.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1
+import OAI.NumberTheory.Transcendence.Exponential.FourExponentials
+
+-- Private diagnostic. R1 by @LordMike. Four exponentials from openai/math at 0a7d702ba75db81ba09de7600adeefcd637588c1.
+theorem OMA.solution : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H1 :=
+  OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture

@@ -1,0 +1,51 @@
+Two rational powers of distinct primes
+Solved Conjectures v1.2.0, Evan Sinclair Smith
+https://github.com/evnsnclr/solved-conjectures/tree/v1.2.0/results/alaoglu-erdos
+
+Smith directed this formal integration and verification with OpenAI Codex.
+The citation covers that work. No priority or external peer review is claimed.
+
+L. Alaoglu and P. Erdős, On highly composite and similar numbers (1944),
+pp. 449, 455. J. C. Lagarias, arXiv:math/0008177v2 (2001), p. 5 n. 2,
+records the conditional argument using four exponentials.
+
+Formal Conjectures
+https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Copyright 2026 The Formal Conjectures Authors, Wikipedia/ColossallyAbundantNumber.
+The application reuses the statement, supplies a proof and omits the catalogue
+attributes. Reference.root converts the same statement into a definition.
+Reference.four uses the OpenAI theorem type, checked against its challenge
+derived from Wikipedia/Exponentials, copyright 2025 The Formal Conjectures
+Authors. The two negative controls change one condition or index each.
+See LICENSE-FormalConjectures.
+
+Left to Solve
+https://github.com/lefttosolve2/open-math-agents/tree/668073a07a1a2c3555239fc30f6dade0e3ad2336
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+Michael Bisbjerg (@LordMike), reduction R1, PR 13036.
+@ppleskov, original H2, PR 24685. @fluxxnexus, replacement H2, PR 32555.
+@hafidh561, H2 import edit, PR 41446. The reduction imports Mathlib and
+expands the target type. The H2 files change imports and final theorem names.
+See the credit comments, NOTICE-LTS and LICENSE-LTS.
+
+OpenAI
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+800 unchanged Lean modules. AE/JointFour extracts the assembly declaration
+from Proofs/JointPeriods with selected imports. AE/FourExponentials changes
+the corresponding import. Both files mark the adaptations. References to the
+upstream license in OAI sources refer to LICENSE-OpenAI-Lean here.
+
+Lean and verification
+The exports use Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+and the dependencies in the supplied manifest, including Batteries f2effa3
+and Aesop 355695d. The proof export was made with lean4export at
+076e8e57707e813375e8f9da8bf989799ace9680. Dependency licenses are included
+with the release. The replay and comparison tools adapt Smith's Erdős 364
+verification tools at 33d4a5131ef52f60a8e6c847c98292bc5daff7c4.
+
+The offline certificate includes Nanoda 0.4.33 at
+7aa17cf6d5aca6a298db935f5a317076db2d1e25 (Apache-2.0) and 28 original
+Cargo archives with their own terms and notices. The r-efi package offers
+Apache-2.0 among its options. See LICENSE-OpenAI-Lean for the Apache-2.0 text.
+Third-party licenses apply to the respective components. No additional
+license is granted here for the collection's original contributions.

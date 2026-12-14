@@ -1,0 +1,202 @@
+{
+  "scope": "Recorded local checks. The independent implementation was run by the integration team.",
+  "target": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture",
+  "alternate": "OMA.rootWithCurrentH2",
+  "lean": "4.34.1",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "openai": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "nanoda_lib": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "kernel": {
+    "initial_declarations": 0,
+    "trust_level": 0,
+    "direct": 132739,
+    "support": 1577,
+    "checked": 134316,
+    "generated_extras": 0
+  },
+  "application": {
+    "AE/Current.lean": {
+      "source_sha256": "d78d14a78eca34b120c358b44766ff9dbd1b6bf9e295aa5de245ae27b0f764cc",
+      "olean_sha256": "66db8cbf7af09f2985afc5cb414171d079e57b9d66c68a0a274bff88f518ee3b"
+    },
+    "AE/FourExponentials.lean": {
+      "source_sha256": "9d925ade608eae5ca15315a46cd9bb36b6011ed1e87fab2505113421c205eb27",
+      "olean_sha256": "c7e1fae3eee7360c7ddfde9d7035961b338333d93fce7bfd9f47c9cb19fb4019"
+    },
+    "AE/H1.lean": {
+      "source_sha256": "b1465d73e3ae64bb976084d19f995e51e59bf9508286926c67a0d48b1c08a38e",
+      "olean_sha256": "abf08a20252dfae6593a395843e5273e88eca94bc4f376bb05cafb11d70a76bb"
+    },
+    "AE/JointFour.lean": {
+      "source_sha256": "40bdea28cc42f5dff263279f7a369d6cdb7e4e53de97ec5c2061ed9f45aa4297",
+      "olean_sha256": "4d8e18f9b757d2be99dfd019281198de87983d52ad072936b916a0bde928262e"
+    },
+    "AE/Original.lean": {
+      "source_sha256": "b1f7cbc7b756cb7ce6fbbb6eeaa77262772c18d54e0f8350f08f700cfb0027ff",
+      "olean_sha256": "8f812fc22513a81ff1e57c948dc8d30b2784c5cc54aeba666c809f1dd7daa5c2"
+    },
+    "AE/Reduction.lean": {
+      "source_sha256": "8edae090ffe2e0735e71ac4e2b83ab4680a4787a0b36f25a8c506c5fd5574ccd",
+      "olean_sha256": "23fdbab9293fb2f8304ceca8d1926605a66020837782f5d1cfd438de8e7816d3"
+    },
+    "AlaogluErdos.lean": {
+      "source_sha256": "58a6563cd3455918d7e323b0e1f656da769fc896328a4be8250d57718f67d595",
+      "olean_sha256": "2f2d8861b540924a3b4c640b6feedcafdb58dabc8403ad94eef0cc493ebf9927"
+    },
+    "CheckRoot.lean": {
+      "source_sha256": "888a3521b44d9f25ccca9e81bdbe690ec988a29d3c99fa6a777367799050c1a8",
+      "olean_sha256": "43b4dd6c7ca2121fc7fc25b1557dcb44324196bf72a3d0abcfc2ad96f01f6080"
+    },
+    "CurrentProof.lean": {
+      "source_sha256": "9ff6e934cd9f442374bf6bd99d4cc241262657f8fcfe531681d3da3f78e59f71",
+      "olean_sha256": "d526bf415813a432915e0f3e4b7fac536eba33cc9a662ad15a0af28477a64636"
+    },
+    "Reference.lean": {
+      "source_sha256": "fcce8dd4502683475c39d30affbf9fa7c154e54a0908b4c6a30d5e771b3e4a0a",
+      "olean_sha256": "50cffea8197874f18dfb1b18f687eec14cf88ff849f0950d15572666aa253922"
+    }
+  },
+  "nanoda": {
+    "proof": {
+      "verdict": "PASS",
+      "inputs": {
+        "verify.py": "2f4280edced1c9f52397c5d6a17ae2d3296822efbf165b15cfacf123ebd56398",
+        "expected.json": "7bed4a63026eb83f95fd14357d0799c8326b71bab68dd69049354d58fe4cdcf8",
+        "config.json": "4796e6bca12080094bc0fdb4d796c118f98f2a8dacb656a71a79cae3317d6d76",
+        "nanoda_bin": "8c40812f04b26bb0a7bff46ff976760898d8a2186ef8e02fd641dd983d6f4289",
+        "proof.ndjson.zst": "1bcb60a16a6c19460bcd66785968fd5988c6846863980fe4436e95cd9c7e34dc"
+      },
+      "checker_code": 0,
+      "reader_code": 0,
+      "declarations": 134319,
+      "printed": "d70043dd92e345d90ec0749cd8f11467d1fa1fe97dea65b86e894fa17c8aa46e",
+      "log": "fc632e4e6f93cba7b61c3de749af6c792794af6084147d0fdbbeb651753ac666"
+    },
+    "reference": {
+      "verdict": "PASS",
+      "inputs": {
+        "verify.py": "2f4280edced1c9f52397c5d6a17ae2d3296822efbf165b15cfacf123ebd56398",
+        "expected.json": "7bed4a63026eb83f95fd14357d0799c8326b71bab68dd69049354d58fe4cdcf8",
+        "config.json": "16cd152ff2c9cf53513bd88a56e31dd3593b249b55104e988743d0d1f1d11a5b",
+        "nanoda_bin": "8c40812f04b26bb0a7bff46ff976760898d8a2186ef8e02fd641dd983d6f4289",
+        "reference.ndjson.zst": "ec699085b8adb0d5bb4443bd89d1b64c3c8594674a01ccd80d923d23e6505526"
+      },
+      "checker_code": 0,
+      "reader_code": 0,
+      "declarations": 18086,
+      "printed": "15102ce2e08a50cedd57c2086537b7162be09f4e204b8806873f1db199481dca",
+      "log": "6228b571426b064600082faa63583a533a72e30a049140516c70e830c273ff0a"
+    }
+  },
+  "jobs": {
+    "type_check_at_destination": {
+      "status": 0,
+      "finished": "2026-12-14T01:26:29.012151+00:00",
+      "seconds": 85.288
+    },
+    "local_lts_tests": {
+      "status": 0,
+      "finished": "2026-12-14T01:24:56.900819+00:00",
+      "seconds": 1344.631
+    },
+    "application": {
+      "status": 0,
+      "finished": "2026-12-14T01:35:07.821565+00:00",
+      "seconds": 193.797
+    },
+    "lean_kernel": {
+      "status": 0,
+      "finished": "2026-12-14T01:44:03.471801+00:00",
+      "seconds": 522.964
+    },
+    "export": {
+      "status": 0,
+      "finished": "2026-12-14T01:37:55.283409+00:00",
+      "seconds": 142.573
+    },
+    "reference_export": {
+      "status": 0,
+      "finished": "2026-12-14T01:13:15.434391+00:00",
+      "seconds": 57.841
+    },
+    "inventory": {
+      "status": 0,
+      "finished": "2026-12-14T01:41:33.293749+00:00",
+      "seconds": 8.924
+    },
+    "recompilation": {
+      "status": 0,
+      "finished": "2026-12-14T02:04:25.501832+00:00",
+      "seconds": 412.038
+    },
+    "offline_checker": {
+      "status": 0,
+      "finished": "2026-12-14T02:04:55.207972+00:00",
+      "seconds": 239.329
+    },
+    "comparison": {
+      "status": 0,
+      "finished": "2026-12-14T02:03:40.244038+00:00",
+      "seconds": 159.474
+    }
+  },
+  "release_archives": {
+    "alaoglu-erdos-lean.tar.gz": {
+      "size": 2565784,
+      "sha256": "be1f9b96f09a6275171e1bb63b3985bb785894f0c98cb121c57c06e60c3ed6d9",
+      "manifest": "6ce1cc39e9597b64a40e4b3e2cb7f0dd6c4bf127b6cc6c808d8f5cd9557eb2d7"
+    },
+    "alaoglu-erdos-certificate.tar": {
+      "size": 250777600,
+      "sha256": "f66954bbf25e458e594b08dceabfd5dd90b3409b6e3390f8449bad1801c80995",
+      "manifest": "53444f68668665d4c24bf6c70c7cf2d6743ace2cb0ee3f9d7d125a757623e4dc"
+    }
+  },
+  "sha256": {
+    "evidence/DestinationTypes.lean": "d54091f23aa30bac73e9bc49ffc961cbb65b1faf35220ec3eb4dfe786666194c",
+    "evidence/RejectedH1.lean.txt": "05e8a058789f9719bbcfe42569b8ddb0baa089a036f34ff0ba91288be274f876",
+    "evidence/axioms.json": "adde18d6cfe32022d6e7d60fcaaff177f12f755cde97dc265e8cc8300061af2a",
+    "evidence/comparison.json": "772257749d3929ee1fa500805c46a1ba41cc9ad23a586d22e1b9d38511bc7e15",
+    "evidence/destination.json": "015b1fd279cfa2dcc6695ab062dba02e7ffb1bd6b977c404be1e462b28fd3e38",
+    "evidence/inventory.txt": "a3b63fe08461655db86234bd556c75fb07e8a6843f6fc7aaac869bbb783d59fc",
+    "evidence/kernel.txt": "058d9c1fa1eb3b47f94f9a13acb3e74af442caf0884a8de87cd678dead031d7b",
+    "evidence/proof-checker.txt": "fc632e4e6f93cba7b61c3de749af6c792794af6084147d0fdbbeb651753ac666",
+    "evidence/proof-config.json": "4796e6bca12080094bc0fdb4d796c118f98f2a8dacb656a71a79cae3317d6d76",
+    "evidence/proof-printed.txt": "d70043dd92e345d90ec0749cd8f11467d1fa1fe97dea65b86e894fa17c8aa46e",
+    "evidence/reference-checker.txt": "6228b571426b064600082faa63583a533a72e30a049140516c70e830c273ff0a",
+    "evidence/reference-config.json": "16cd152ff2c9cf53513bd88a56e31dd3593b249b55104e988743d0d1f1d11a5b",
+    "evidence/reference-printed.txt": "15102ce2e08a50cedd57c2086537b7162be09f4e204b8806873f1db199481dca",
+    "lean/AE/Current.lean": "d78d14a78eca34b120c358b44766ff9dbd1b6bf9e295aa5de245ae27b0f764cc",
+    "lean/AE/FourExponentials.lean": "9d925ade608eae5ca15315a46cd9bb36b6011ed1e87fab2505113421c205eb27",
+    "lean/AE/H1.lean": "b1465d73e3ae64bb976084d19f995e51e59bf9508286926c67a0d48b1c08a38e",
+    "lean/AE/JointFour.lean": "40bdea28cc42f5dff263279f7a369d6cdb7e4e53de97ec5c2061ed9f45aa4297",
+    "lean/AE/Original.lean": "b1f7cbc7b756cb7ce6fbbb6eeaa77262772c18d54e0f8350f08f700cfb0027ff",
+    "lean/AE/Reduction.lean": "8edae090ffe2e0735e71ac4e2b83ab4680a4787a0b36f25a8c506c5fd5574ccd",
+    "lean/AlaogluErdos.lean": "58a6563cd3455918d7e323b0e1f656da769fc896328a4be8250d57718f67d595",
+    "lean/CheckRoot.lean": "888a3521b44d9f25ccca9e81bdbe690ec988a29d3c99fa6a777367799050c1a8",
+    "lean/CurrentProof.lean": "9ff6e934cd9f442374bf6bd99d4cc241262657f8fcfe531681d3da3f78e59f71",
+    "lean/LICENSE-FormalConjectures": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "lean/LICENSE-LTS": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "lean/LICENSE-Mathlib": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "lean/LICENSE-OpenAI-Lean": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "lean/NOTICE-LTS": "0860557a923dd5f18620ae27c5c5d1e8d65f57f1c8bacccc069a4151de155dfc",
+    "lean/README.md": "123d41fbf007b7003ec21b045b66c7554c52dc2b88b4e390150080f6c8a1f515",
+    "lean/Reference.lean": "fcce8dd4502683475c39d30affbf9fa7c154e54a0908b4c6a30d5e771b3e4a0a",
+    "lean/Replay.lean": "e5c43cb05a3e873b6930441e5dc808c278cb317f347d0e915d92a7494d547c62",
+    "lean/lake-manifest.json": "ca377054455487a07335711dfdfd4dd6d06a5be14f5ffb37a64352692d28eb63",
+    "lean/lakefile.toml": "595b04258b41e00b737c159faaf68da19d1a050b7bfea7af8d36bfff53642513",
+    "lean/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "lean/rebuild.py": "1d38ea7153bbf71e3f30cf8eabe95571e28a121a5990b098a6f81dd47a5a3a64",
+    "lean/selected.json": "9ac6c864b4559cb4ec60713d157954b17b0ab66cac4070412ca78a9868bdc23e",
+    "certificate/README.md": "2eedf8907b2cb57d8f152a8ec9205c0202609cd187d9a33a978bee4233e2cf0e",
+    "certificate/Reference.lean": "fcce8dd4502683475c39d30affbf9fa7c154e54a0908b4c6a30d5e771b3e4a0a",
+    "certificate/build_checker.py": "176458547a59ea339c6a1a4f38a96bd77c534c2f8e7a0b9ed7bf918e70481272",
+    "certificate/expected.json": "7bed4a63026eb83f95fd14357d0799c8326b71bab68dd69049354d58fe4cdcf8",
+    "certificate/terms.py": "5ca1792e672f811acc1cc956027c01624661518d4e120c0b4217778d6a069abc",
+    "certificate/verify.py": "2f4280edced1c9f52397c5d6a17ae2d3296822efbf165b15cfacf123ebd56398",
+    "CITATION.bib": "df7a55c7e2a1e741ba91ea8543258ed51e4fdbfd0609e9ce96e2d6395337ff33",
+    "NOTICE": "74f6980ec6167a7183e12c2a6985a0c36584e772e9bade2976daf0a5a8fe69ae",
+    "SHA256SUMS": "abe6d60e1715a99f7a9f701080f8a06b348c2bf2ddd7623ce104e06f0c3c3df9"
+  }
+}

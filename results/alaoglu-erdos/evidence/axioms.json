@@ -1,0 +1,42 @@
+{
+  "OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OMA.originalH2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OMA.currentH2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OMA.fourForR1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OMA.rootWithCurrentH2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

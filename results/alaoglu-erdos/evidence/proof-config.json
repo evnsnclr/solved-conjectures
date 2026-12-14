@@ -1,0 +1,35 @@
+{
+  "use_stdin": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "unsafe_permit_all_axioms": false,
+  "num_threads": 2,
+  "stack_size_bytes": 268435456,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture",
+    "OMA.rootWithCurrentH2",
+    "OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main",
+    "OMA.fourForR1",
+    "OMA.originalH2",
+    "OMA.currentH2",
+    "OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture",
+    "OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled",
+    "OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled",
+    "OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep"
+  ],
+  "pp_output_path": "printed.txt",
+  "unknown_pp_declar_hard_error": true,
+  "print_axioms": true,
+  "print_success_message": true,
+  "pp_options": {
+    "proofs": false,
+    "notation": false,
+    "width": 120
+  }
+}

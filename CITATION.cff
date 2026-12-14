@@ -9,9 +9,9 @@ authors:
     website: "https://github.com/evnsnclr"
 repository-code: "https://github.com/evnsnclr/solved-conjectures"
 url: "https://github.com/evnsnclr/solved-conjectures"
-version: "1.1.1"
+version: "1.2.0"
 date-released: 2026-12-13
-abstract: "A collection of mathematical proofs by Evan Sinclair Smith. Individual entries include sources, credits and verification records."
+abstract: "Mathematical proofs and verified consequences collected by Evan Sinclair Smith. Individual entries include sources, credits and verification records."
 keywords:
   - mathematics
   - number theory

@@ -1,6 +1,8 @@
 # History
 
-## Unreleased
+## [v1.2.0](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.2.0) · 13 December 2026
+
+Added [Alaoglu–Erdős](results/alaoglu-erdos/) as a verified corollary of four exponentials. The release includes the Lean source, independent offline certificate, result citation and checksums. The index separates mathematical contributions from verification status. The Erdős 364 proof and its [v1.1.1 downloads](https://github.com/evnsnclr/solved-conjectures/releases/tag/v1.1.1) remain unchanged.
 
 Evan Sinclair Smith is the sole author in the current citations. The READMEs acknowledge Codex and Claude Code. The [archived BibTeX file](docs/releases/v1.1.1/erdos-364-strong.bib) preserves the original v1.1.1 download for checksum verification.
 

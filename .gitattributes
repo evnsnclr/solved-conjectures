@@ -2,3 +2,6 @@
 lean/OAI/** linguist-vendored=true
 lean/OneFile.lean linguist-generated=true
 *.pdf binary
+results/alaoglu-erdos/lean/OAI/** linguist-vendored=true
+# Preserve Nanoda's exact printed output, including its final blank line.
+results/alaoglu-erdos/evidence/*-printed.txt whitespace=-blank-at-eof

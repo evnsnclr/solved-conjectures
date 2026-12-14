@@ -1,0 +1,35 @@
+loaded_modules=12071 import_ms=49933
+target=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture origin=AlaogluErdos kind=theorem type_hash=2773690634
+closure phase=0 seen=20000 queued=23963
+closure phase=0 seen=40000 queued=47834
+closure phase=0 seen=60000 queued=68664
+closure phase=0 seen=80000 queued=86728
+closure phase=0 seen=100000 queued=105215
+closure phase=0 seen=120000 queued=122042
+type_value_closure=132739
+closure phase=1 seen=20000 queued=133201
+closure phase=1 seen=40000 queued=133492
+closure phase=1 seen=60000 queued=133688
+closure phase=1 seen=80000 queued=133877
+closure phase=1 seen=100000 queued=134072
+closure phase=1 seen=120000 queued=134226
+closure_size=134316 direct=132739 additional_support=1577 modules=3842 oai_decls=21954
+inductives=2156 constructors=2375 recursors=2158 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+four_exponentials_conjecture_direct=true in_full_closure=true
+upstream_origin=AE.FourExponentials kind=theorem type_hash=531109685
+upstream_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.originalH2
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep
+required_path=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled
+final_type_matches_reduction=true
+preflight_success elapsed_ms=58893
+kernel_start empty=0 trust=0 declarations=134316
+kernel_success checked=134316 generated_extras=0 elapsed_ms=408240
+audit_success target=ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture mode=final elapsed_ms=467153

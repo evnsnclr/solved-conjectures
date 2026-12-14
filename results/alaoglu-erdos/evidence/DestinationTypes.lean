@@ -1,0 +1,6 @@
+import OMAReductions.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1
+import Reference
+
+example : (type_of% @ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture) = Reference.root := rfl
+example : OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.H1 = Reference.four := rfl
+#print axioms OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main

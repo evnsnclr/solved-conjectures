@@ -1,18 +1,29 @@
 # Solved Conjectures
 
-Mathematical proofs and Lean 4 formalizations by [Evan Sinclair Smith](https://github.com/evnsnclr) ([ORCID](https://orcid.org/0009-0007-9097-275X)).
+Mathematical proofs and verified consequences collected by [Evan Sinclair Smith](https://github.com/evnsnclr) ([ORCID](https://orcid.org/0009-0007-9097-275X)). Each entry identifies the exact question, the work contributed here and the results it builds on.
 
 Research assistance from OpenAI Codex and Anthropic Claude Code.
 
 ## Results
 
-| Problem | Proof | Lean 4 | Citation |
-| --- | --- | --- | --- |
-| [Erdős 364, strong variant](results/erdos-364-strong/) | [A polynomial lower bound for the span of three powerful numbers](results/erdos-364-strong/PROOF.md) | [Verified](results/erdos-364-strong/REVIEW.md) · [Source](lean/GapStrong.lean) | [BibTeX](results/erdos-364-strong/CITATION.bib) |
+| Problem | Contribution | Proof | Lean 4 | Independent kernel | Citation |
+| --- | --- | --- | --- | --- | --- |
+| [Erdős 364, strong variant](results/erdos-364-strong/) | Research proof | [Gaps between powerful numbers](results/erdos-364-strong/PROOF.md) | [Verified](results/erdos-364-strong/REVIEW.md) · [Source](lean/GapStrong.lean) | [Nanoda](docs/verification.md#offline-proof-check) | [BibTeX](results/erdos-364-strong/CITATION.bib) |
+| [Alaoglu–Erdős](results/alaoglu-erdos/) | Verified corollary | [Two rational powers of distinct primes](results/alaoglu-erdos/PROOF.md) | [Verified](results/alaoglu-erdos/REVIEW.md) · [Source](results/alaoglu-erdos/lean/AlaogluErdos.lean) | [Nanoda](results/alaoglu-erdos/REVIEW.md#offline-check) | [BibTeX](results/alaoglu-erdos/CITATION.bib) |
+
+## How to read the categories
+
+- **Research proof** — The project develops a mathematical argument for the stated problem or variant.
+- **Verified corollary** — The project connects an established implication to a stronger theorem and checks the resulting proof end to end.
+- **Formalization or reproduction** — The project translates a known argument into Lean or independently reproduces an existing result.
+
+The category describes the contribution. The verification columns link to machine checks. Each result documents its own scope, sources and review status. A kernel check establishes neither priority nor peer review.
+
+To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md) or [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files). Both entries include a separate offline check of the proof terms.
 
 ## How to cite
 
-Use the BibTeX link in the table to cite a specific proof. The entry below cites the whole collection. [Download CITATION.bib](CITATION.bib)
+Use the BibTeX link in the table to cite an individual contribution. Please also credit the original sources listed with each proof. The entry below cites the collection. [Download CITATION.bib](CITATION.bib)
 
 ```bibtex
 @misc{smith2026solvedconjectures,

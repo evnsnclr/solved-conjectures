@@ -22,3 +22,12 @@ lean/.single/
 /erdos-364-strong-proof.tar.gz
 /check/
 /checker/
+/alaoglu-erdos-certificate/
+/alaoglu-erdos-lean/
+/alaoglu-erdos-certificate.tar
+/alaoglu-erdos-lean.tar.gz
+/results/alaoglu-erdos/lean/objects/
+/results/alaoglu-erdos/lean/replay/
+/results/alaoglu-erdos/certificate/checker/
+/results/alaoglu-erdos/certificate/*-check/
+/results/alaoglu-erdos/certificate/comparison/

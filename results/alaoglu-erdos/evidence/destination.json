@@ -1,0 +1,40 @@
+{
+  "scope": "Local checker only. The H1 import test stopped at lint. No remote verdict.",
+  "lean": "4.33.1",
+  "lts_revision": "668073a07a1a2c3555239fc30f6dade0e3ad2336",
+  "fc_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "type_check": {
+    "source_sha256": "d54091f23aa30bac73e9bc49ffc961cbb65b1faf35220ec3eb4dfe786666194c",
+    "reference_sha256": "fcce8dd4502683475c39d30affbf9fa7c154e54a0908b4c6a30d5e771b3e4a0a",
+    "exit": 0
+  },
+  "tests": {
+    "r1": {
+      "problem": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1",
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "input_sha256": "82b479e06d43cdd830c5afe6f73fe149cd7b5c68dc6a8a1a62452f12ceaa4370",
+      "guard": "ok"
+    },
+    "original": {
+      "problem": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2",
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "input_sha256": "7de064114dc01070f42a8382bd15f5c46dd34fd7c89dc0fdd88d7a71e0719e10",
+      "guard": "ok"
+    },
+    "current": {
+      "problem": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2",
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "input_sha256": "932176b531f952d45c80c81af24b6da0e7390815bb81c12486c3bb4019c5f71d",
+      "guard": "ok"
+    },
+    "h1": {
+      "problem": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1",
+      "verdict": "rejected",
+      "reason": "lint: only Mathlib imports may follow the first import: 'import OAI.NumberTheory.Transcendence.Exponential.FourExponentials'",
+      "input_sha256": "05e8a058789f9719bbcfe42569b8ddb0baa089a036f34ff0ba91288be274f876"
+    }
+  }
+}

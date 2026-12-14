@@ -1,0 +1,57 @@
+{
+  "stage": "statement correspondence",
+  "started": "2026-12-14T02:01:02.233831+00:00",
+  "inputs": {
+    "verify.py": "2f4280edced1c9f52397c5d6a17ae2d3296822efbf165b15cfacf123ebd56398",
+    "terms.py": "5ca1792e672f811acc1cc956027c01624661518d4e120c0b4217778d6a069abc",
+    "reference.ndjson.zst": "ec699085b8adb0d5bb4443bd89d1b64c3c8594674a01ccd80d923d23e6505526",
+    "proof.ndjson.zst": "1bcb60a16a6c19460bcd66785968fd5988c6846863980fe4436e95cd9c7e34dc",
+    "expected.json": "7bed4a63026eb83f95fd14357d0799c8326b71bab68dd69049354d58fe4cdcf8"
+  },
+  "end": "2026-12-14T02:03:40.111916+00:00",
+  "verdict": "PASS",
+  "proof_count": 134319,
+  "reference_count": 18086,
+  "common": 18082,
+  "mismatches": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "anchors": [
+    "Nat.Prime",
+    "Real.rpow",
+    "HPow.hPow",
+    "Nat.cast",
+    "Rat.cast",
+    "Int.cast",
+    "Complex.exp",
+    "LinearIndependent",
+    "Transcendental",
+    "Exists",
+    "Ne",
+    "Eq",
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement_fingerprints": {
+    "Reference.root": "8518bc24347812c18569313753a61f95687172e652cf53d4fbca26b399e0e1fc",
+    "Reference.four": "da0877a22a65643b79ecbbc4654e2bf57654ad023ebbb32b4116ee26e434eb49",
+    "Reference.badRoot": "5bcaa1c66f554c38fe71695fef70d4374665e1cadea7a2654be661befeb1545f",
+    "Reference.badFour": "340b0477b8f32c5b86b92b0d3d803700c8b2d7e71a9f49d727b765417c6b6b2d"
+  },
+  "required": [
+    "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture",
+    "OMA.rootWithCurrentH2",
+    "OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main",
+    "OMA.fourForR1",
+    "OMA.originalH2",
+    "OMA.currentH2",
+    "OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture",
+    "OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled",
+    "OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled",
+    "OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep"
+  ]
+}
