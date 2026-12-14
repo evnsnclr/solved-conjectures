@@ -1,6 +1,11 @@
 Solved Conjectures
 Collection maintained by Evan Sinclair Smith, https://github.com/evnsnclr
 
+Polynomial bijections over the rationals · MO 21003
+See results/mo-21003/NOTICE for Giulio Bresciani’s implication, OpenAI’s
+theorems, Guanghao Li’s Riemann–Roch library, the Serious Integers
+two-row argument and the statement credit.
+
 Tarski’s exponential function problem
 See results/tarski-exponential/NOTICE for Macintyre and Wilkie, OpenAI’s
 Schanuel theorem, Formal Conjectures, Left to Solve and verification credits.

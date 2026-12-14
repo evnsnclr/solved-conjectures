@@ -1,0 +1,235 @@
+% !TEX program = pdflatex
+\documentclass[12pt,letterpaper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.08in,headheight=15pt,headsep=23pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amsthm,newtxtext,newtxmath,microtype}
+\usepackage{xcolor,fancyhdr,enumitem}
+\usepackage[pdfencoding=auto,psdextra]{hyperref}
+\definecolor{ink}{HTML}{162D3B}
+\definecolor{teal}{HTML}{036B65}
+\definecolor{muted}{HTML}{425E6C}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+  pdftitle={Polynomial bijections over the rationals},
+  pdfauthor={Evan Sinclair Smith},pdfsubject={Proof and formal verification}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{muted}Polynomial bijections over the rationals}
+\fancyhead[R]{\sffamily\small\color{muted}Evan Sinclair Smith}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}SOLVED CONJECTURES\enspace$\cdot$\enspace 14 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{1.5pt}
+\setlist{leftmargin=1.65em,topsep=4pt,itemsep=3pt,parsep=0pt}
+
+\usepackage{titlesec}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\color{teal}\thesection}{0.7em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{teal}}{\thesubsection}{0.6em}{}
+\setcounter{secnumdepth}{2}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000 \widowpenalty=10000
+\raggedbottom
+\begin{document}
+\thispagestyle{first}
+\noindent{\sffamily\bfseries\color{teal}\small MATHOVERFLOW\enspace 21003\par}
+\vspace{8pt}
+\noindent{\sffamily\bfseries\fontsize{24}{28}\selectfont\color{ink}\noindent
+No polynomial bijection from the\\rational plane to the rational line\par}
+\vspace{10pt}
+\noindent{\sffamily\color{muted}Evan Sinclair Smith\enspace $\cdot$ \enspace14 December 2026\par}
+\vspace{16pt}
+\noindent \textbf{Theorem.} No \(f\in\mathbb Q[X,Y]\) maps the ordered pairs in \(\mathbb Q^2\) bijectively onto \(\mathbb Q\).
+
+Giulio Bresciani established the implication from weak Bombieri--Lang for surfaces in \href{https://arxiv.org/pdf/2101.01090v3\#page=2}{Theorem C of the preprint}, \href{https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-bresciani-FINAL.pdf\#page=2}{Theorem B in the journal version}. This proof implements the case needed here by constructing a particular fourth-power cover and its regular two-forms. The arithmetic input is \href{../ClosedBL.lean}{OpenAI's proved theorem and setup}. See \href{../Sources.md}{sources and attribution} for the earlier arguments and \href{../VERIFY.md}{verification} for the formal checks.
+
+\section{The contradiction we seek}\label{the-contradiction-we-seek}
+
+Suppose \(f\) induces a bijection. It is nonconstant. Write \(x,y\) for independent variables, \(K=\mathbb Q(x,y)\) and \(k=\mathbb Q(f(x,y))\). We often write \(f\) for its value in \(K\). For distinct rational \(a,b\) set
+
+\[
+ g(t)=\frac{a+b t^4}{1+t^4},\qquad
+ E=K\otimes_k\mathbb Q(t),\qquad f\mapsto g(t).
+\]
+
+By \href{../Primitive.lean}{primitivity} and \href{../CoverField.lean}{base change}, proved using surjectivity as explained below, \(E\) is a field. The two parts of bijectivity force rational points to be dense on any integral projective model of \(E\). We will show that for suitable \(a,b\) this is the function field of a surface of general type. Bombieri--Lang then rules out that density. The work lies in making this argument apply to \textbf{every} polynomial, even when the plane fibres have singularities at infinity.
+
+\subsection{Why rational points must be dense}\label{why-rational-points-must-be-dense}
+
+In \href{../Descent.lean}{Descent}, evaluation defines a ring homomorphism from \(\mathbb Q(t)\) to the ring of cofinite germs. This ring identifies functions that agree outside a finite set, so values at poles do not matter. If \(f(U(t),V(t))=g(t)\) for rational functions \(U,V\), then injectivity and \(g(t)=g(-t)\) force both coordinates to be even. They therefore lie in \(\mathbb Q(t^2)\). Repeating the descent gives \(u,v\in\mathbb Q(t)\) with \(f(u,v)=m(t)=(a+bt)/(1+t)\).
+
+Consider the diagonal \((x,x)\) and its translate \((x,x+1)\). For each \(i=0,1\), injectivity gives infinitely many distinct values \(z=f(x,x+i)\). Discard \(z=b\) and the finitely many values for which \(t=(z-a)/(b-z)\) is a pole of \(u\) or \(v\). Since \(m(t)=z\), injectivity forces \((u(t),v(t))=(x,x+i)\). Thus \(v-u=i\) at infinitely many distinct \(t\), hence identically, since a nonzero rational function has only finitely many zeros. The two lines give \(u=v\) and \(u+1=v\), a contradiction.
+
+\newpage
+\noindent Use OpenAI's Hilbert sample of the rational line. In the field of germs along its ultrafilter, the sampled variable is transcendental and the copy of \(\mathbb Q(t)\) is relatively algebraically closed. A rational-valued branch of a monic equation over \(\mathbb Q[t]\) holding along the sample agrees there with a polynomial branch. Clearing the leading coefficient by scaling gives the assertion for algebraic germs. All the required equalities hold simultaneously because finite intersections remain in the same ultrafilter. Surjectivity gives rational inverse pairs at the sampled values of \(g\). If the two germs satisfied a nonzero plane equation, both would be algebraic over the field generated by their transcendental value \(g(t)\), hence rational over \(\mathbb Q(t)\). They would give the forbidden lift. Thus the pairs give an embedding of \(K\) into the germs, compatible with the parameter map on \(k\). We obtain a homomorphism from \(E\). See \href{../Interfaces.md}{sampling and density} and \href{../GenericCover.lean}{the tensor map}.
+
+Consequently every nonempty affine open of a projective integral model has a rational point. Its finitely generated coordinate ring maps to the germs, so the finitely many defining equations hold simultaneously at a sample index. \href{../FieldModel.lean}{This proves density} and gives geometric integrality. For a positive-dimensional model of general type, the \href{../WeakBL.lean}{weak Bombieri--Lang deduction} uses \texttt{geometric\_and\_arithmetic\_setup} to obtain the empty-boundary pair and a proper closed exceptional set. The finiteness clause of \texttt{strong\_bombieri\_lang} adds only finitely many closed rational points. This union misses the generic point, a contradiction.
+
+\section{Every separating chart has genus at least two}\label{every-separating-chart-has-genus-at-least-two}
+
+\href{../Primitive.lean}{Surjectivity forces \(k\) to be relatively algebraically closed in \(K\)}. In brief, for an element algebraic over \(k\) one clears denominators in its integral equation. After scaling, it belongs to the integrally closed plane ring. Evaluate at inverse pairs over the Hilbert sample. Lifting supplies a root in \(k\) of the irreducible equation, forcing degree one. In characteristic zero this full-constant-field property makes the generic curve geometrically integral and makes \(E\) a field. See \href{../GeometricField.lean}{GeometricField} and \href{../CoverField.lean}{CoverField}.
+
+\href{../Rigidity.lean}{Injectivity forces rigidity}. Any pair of elements of \(K\) taking the same \(f\)-value as \((x,y)\) must equal \((x,y)\), by rational specialization on an open of the plane. In particular every \(k\)-embedding \(K\to K\) is the identity. A finite projection \(K/k(z)\) of degree one would allow \(z\mapsto z+1\). Degree two gives a nontrivial conjugation. \href{../Quadratic.lean}{Both are excluded}.
+
+Work in any separating function-field chart of \(K/k\). We use \href{../CurveSources.md}{Guanghao Li's Riemann--Roch formalization}.
+
+\begin{itemize}
+\item
+  \textbf{Genus zero.} The negative of a canonical divisor has degree two. In genus at most one, any degree-two divisor is linearly equivalent to an effective one with at least two independent sections. Take a nonconstant function in that space. Its polar degree bounds the projection degree by two, a contradiction. \href{../curve/RRSmall.lean}{RRSmall} covers genus one with such a divisor as well.
+\item
+  \textbf{Genus one with no degree-two divisor.} Choose a transcendental \(z\) over \(k\). Its polar divisor \(D\) has degree \(m\ge3\). Put \(V_n=L(nD)\) and \(R_0=\bigcup V_n\). Then \(\dim V_n=nm\) for \(n>0\), and \(\operatorname{Frac} R_0=K\). In a basis \(z_i\) of \(V_1\) containing \(1,z\), solve the Wronskian system for \(F=\sum_i a_i\otimes z_i\) with Taylor expansion at the diagonal equal to \(T^{m-1}\) modulo \(T^m\). The derivation extending \(d/dz\) has constants \(k\), so the Wronskian is invertible. A dependence among the \(a_i\) over \(k\) would eliminate one coefficient and leave the first \(m-1\) homogeneous equations on a modified independent family of size \(m-1\). Its \href{../curve/Residual.md}{shorter Wronskian} is invertible, contradicting the nonzero last Taylor coefficient.
+
+  Multiplication by \(F\) raises the filtration degree by exactly one. On the stable graded pieces, divide the commuting multiplication operators by multiplication by \(z\). The resulting combination with coefficients \(a_i\) is a unit, since reducing the operator algebra modulo a maximal ideal gives a finite extension of \(k\) disjoint from \(K\) and one operator is the identity. Multiplication by \(z\) injects the two low graded pieces into the stable range, extending injectivity to those pieces. Hence \(A=(K\otimes_k R_0)/(F)\) has dimension \(m\) over \(K\). The Taylor surjection \(A\to K[T]/(T^{m-1})\) leaves a one-dimensional ideal. Its multiplication character gives a second point.
+
+  Indeed, if the character were diagonal, the ideal would be square-zero. Writing \(\delta=1\otimes z-z\otimes1\), one would have \(\delta^m=0\). The natural map from \(R_0\) would coincide with the Taylor map through order \(m-1\) evaluated at \(\delta\), since their difference is a derivation vanishing at \(z\) and \(K/k(z)\) is separable. Then \(F=0\) forces \(\delta^{m-1}=0\), and \(A\) would be generated by \(\delta\) of dimension at most \(m-1\). The second point therefore differs from the diagonal. A nonzero kernel on \(R_0\) would force its image into \(k\) by algebraicity and full constants, contradicting \(\sum a_i\theta(z_i)=0\) for the residual map \(\theta\) with \(\theta(1)=1\) and independent \(a_i\). We obtain a nonidentity \(k\)-embedding of \(K\) into itself. See the \href{../curve/Residual.md}{full residual argument} and \href{../curve/Residual.lean}{its assembly}.
+\end{itemize}
+
+This proves \href{../curve/AdjointExistence.lean}{\texttt{AllChartsLarge}} under the supposed bijection. In particular we may choose the projection to suit the plane equation before using the genus bound.
+
+\section{Constructing two plane numerators}\label{constructing-two-plane-numerators}
+
+Choose \(c\in\mathbb Q\) with the top homogeneous part of \(f\) nonzero at \((-c,1)\), and denote that value by \(\mu\). Put
+
+\[
+ S=x+cy,\quad T=1/S,\quad p(S,W)=f(S-cW,W)/\mu,\quad u=f/\mu,\quad
+ q(W)=p(S,W)-u .
+\]
+
+Here \(p\) is monic in \(W\) of degree \(d=\deg f>0\) and total degree \(d\). We have \(k=\mathbb Q(u)\), \(S\) transcendental over \(k\), \(K=k(S)(y)\) and \(q(y)=0\), \(q'(y)\ne0\). The element \(y\) is integral over \(k[S]\) and \(Ty\) is integral at infinity by the degree bound. \href{../curve/Shear.lean}{Shear} and \href{../curve/ChartFacts.lean}{ChartFacts} establish this chart. Write \(e=[K:k(S)]\) and \(g\ge2\) for its genus.
+
+\subsection{Principal parts and trace}\label{principal-parts-and-trace}
+
+Let \(O\) be the valuation ring at \(T=0\) in \(k(S)\). Let \(R,Z\) be the integral closures of \(k[S],O\) in \(K\), respectively. There exist \(g\) independent \(k\)-linear functionals \(\ell\) on \(K\) killing \(R+Z\). To see this, an integral basis of \(Z\) over \(O\) multiplied by \(S,\ldots,S^n\) gives \(ne\) independent principal parts in \(S^n Z/Z\). The kernel on passing to \(K/(R+Z)\) comes from \(R\cap S^n Z\), contained in \(L(n(S)_\infty)\). Since \(\deg((S)_\infty)=e\), for large \(n\) its dimension is at most \(ne+1-g\) by Riemann--Roch. Constants already die modulo \(Z\), so at least \(g\) dimensions survive. Take dual functionals and extend them. \href{../curve/InfinityLattice.lean}{InfinityLattice} only needs this finite subspace.
+
+For \(z\in R\) form the polynomial
+
+\[
+ M_z(S)=\sum_{j\ge0}\ell(T^{j+1}z)S^j .
+\]
+
+The tail vanishes because \(T^N z\) lies in \(Z\) for all sufficiently large \(N\). Since \(\ell(R)=0\), this construction commutes with multiplication by \(S\). Extend it to a \(k(S)\)-linear map on \(K\). Nondegeneracy of the trace pairing gives \(h\in K\) with \(\operatorname{Tr}(hz)=M_z\) on \(R\). Distinct independent functionals give independent \(h\). Indeed, if the moments vanish, choose \(Q\in k[S]\) nonzero with \(Qz\in R\) for arbitrary \(z\in K\). Divide \(S^N\) by \(Q\) and multiply by \(T^N z\). The remainder term lies in \(Z\) for \(N\) large and the other term is killed by a moment, so \(\ell(z)=0\).
+
+For \(z\in Z\) choose \(Qz\in R\) as above. Then \(\deg M_{Qz}\le\deg Q-2\). Dividing by \(Q\) gives the trace bound. Applying it to \((Ty)^i\in Z\) and using polynomiality for \(y^i\in R\) yields
+
+\[
+ \operatorname{Tr}(hZ)\subseteq T^2 O,\qquad
+ m_i=\operatorname{Tr}(hy^i)\in k[S],\qquad \deg m_i\le i-2.
+\]
+
+Negative degree bounds mean zero. See \href{../curve/Moments.lean}{Moments} and \href{../curve/MomentInjective.lean}{MomentInjective}.
+
+\subsection{Strict inequalities at all branches over infinity}\label{strict-inequalities-at-all-branches-over-infinity}
+
+Use a multiplicative valuation \(v\) on an algebraically closed extension, trivial on \(k\), with \(v(S)>1\). For every \(k(S)\)-embedding \(\sigma\) we have
+
+\[
+ v(S\,\sigma h)<1 .
+\]
+
+Indeed put \(\alpha=Sh\). Then \(\operatorname{Tr}(\alpha Z)\subseteq TO\). Pick an integer \(c_0\) avoiding cancellation for every conjugate so that \(v(\sigma\alpha+c_0)\ge1\). There are finitely many forbidden residues. Both \(z=(\alpha+c_0)^{-1}\) and \(b_0=\alpha z\) are integral at infinity by the bounds on their conjugates. Testing against \(z b_0^n\) shows that all positive power sums of the conjugates of \(b_0\) are strictly small. If any conjugates were units, the recurrence for the unit conjugates alone, counted with embedding multiplicity, given by their product polynomial, whose constant coefficient is a unit, would force the zeroth power sum of the units to be strictly small as well. This contradicts residue characteristic zero. Thus each \(v(\sigma b_0)<1\), giving the claimed inequality. See \href{../curve/TraceBound.lean}{TraceBound} and \href{../curve/StrictTrace.lean}{StrictTrace}.
+
+Write \(q=\sum q_j W^j\). Form the \href{../curve/TraceAdjoint.lean}{trace numerator}
+
+\[
+ B_h(S,W)=\sum_j q_j\sum_{i<j}W^{j-1-i}m_i .
+\]
+
+It has total degree at most \(d-3\), since \(\deg_S q_j\le d-j\). At a root \(r\) of \(q\), the sum over embeddings in the trace is the divided difference of \(q\) at \(r,\sigma y\), weighted by \(\sigma h\). Only \(\sigma y=r\) can contribute. There is at most one such embedding since \(y\) generates over \(k(S)\). Thus \(B_h(S,y)=h q'(y)\) and for every root \(r\) we have \(v(S B_h(S,r))<v(q'(r))\). Here \(q\) is separable because \(u\) is transcendental over \(\mathbb Q(S)\) and the critical values of \(p(S,W)\) are algebraic over that field. This argument also handles any root outside the conjugates of \(y\).
+
+Clear denominators in \(u\) to obtain \(P_h(S,W,U)\in\mathbb Q[S,W,U]\) with \(P_h(S,W,u)=D_h(u)B_h(S,W)\) and \(D_h(u)\ne0\). Every coefficient in \(U\) has the same plane degree bound. The strict inequality persists when \(u\) is replaced by a parameter with transcendental residue over \(\mathbb Q\) and \(S\) by any element with value greater than one. These substitutions embed \(k(S)\) and give value one to \(D_h(u)\). See \href{../curve/ClearAdjoint.lean}{ClearAdjoint}, \href{../curve/GenericEmbedding.lean}{GenericEmbedding} and \href{../curve/GenericTrace.lean}{GenericTrace}.
+
+\subsection{Passing from the generic parameter to rational coefficients}\label{passing-from-the-generic-parameter-to-rational-coefficients}
+
+We need two \textbf{fixed} rational plane polynomials that work for both branch fibres. Simply specializing a generic numerator could give a different polynomial on each fibre. The following argument extracts coefficients that work simultaneously.
+
+Now start with \textbf{any} ambient valuation trivial on \(\mathbb Q\) with \(v(S)>1\). It may be nontrivial on the original \(k\) at a branch fibre. Write \(q_A(W)=p(S,W)-A\). Exclude from \(\mathbb Q\) the zeros of the leading coefficient in \(S\) of
+
+\[
+ \operatorname{Res}_W(\partial_W p,p-U).
+\]
+
+The resultant is nonzero since a generic parameter avoids the critical values. For a remaining \(A\), if \(v(S)>1\), every critical point \(z\) satisfies \(v(q_A(z))\ge1\). Otherwise \(p(S,z)\) would have the same residue as \(A\), making the leading coefficient a unit and preventing the resultant from vanishing there. This \href{../curve/CriticalValues.lean}{certificate} is independent of the valuation.
+
+Extend the valued field to an algebraically closed one with a parameter \(\xi\) of transcendental residue, preserving comparisons on the original field. For each integer \(i\ge0\), mapping \(u\) to \(\xi+i\) gives a fresh copy of \(\mathbb Q(u)\) on which the extended valuation is trivial. Thus the strict estimate holds for \(P_h(S,W,\xi+i)\) on the fibre \(q_{\xi+i}\). Transfer the estimate to \(q_A\). For \(r\) a root of \(q_A\) and \(w\) a root of \(q_{\xi+i}\),
+
+\[
+ v(q_{\xi+i}(r))=v(q_A(w))=1
+ \ \le\ v(q_A'(r))\,v(w-r).
+\]
+
+To see the inequality, take the closest point to \(r\) among \(w\) and the critical points. On the ball of that radius, factoring the derivative bounds the Taylor coefficients of \(q_A\) by the linear term after scaling by radius. All positive integers are units. At the chosen point the value of \(q_A\) is at least one. The inequality follows. Now Lagrange interpolation at the roots \(w\) gives the strict estimate at \(r\) term by term. For interpolation in \(U\) at sufficiently many \(\xi+i\), the Lagrange basis polynomials have integral coefficients because the nodes are integral and their differences are units. Even if the values being interpolated are large, integral linear combinations preserve a common strict upper bound on their valuations. Thus every coefficient of \(P_h\) in \(U\) satisfies the same strict estimate on \(q_A\). See \href{../curve/GenericExtension.lean}{GenericExtension}, \href{../curve/Transfer.lean}{Transfer}, \href{../curve/Parameter.lean}{Parameter} and \href{../curve/PencilTransfer.lean}{PencilTransfer}.
+
+These coefficients, taken over the independent \(h\), cannot lie on one rational line. Evaluating at \(W=y,U=u\) would put all \(D_h(u)h q'(y)\) on one \(k\)-line, contradicting independence and \(g\ge2\). \href{../curve/RationalLift.lean}{RationalLift} extracts two nonproportional coefficients. Undo the shear to obtain \(P,Q\in\mathbb Q[X,Y]\) of degree at most \(d-3\), with \(P\ne0\). By \href{../SmallRatio.lean}{SmallRatio}, \(Q/P\notin k\). Indeed, if the ratio were a reduced rational function of \(f\), the coprime numerator and denominator in \(f\) would divide \(Q,P\) respectively and hence would be constant by degree.
+
+\section{Three regular forms on the surface}\label{three-regular-forms-on-the-surface}
+
+Choose distinct \(a,b\in\mathbb Q\) such that \(a/\mu,b/\mu\) pass the infinity certificate and both affine fibres are smooth. The \href{../curve/Critical.lean}{affine certificate} follows because \(f\) is algebraic over \(\mathbb Q\) modulo every prime containing both partial derivatives. Otherwise a derivation taking \(f\) to 1 would contradict the chain rule. If the ideal of partials missed every nonzero polynomial in \(f\), a prime over the ideal disjoint from that multiplicative set would contradict this algebraicity. Thus the ideal contains some nonzero polynomial in \(f\). Outside its finitely many roots, \(f-a,f_x,f_y\) generate the unit ideal, and likewise for \(b\).
+
+Take a \href{../Adjoints.lean}{smooth projective integral model} of \(E\). Its dimension is two by transcendence degree. On it consider
+
+\[
+ \omega_j(H)=\frac{t^j}{f-a}\,H(x,y)\,dx\wedge dy,\qquad
+ H\in\{P,Q\},\quad j=1,2 .
+\]
+
+Check regularity at each codimension-one local ring. If \(t\) has a pole, exchange \(a,b\), replace \(t\) by \(1/t\) and \(j\) by \(4-j\), and change the sign. Thus we may use an integral parameter and \(1\le j<4\).
+
+\begin{itemize}
+\item
+  \textbf{Both coordinates integral.} The affine identity expresses the volume form in terms of \((f-a)dx\wedge dy\), \(df\wedge dy\) and \(dx\wedge df\) with integral coefficients. The equation \(f-a=(b-f)t^4\) gives \(t\,df/(f-a)=4(b-f)\,dt/(b-a)\). This cancels the pole. See \href{../curve/Affine.lean}{Affine} and \href{../curve/Branch.lean}{Branch}.
+\item
+  \textbf{A coordinate has a pole.} Write \(J(g,h)\) for the coefficient of \(dg\wedge dh\) in a local generator of the canonical line, and \(\pi\) for a uniformizer. This alternating biderivation is integral on integral pairs. We have \(J(x,y)=J(S,y)\). The derivation \(\partial=(\pi/S)J(S,-)\) kills \(\mathbb Q[S]\) and satisfies \(v(\partial z)\le v(z)\) by expansion into units and powers of \(\pi\). See \href{../curve/StalkJacobian.lean}{StalkJacobian} and \href{../curve/TaylorOrder.lean}{TaylorOrder}.
+
+  If \(v(S)\le1\), then \(v(y)>1\). Monicity and the degree bound give \(v(SyH/(f-a))<1\), so \(v(\pi J(S,y)H/(f-a))<1\). If \(v(S)>1\), split \(q_{a/\mu}\) over a valued extension. For each root \(r\) we have \(v(\partial y)\le v(y-r)\). Indeed, successive differentiation bounds the \(n\)-th Taylor coefficient at \(y\) times \(v(\partial y)^n\) in value by \(v(q_{a/\mu}(y))\). A closer root would contradict dominance of the constant term. This uses the derivation on the original field only.
+
+  Using \(f-a=\mu q_{a/\mu}(y)\), expand \(H/(f-a)\) in partial fractions in \(y\) in the sheared coordinates. Its coefficient at each \(1/(y-r)\), multiplied by \(S\), has value strictly below one by the transferred inequality, with \(\mu\) a unit. Multiplying by \(\pi J(S,y)=S\partial y\) therefore gives value strictly below one. Descend the comparison to the original discrete valuation ring to conclude \(v(J(S,y)H/(f-a))\le1\). See \href{../curve/StrictInfinity.lean}{StrictInfinity}, \href{../curve/PoleTest.lean}{PoleTest} and \href{../curve/InfinityTest.lean}{InfinityTest}.
+\end{itemize}
+
+The \href{../Poles.lean}{codimension-one criterion} now gives regular canonical sections. The first form \(\omega_1(P)\) is nonzero since \(x,y\) form a transcendence basis in characteristic zero. Dividing \(\omega_2(P)\) and \(\omega_1(Q)\) by it gives \(t\) and \(Q/P\). These are algebraically independent over \(\mathbb Q\) because \(Q/P\notin k\), \(k\) is relatively algebraically closed in \(K\), and \(\mathbb Q(t)/k\) is algebraic. The \href{../Surface.lean}{canonical ratios criterion} gives general type. The density contradiction above completes the proof.
+
+\clearpage The formal composition is \href{../curve/AdjointExistence.lean}{\texttt{geometry\_of\_adjoint\_existence}}, \href{../curve/NoPairing.lean}{\texttt{adjoint\_existence} and \texttt{no\_pairing}}, then \href{../curve/ExactRoot.lean}{\texttt{OMA.disproof}}. This discharges the geometric implication for fibre bound one directly. It makes no assertion about the full bounded-section conjecture of the archived reduction.\section{What the formal proof establishes}
+The root in \href{../curve/ExactRoot.lean}{ExactRoot.lean} is
+\[
+ \neg \exists f\in\mathbb Q[X,Y],\quad
+ ((x,y)\longmapsto f(x,y)):\mathbb Q^2\to\mathbb Q\ \text{is bijective}.
+\]
+The type is taken directly from the question. The proof in
+\href{../curve/NoPairing.lean}{NoPairing.lean} is built independently of
+the question file. The negation of existence of an \emph{injection}
+would be a different assertion. Here surjectivity supplies inverse
+pairs at the sampled parameters.
+
+\subsection{Attribution}
+\href{https://mathoverflow.net/q/21003}{Z.H. asked the question}.
+The target uses the ordered-pair formalization by
+\href{https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/statements/mo-21003.lean}{@keiichisince1986-bot}.
+
+Giulio Bresciani proved the mathematical implication in
+\emph{A higher dimensional Hilbert irreducibility theorem},
+\href{https://doi.org/10.1353/ajm.2025.a961346}{American Journal of Mathematics
+147 (2025), 779--794}, Theorem B (Theorem C in arXiv v3).
+Bresciani builds on Terence Tao's discussion and credits Will Sawin
+and Hector Pasten. Artus KG's Serious Integers
+\href{https://github.com/artuskg/serious-integers-public/blob/b33710ac453c3947fd28f4c638619983c1bc6144/attacks/lean_direct/DirectArrow_W12_FueterPolya_4of5_And_ShearReduction.lean\#L184-L346}{W12} inspired the obstruction to a rational section.
+An earlier version of our proof adapted its comparison of the rows
+\(x=0\) and \(x=1\). The revised implementation uses the cofinite
+evaluation map and compares two diagonals. The project also
+\href{https://github.com/artuskg/serious-integers-public/blob/b33710ac453c3947fd28f4c638619983c1bc6144/attacks/wave-20/astra63_w20_trusted_imports_closer2_r2_fueter_szpiro_torsion_lean.md\#L297}{describes the implication using the OpenAI release in Wave 20}.
+Here the case of fibre bound one is implemented by constructing
+the fourth-power cover and the required canonical sections.
+
+The proof uses \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Main.lean}{OpenAI's proved strong Bombieri--Lang theorem, its setup}, geometry library
+and Hilbert sampling, and
+\href{https://github.com/vaca22/riemann-roch-function-fields/tree/dbca5beed1da77e2ecd1eec207d0451fa57e8aa6}{Guanghao Li's Riemann--Roch formalization}.
+See the accompanying \href{../Sources.md}{source notes} for precise dependencies.
+
+\subsection{Verification}
+The Lean 4.34.1 replay from an empty kernel and the independent Rust
+checker Nanoda accepted the proof. The only axioms were
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The complete theorem type matched the negation defined in a separate
+Mathlib-only file. The admitted statement body was absent from the
+dependency closure. The \href{../VERIFY.md}{verification guide} gives
+reproduction instructions and trust limits.
+\end{document}

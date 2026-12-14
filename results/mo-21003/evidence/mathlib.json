@@ -1,0 +1,37 @@
+{
+  "Mathlib_olean": "14aeb8d4c69f45d6d9a29adf04bb5fa23de9a50e1ca7afe3e26316abc69146fe",
+  "mathlib": {
+    "end": "4b08a979e3d241c40b641a60885b9ef08a98f12ddc1f662660edf11c3953b34b",
+    "end_utc": "2026-12-14T21:02:53.528224+00:00",
+    "exit": 0,
+    "id": "cleanML02",
+    "log": "60456582e52d3a4537b55e54289718c22dc523d76851842c1263adcb11d50513",
+    "plan": "d1313ff21da339f53c3abd727397353488d6eaabc40a3497205b13827fb01130",
+    "start": "dcc76993c0d069d59ad7e118235dad97616c63994627b8131b57e850223f4bad",
+    "start_utc": "2026-12-14T19:25:57.673645+00:00"
+  },
+  "module_groups": {
+    "Aesop": 132,
+    "Batteries": 192,
+    "ImportGraph": 10,
+    "LeanSearchClient": 4,
+    "Mathlib": 8530,
+    "Plausible": 13,
+    "ProofWidgets": 13,
+    "Qq": 14
+  },
+  "modules": 8908,
+  "object_inventory": "70959cfc99ad49e43ffc3eab985c00afc6f28431ec74935d6dd7e54ea23bc3b4",
+  "objects": 44540,
+  "packages": {
+    "end": "a462e486a43926195f006c4feab82761582a053572b2b002eb7dff7f55080bf6",
+    "end_utc": "2026-12-14T19:24:58.649227+00:00",
+    "exit": 0,
+    "id": "cleanSources",
+    "log": "f4fe9a497bd922b13184bab17acefe2165c1696a32d214094dc8e2fda78a7e52",
+    "plan": "324381aa8a2363761430007fc478be2de266822a7e63d3f5fb7632619a5ba8b3",
+    "start": "4bd2c96d61b340f9fb144f0e3a16ab0d0d4f0b2ce09d53783a084a5c51d96006",
+    "start_utc": "2026-12-14T19:24:45.677223+00:00"
+  },
+  "source_inventory": "0ef125db8ce9e309fca60fc96e60fd77912de0561822e8160a3eafdfeea21c9c"
+}

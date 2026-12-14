@@ -1,0 +1,835 @@
+theorem OMA.disproof :
+  Not
+    (Exists
+      (fun (f : MvPolynomial (Fin (OfNat.ofNat 2)) Rat) =>
+      Function.Bijective
+        (fun (p : Prod Rat Rat) =>
+        DFunLike.coe (MvPolynomial.eval (Matrix.vecCons (Prod.fst p) (Matrix.vecCons (Prod.snd p) Matrix.vecEmpty)))
+          f))) :=
+  _
+
+def MO21003.RemainingGeometry :
+  Sort 0 :=
+  forall (f : MO21003.Binary),
+  (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c)) → MO21003.Primitive f → MO21003.GeometricFibre f →
+  MO21003.NoLowProjection f → Not (MO21003.AlternatePoint f) → Exists
+    (fun (a : Rat) =>
+    Exists (fun (b : Rat) => And (Ne a b) (MO21003.CoverWitness f (MO21003.cover a b (OfNat.ofNat 4)))))
+
+theorem MO21003.constraints :
+  forall {f : MO21003.Binary},
+  Function.Bijective (MO21003.atPair f) → And (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c))
+    (And (MO21003.Primitive f)
+      (And (MO21003.GeometricFibre f)
+        (And (MO21003.NoLowProjection f)
+          (And (Not (MO21003.AlternatePoint f))
+            (forall (a b : Rat), Ne a b → Not (MO21003.CoverWitness f (MO21003.cover a b (OfNat.ofNat 4)))))))) :=
+  _
+
+theorem MO21003.weakBombieriLangRat : MO21003.WeakBombieriLangRat := _
+
+theorem OAI.NumberTheory.Vojta.geometric_and_arithmetic_setup : OAI.NumberTheory.Vojta.Setup := _
+
+theorem OAI.NumberTheory.Vojta.strong_bombieri_lang :
+  forall {K : Type 0} [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.5 : Field K]
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.8 : CharZero K],
+  IntermediateField.FG Top.top → (forall {X : AlgebraicGeometry.Scheme}
+    (π : Quiver.Hom X (OAI.NumberTheory.Vojta.sp K))
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.30 : AlgebraicGeometry.GeometricallyIntegral π],
+  OAI.NumberTheory.Vojta.Projective π → (forall (D :
+      Set
+        (TopCat.carrier
+          (AlgebraicGeometry.PresheafedSpace.carrier
+            (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+              (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+                (AlgebraicGeometry.Scheme.toLocallyRingedSpace X)))))) (hD : IsClosed D),
+  Ne D Set.univ → OAI.NumberTheory.Vojta.Pair π D → (forall {K' : Type 0}
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.51 : Field K']
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.54 : Algebra K K'],
+  IntermediateField.FG Top.top → (let good :
+    Set
+      (TopCat.carrier
+        (AlgebraicGeometry.PresheafedSpace.carrier
+          (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+            (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+              (AlgebraicGeometry.Scheme.toLocallyRingedSpace X))))) :=
+    Compl.compl (OAI.NumberTheory.Vojta.E π D);
+  let incl : Quiver.Hom (OAI.NumberTheory.Vojta.sp K') (OAI.NumberTheory.Vojta.sp K) :=
+    OAI.NumberTheory.Vojta.spMap (Algebra.algebraMap K K');
+  And
+    (Eq D EmptyCollection.emptyCollection → Set.Finite
+      (Set.ofPred
+        (fun (x : Quiver.Hom (OAI.NumberTheory.Vojta.sp K') X) =>
+        And (Eq (CategoryTheory.CategoryStruct.comp x π) incl)
+          (LE.le
+            (Set.range
+              (DFunLike.coe
+                (CategoryTheory.ConcreteCategory.hom
+                  (AlgebraicGeometry.PresheafedSpace.Hom.base
+                    (AlgebraicGeometry.LocallyRingedSpace.Hom.toHom (AlgebraicGeometry.Scheme.Hom.toLRSHom' x))))))
+            good))))
+    (forall {A : Type 0} [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.130 : CommRing A]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.133 : Algebra.FiniteType Int A]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.139 : Algebra A K']
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.143 : IsFractionRing A K']
+      {M : AlgebraicGeometry.Scheme} (m : Quiver.Hom M (OAI.NumberTheory.Vojta.sp A))
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.154 : AlgebraicGeometry.IsSeparated m]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.157 : AlgebraicGeometry.LocallyOfFiniteType m]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.160 : AlgebraicGeometry.QuasiCompact m],
+    let generic : Quiver.Hom (OAI.NumberTheory.Vojta.sp K') (OAI.NumberTheory.Vojta.sp A) :=
+      OAI.NumberTheory.Vojta.spMap (Algebra.algebraMap A K');
+    let W : AlgebraicGeometry.Scheme.Opens X := TopologicalSpace.Opens.mk (Compl.compl D) _;
+    forall (e :
+        CategoryTheory.Iso (CategoryTheory.Limits.pullback m generic)
+          (CategoryTheory.Limits.pullback (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Scheme.Opens.ι W) π)
+            incl)),
+    Eq
+        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Iso.hom e)
+          (CategoryTheory.Limits.pullback.snd
+            (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Scheme.Opens.ι W) π) incl))
+        (CategoryTheory.Limits.pullback.snd m generic) →
+    Set.Finite
+      (Set.ofPred
+        (fun (s : OAI.NumberTheory.Vojta.sectionsOf m) =>
+        LE.le
+          (Set.range
+            (DFunLike.coe
+              (CategoryTheory.ConcreteCategory.hom
+                (AlgebraicGeometry.PresheafedSpace.Hom.base
+                  (AlgebraicGeometry.LocallyRingedSpace.Hom.toHom
+                    (AlgebraicGeometry.Scheme.Hom.toLRSHom'
+                      (CategoryTheory.CategoryStruct.comp (OAI.NumberTheory.Vojta.sectionBC s generic)
+                        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Iso.hom e)
+                          (CategoryTheory.CategoryStruct.comp
+                            (CategoryTheory.Limits.pullback.fst
+                              (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Scheme.Opens.ι W) π) incl)
+                            (AlgebraicGeometry.Scheme.Opens.ι W)))))))))) good))))))) :=
+  _
+
+def OAI.NumberTheory.Transcendence.PeriodRelations.Hilbert.Univariate.sample :
+  OAI.NumberTheory.Transcendence.PeriodRelations.Hilbert.Sample (Polynomial Rat) :=
+  OAI.NumberTheory.Transcendence.PeriodRelations.Hilbert.Sample.mk
+    OAI.NumberTheory.Transcendence.PeriodRelations.Hilbert.Univariate.Index
+    OAI.NumberTheory.Transcendence.PeriodRelations.Hilbert.Univariate.u
+    OAI.NumberTheory.Transcendence.PeriodRelations.Hilbert.Univariate.evalQ _ _
+
+theorem FunctionField.Chart.riemann_roch.{u_1 u_2} (k : Type u_1) (K : Type u_2) :
+  forall [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.4 : Field k]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.7 : Field K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.10 : Algebra k K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.14 : Algebra (Polynomial k) K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.21 : Algebra (RatFunc k) K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.28 : IsScalarTower k (Polynomial k) K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.36 :
+      IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.47 : FunctionField k K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.51 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.RiemannRoch.RiemannRochTheorem.Basic.1470664547._hygCtx._hyg.58 : FunctionField.IsFullConstantField k K]
+    {W : FunctionField.Chart.DivisorA k K},
+  FunctionField.Chart.IsCanonical k K W → (forall (D : FunctionField.Chart.DivisorA k K),
+  Eq (Nat.cast (FunctionField.Chart.ell k K D))
+    (HAdd.hAdd
+      (HSub.hSub (HAdd.hAdd (FunctionField.Chart.deg k K D) (OfNat.ofNat 1)) (Nat.cast (FunctionField.Chart.genus k K)))
+      (Nat.cast (FunctionField.Chart.ell k K (HSub.hSub W D))))) :=
+  _
+
+theorem FunctionField.Chart.finrankAdjoin_le_deg_polar.{u_1 u_2} (k : Type u_1) (K : Type u_2) :
+  forall [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.4 : Field k]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.7 : Field K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.10 : Algebra k K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.14 : Algebra (Polynomial k) K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.21 : Algebra (RatFunc k) K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.28 : IsScalarTower k (Polynomial k) K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.36 : IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.47 : FunctionField k K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.51 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.RiemannRoch.Genus.Polar.1466340031._hygCtx._hyg.58 : FunctionField.IsFullConstantField k K] {x : K},
+  Not (IsAlgebraic k x) → LE.le
+    (Nat.cast
+      (Module.finrank (Subtype (fun (x : K) => Membership.mem (FunctionField.Chart.rationalSubfield k K x) x)) K))
+    (FunctionField.Chart.deg k K (FunctionField.Chart.polarDivisor k K x)) :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.FieldDerivation.derivation_of_independent.{u_2 u_3 u_4} :
+  forall {K : Type u_2} {E : Type u_3}
+    [inst._@.OAI.NumberTheory.Transcendence.Shared.FieldDerivation.4102015032._hygCtx._hyg.8 : Field K]
+    [inst._@.OAI.NumberTheory.Transcendence.Shared.FieldDerivation.4102015032._hygCtx._hyg.11 : Field E]
+    [inst._@.OAI.NumberTheory.Transcendence.Shared.FieldDerivation.4102015032._hygCtx._hyg.14 : Algebra K E]
+    [inst._@.OAI.NumberTheory.Transcendence.Shared.FieldDerivation.4102015032._hygCtx._hyg.18 : CharZero E]
+    {ι : Type u_4} {x : ι → E},
+  AlgebraicIndependent K x → (forall (v : ι → E),
+  Exists (fun (D : Derivation K E E) => forall (i : ι), Eq (DFunLike.coe D (x i)) (v i))) :=
+  _
+
+theorem MO21003.no_pairing :
+  Not
+    (Exists
+      (fun (f : MvPolynomial (Fin (OfNat.ofNat 2)) Rat) =>
+      Function.Bijective
+        (fun (p : Prod Rat Rat) =>
+        DFunLike.coe (MvPolynomial.eval (Matrix.vecCons (Prod.fst p) (Matrix.vecCons (Prod.snd p) Matrix.vecEmpty)))
+          f))) :=
+  _
+
+theorem MO21003.adjoint_existence : MO21003.AdjointExistence := _
+
+theorem MO21003.two_generic_adjoints :
+  forall {k K : Type 0} [inst._@.RationalLift.389153329._hygCtx._hyg.4 : Field k]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.7 : CharZero k]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.10 : Field K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.13 : Algebra k K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.17 : Algebra (RatFunc k) K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.24 : IsScalarTower k (RatFunc k) K] {p : Polynomial (Polynomial Rat)}
+    {u : k} {y : K} [inst._@.RationalLift.389153329._hygCtx._hyg.43 : FiniteDimensional (RatFunc k) K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.50 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.57 : Algebra (Polynomial k) K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.64 : IsScalarTower k (Polynomial k) K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.72 : IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.RationalLift.389153329._hygCtx._hyg.83 : FunctionField.IsFullConstantField k K],
+  Transcendental Rat u → Eq (IntermediateField.adjoin Rat (Singleton.singleton u)) Top.top → Polynomial.Monic p →
+  LT.lt (OfNat.ofNat 0) (Polynomial.natDegree p) → MO21003.PlaneDegreeLE p (Polynomial.natDegree p) → Eq
+      (DFunLike.coe (Polynomial.aeval y) (MO21003.chartQ p u)) (OfNat.ofNat 0) →
+  Eq (IntermediateField.adjoin (RatFunc k) (Singleton.singleton y)) Top.top → Membership.mem
+      (FunctionField.ringOfIntegers k K) y →
+  Membership.mem (FunctionField.Chart.infiniteIntegers k K) (HMul.hMul (FunctionField.Chart.tK k K) y) → Ne
+      (DFunLike.coe (Polynomial.aeval y) (DFunLike.coe Polynomial.derivative (MO21003.chartQ p u))) (OfNat.ofNat 0) →
+  LE.le (OfNat.ofNat 2) (FunctionField.Chart.genus k K) → Exists
+    (fun (Q : Polynomial (Polynomial (Polynomial Rat))) =>
+    Exists
+      (fun (R : Polynomial (Polynomial (Polynomial Rat))) =>
+      Exists
+        (fun (i : Nat) =>
+        Exists
+          (fun (j : Nat) =>
+          And (MO21003.GenericAdjoint p Q)
+            (And (MO21003.GenericAdjoint p R)
+              (And (MO21003.LiftBound Q (Polynomial.natDegree p))
+                (And (MO21003.LiftBound R (Polynomial.natDegree p))
+                  (And (Ne (DFunLike.coe (Polynomial.coeff Q) i) (OfNat.ofNat 0))
+                    (forall (a : Rat),
+                    Ne (DFunLike.coe (Polynomial.coeff R) j)
+                      (HMul.hMul (DFunLike.coe (Algebra.algebraMap Rat (Polynomial (Polynomial Rat))) a)
+                        (DFunLike.coe (Polynomial.coeff Q) i))))))))))) :=
+  _
+
+theorem MO21003.generic_of_trace :
+  forall {k : Type 0} [inst._@.GenericTrace.1093772198._hygCtx._hyg.5 : Field k]
+    [inst._@.GenericTrace.1093772198._hygCtx._hyg.8 : CharZero k] {p : Polynomial (Polynomial Rat)} {u : k} {K : Type 0}
+    [inst._@.GenericTrace.1093772198._hygCtx._hyg.34 : Field K]
+    [inst._@.GenericTrace.1093772198._hygCtx._hyg.37 : Algebra (RatFunc k) K]
+    [inst._@.GenericTrace.1093772198._hygCtx._hyg.44 : FiniteDimensional (RatFunc k) K]
+    [inst._@.GenericTrace.1093772198._hygCtx._hyg.51 : Algebra.IsSeparable (RatFunc k) K] {y h : K},
+  Transcendental Rat u → Eq (IntermediateField.adjoin Rat (Singleton.singleton u)) Top.top → Polynomial.Monic p →
+  LT.lt (OfNat.ofNat 0) (Polynomial.natDegree p) → Eq (DFunLike.coe (Polynomial.aeval y) (MO21003.chartQ p u))
+      (OfNat.ofNat 0) →
+  Eq (IntermediateField.adjoin (RatFunc k) (Singleton.singleton y)) Top.top → MO21003.InfinityLattice.AtInfinity k K
+      h →
+  (forall {B : Polynomial (Polynomial k)},
+  MO21003.AdjointBound B (Polynomial.natDegree p) → Eq
+      (Polynomial.map (Algebra.algebraMap (Polynomial k) (RatFunc k)) B)
+      (MO21003.traceAdjoint (MO21003.chartQ p u)
+        (fun (i : Nat) => DFunLike.coe (Algebra.trace (RatFunc k) K) (HMul.hMul h (HPow.hPow y i)))) →
+  (forall {Q : Polynomial (Polynomial (Polynomial Rat))} {d : k},
+  Ne d (OfNat.ofNat 0) → Eq (DFunLike.coe (MO21003.liftParameter u) Q)
+      (HMul.hMul (DFunLike.coe Polynomial.C (DFunLike.coe Polynomial.C d)) B) →
+  MO21003.GenericAdjoint p Q)) :=
+  _
+
+theorem MO21003.InfinityLattice.trace_family.{u_1 u_2} (k : Type u_1) (K : Type u_2) :
+  forall [inst._@.MomentInjective.574811387._hygCtx._hyg.4 : Field k]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.7 : Field K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.10 : Algebra k K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.14 : Algebra (Polynomial k) K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.21 : Algebra (RatFunc k) K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.28 : IsScalarTower k (Polynomial k) K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.36 : IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.47 : FunctionField k K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.51 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.MomentInjective.574811387._hygCtx._hyg.58 : FunctionField.IsFullConstantField k K] {y : K},
+  Membership.mem (FunctionField.ringOfIntegers k K) y → Membership.mem (FunctionField.Chart.infiniteIntegers k K)
+      (HMul.hMul (FunctionField.Chart.tK k K) y) →
+  Exists
+    (fun (h : Fin (FunctionField.Chart.genus k K) → K) =>
+    And (LinearIndependent k h)
+      (forall (b : Fin (FunctionField.Chart.genus k K)),
+      And (MO21003.InfinityLattice.AtInfinity k K (h b))
+        (forall (i : Nat),
+        Exists
+          (fun (p : Polynomial k) =>
+          And
+            (Eq (DFunLike.coe (Algebra.trace (RatFunc k) K) (HMul.hMul (h b) (HPow.hPow y i)))
+              (DFunLike.coe (Algebra.algebraMap (Polynomial k) (RatFunc k)) p))
+            (forall (j : Nat),
+            LE.le i (HAdd.hAdd j (OfNat.ofNat 1)) → Eq (DFunLike.coe (Polynomial.coeff p) j) (OfNat.ofNat 0)))))) :=
+  _
+
+theorem MO21003.InfinityLattice.strict_of_trace.{u_1 u_2 u_3 u_4} (k : Type u_1) :
+  forall [inst._@.StrictTrace.683087424._hygCtx._hyg.3 : Field k] {K : Type u_2} {L : Type u_3} {Γ : Type u_4}
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.9 : Field K] [inst._@.StrictTrace.683087424._hygCtx._hyg.12 : Field L]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.15 : LinearOrderedCommGroupWithZero Γ]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.18 : Algebra (RatFunc k) L]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.25 : Algebra (RatFunc k) K]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.32 : CharZero k]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.35 : FiniteDimensional (RatFunc k) K]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.42 : IsAlgClosed L]
+    [inst._@.StrictTrace.683087424._hygCtx._hyg.45 : Algebra.IsSeparable (RatFunc k) K] (v : Valuation L Γ),
+  (forall (c : k),
+    Ne c (OfNat.ofNat 0) → Eq
+      (DFunLike.coe v (DFunLike.coe (Algebra.algebraMap (RatFunc k) L) (DFunLike.coe RatFunc.C c))) (OfNat.ofNat 1)) →
+  LT.lt (OfNat.ofNat 1) (DFunLike.coe v (DFunLike.coe (Algebra.algebraMap (RatFunc k) L) RatFunc.X)) → (forall {h :
+      K},
+  MO21003.InfinityLattice.AtInfinity k K h → (forall {q : Polynomial (RatFunc k)} {y : K},
+  Eq (DFunLike.coe (Polynomial.aeval y) q) (OfNat.ofNat 0) → Eq
+      (IntermediateField.adjoin (RatFunc k) (Singleton.singleton y)) Top.top →
+  Polynomial.Separable (Polynomial.map (Algebra.algebraMap (RatFunc k) L) q) → MO21003.StrictAdjoint v
+    (DFunLike.coe (Algebra.algebraMap (RatFunc k) L) RatFunc.X)
+    (Polynomial.map (Algebra.algebraMap (RatFunc k) L)
+      (MO21003.traceAdjoint q
+        (fun (i : Nat) => DFunLike.coe (Algebra.trace (RatFunc k) K) (HMul.hMul h (HPow.hPow y i)))))
+    (Polynomial.map (Algebra.algebraMap (RatFunc k) L) q))) :=
+  _
+
+theorem MO21003.StrictAdjoint.transfer.{u_1 u_2} :
+  forall {K : Type u_1} {Γ : Type u_2} [inst._@.Transfer.3313736518._hygCtx._hyg.4 : Field K]
+    [inst._@.Transfer.3313736518._hygCtx._hyg.7 : LinearOrderedCommGroupWithZero Γ] (v : Valuation K Γ),
+  (forall (n : Nat), LT.lt (OfNat.ofNat 0) n → Eq (DFunLike.coe v (Nat.cast n)) (OfNat.ofNat 1)) → (forall {s c : K}
+    {P p q : Polynomial K},
+  MO21003.StrictAdjoint v s P p → Polynomial.Splits p → Polynomial.Monic p → Polynomial.Separable p → LT.lt
+      (Polynomial.degree P) (Polynomial.degree p) →
+  Eq q (HSub.hSub p (DFunLike.coe Polynomial.C c)) → Polynomial.Splits (DFunLike.coe Polynomial.derivative q) →
+  (forall (a : K),
+    Eq (Polynomial.eval a (DFunLike.coe Polynomial.derivative q)) (OfNat.ofNat 0) → LE.le (DFunLike.coe v c)
+      (DFunLike.coe v (Polynomial.eval a q))) →
+  MO21003.StrictAdjoint v s P q) :=
+  _
+
+theorem MO21003.rationalAdjoints_of_generic_coefficients :
+  forall {f : MO21003.Binary} {c μ : Rat},
+  Ne μ (OfNat.ofNat 0) → (forall {p : Polynomial (Polynomial Rat)},
+  Polynomial.Monic p → Eq (Polynomial.natDegree p) (MvPolynomial.totalDegree f) → Eq
+      (DFunLike.coe (MO21003.shear c) f) (HMul.hMul (DFunLike.coe Polynomial.C (DFunLike.coe Polynomial.C μ)) p) →
+  (forall {Q R : Polynomial (Polynomial (Polynomial Rat))},
+  MO21003.GenericAdjoint p Q → MO21003.GenericAdjoint p R → MO21003.LiftBound Q (Polynomial.natDegree p) →
+  MO21003.LiftBound R (Polynomial.natDegree p) → (forall {i j : Nat},
+  Ne (DFunLike.coe (Polynomial.coeff Q) i) (OfNat.ofNat 0) → (forall (a : Rat),
+    Ne (DFunLike.coe (Polynomial.coeff R) j)
+      (HMul.hMul (DFunLike.coe (Algebra.algebraMap Rat (Polynomial (Polynomial Rat))) a)
+        (DFunLike.coe (Polynomial.coeff Q) i))) →
+  MO21003.RationalAdjoints f))) :=
+  _
+
+def MO21003.AdjointExistence :
+  Sort 0 :=
+  forall (f : MO21003.Binary),
+  (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c)) → MO21003.Primitive f → MO21003.GeometricFibre f →
+  MO21003.AllChartsLarge f → MO21003.RationalAdjoints f
+
+def MO21003.AllChartsLarge (f : MO21003.Binary) : Sort 0 :=
+  forall [inst._@.AdjointExistence.2515029593._hygCtx._hyg.14 :
+      Algebra (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.24 :
+      Algebra (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.34 :
+      IsScalarTower (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.48 :
+      IsScalarTower (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)))
+        (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.65 :
+      IsScalarTower (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.79 :
+      FunctionField (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.86 :
+      Algebra.IsSeparable (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.AdjointExistence.2515029593._hygCtx._hyg.96 :
+      FunctionField.IsFullConstantField (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        MO21003.K2],
+  LE.le (OfNat.ofNat 2)
+    (FunctionField.Chart.genus (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2)
+
+def MO21003.RationalAdjoints (f : MO21003.Binary) : Sort 0 :=
+  Exists
+    (fun (p : MO21003.Binary) =>
+    Exists
+      (fun (q : MO21003.Binary) =>
+      And (Ne p (OfNat.ofNat 0))
+        (And (LT.lt (MvPolynomial.totalDegree p) (MvPolynomial.totalDegree f))
+          (And (LT.lt (MvPolynomial.totalDegree q) (MvPolynomial.totalDegree f))
+            (And (forall (c : Rat), Ne q (HMul.hMul (DFunLike.coe MvPolynomial.C c) p))
+              (Filter.Eventually (fun (a : Rat) => And (MO21003.AtInfinity f p a) (MO21003.AtInfinity f q a))
+                Filter.cofinite))))))
+
+def MO21003.AtInfinity (f p : MO21003.Binary) (a._@._internal._hyg.0 : Rat) : Sort 0 :=
+  forall (K Γ : Type 0) [inst._@.InfinityTest.4229635924._hygCtx._hyg.12 : Field K]
+    [inst._@.InfinityTest.4229635924._hygCtx._hyg.15 : Algebra Rat K]
+    [inst._@.InfinityTest.4229635924._hygCtx._hyg.21 : LinearOrderedCommGroupWithZero Γ] (V : Valuation K Γ)
+    (ρ : RingHom MO21003.Binary K),
+  Function.Injective (DFunLike.coe ρ) → (forall (n : Nat),
+    Ne n (OfNat.ofNat 0) → Eq (DFunLike.coe V (Nat.cast n)) (OfNat.ofNat 1)) →
+  Not
+      (And (LE.le (DFunLike.coe V (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 0)))) (OfNat.ofNat 1))
+        (LE.le (DFunLike.coe V (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 1)))) (OfNat.ofNat 1))) →
+  MO21003.PoleTest V (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 0)))
+    (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 1)))
+    (HDiv.hDiv (DFunLike.coe ρ p) (DFunLike.coe ρ (HSub.hSub f (DFunLike.coe MvPolynomial.C a._@._internal._hyg.0))))
+
+def MO21003.PoleTest :
+  forall {K Γ : Type 0} [inst._@.PoleTest.319991818._hygCtx._hyg.4 : Field K]
+    [inst._@.PoleTest.319991818._hygCtx._hyg.7 : Algebra Rat K]
+    [inst._@.PoleTest.319991818._hygCtx._hyg.13 : LinearOrderedCommGroupWithZero Γ],
+  Valuation K Γ → K → K → K → Sort 0 :=
+  fun {K Γ : Type 0} [inst._@.PoleTest.2144555161._hygCtx._hyg.4 : Field K]
+    [inst._@.PoleTest.2144555161._hygCtx._hyg.7 : Algebra Rat K]
+    [inst._@.PoleTest.2144555161._hygCtx._hyg.13 : LinearOrderedCommGroupWithZero Γ] (V : Valuation K Γ)
+    (x y z : K) =>
+  Exists
+    (fun (c : Rat) =>
+    let s : K := HAdd.hAdd x (HMul.hMul (DFunLike.coe (Algebra.algebraMap Rat K) c) y);
+    And (Ne s (OfNat.ofNat 0))
+      (Or (LT.lt (DFunLike.coe V (HMul.hMul (HMul.hMul s y) z)) (OfNat.ofNat 1)) (MO21003.SplitAt V s y z)))
+
+def MO21003.SplitAt :
+  forall {K Γ : Type 0} [inst._@.PoleTest.319991818._hygCtx._hyg.4 : Field K]
+    [inst._@.PoleTest.319991818._hygCtx._hyg.7 : Algebra Rat K]
+    [inst._@.PoleTest.319991818._hygCtx._hyg.13 : LinearOrderedCommGroupWithZero Γ],
+  Valuation K Γ → K → K → K → Sort 0 :=
+  fun {K Γ : Type 0} [inst._@.PoleTest.319991818._hygCtx._hyg.4 : Field K]
+    [inst._@.PoleTest.319991818._hygCtx._hyg.7 : Algebra Rat K]
+    [inst._@.PoleTest.319991818._hygCtx._hyg.13 : LinearOrderedCommGroupWithZero Γ] (V : Valuation K Γ) (s y z : K) =>
+  MO21003.SplitAtOver (Subtype (fun (x : K) => Membership.mem (Algebra.adjoin Rat (Singleton.singleton s)) x)) V s y z
+
+def MO21003.SplitAtOver :
+  forall {K Γ : Type 0} [inst._@.PoleTest.4255845473._hygCtx._hyg.4 : Field K]
+    [inst._@.PoleTest.4255845473._hygCtx._hyg.13 : LinearOrderedCommGroupWithZero Γ] (A : Type 0)
+    [inst._@.PoleTest.4255845473._hygCtx._hyg.17 : CommRing A]
+    [inst._@.PoleTest.4255845473._hygCtx._hyg.20 : Algebra A K],
+  Valuation K Γ → K → K → K → Sort 0 :=
+  fun {K Γ : Type 0} [inst._@.PoleTest.4255845473._hygCtx._hyg.4 : Field K]
+    [inst._@.PoleTest.4255845473._hygCtx._hyg.13 : LinearOrderedCommGroupWithZero Γ] (A : Type 0)
+    [inst._@.PoleTest.4255845473._hygCtx._hyg.17 : CommRing A]
+    [inst._@.PoleTest.4255845473._hygCtx._hyg.20 : Algebra A K] (V : Valuation K Γ) (s y z : K) =>
+  Exists
+    (fun (L : Type 0) =>
+    Exists
+      (fun (Λ : Type 0) =>
+      Exists
+        (fun (x._@.PoleTest.4255845473._hygCtx._hyg.50 : Field L) =>
+        Exists
+          (fun (x._@.PoleTest.4255845473._hygCtx._hyg.58 : Algebra K L) =>
+          Exists
+            (fun (x._@.PoleTest.4255845473._hygCtx._hyg.67 : Algebra A L) =>
+            Exists
+              (fun (x._@.PoleTest.4255845473._hygCtx._hyg.76 : IsScalarTower A K L) =>
+              Exists
+                (fun (x._@.PoleTest.4255845473._hygCtx._hyg.86 : LinearOrderedCommGroupWithZero Λ) =>
+                Exists
+                  (fun (v : Valuation L Λ) =>
+                  And
+                    (forall (x y : K),
+                    Iff
+                      (LE.le (DFunLike.coe v (DFunLike.coe (Algebra.algebraMap K L) x))
+                        (DFunLike.coe v (DFunLike.coe (Algebra.algebraMap K L) y)))
+                      (LE.le (DFunLike.coe V x) (DFunLike.coe V y)))
+                    (Exists
+                      (fun (p : Polynomial A) =>
+                      Exists
+                        (fun (q : Polynomial A) =>
+                        Exists
+                          (fun (I : Finset Nat) =>
+                          Exists
+                            (fun (r : Nat → L) =>
+                            And (Eq (Polynomial.map (Algebra.algebraMap A L) p) (Lagrange.nodal I r))
+                              (And (Set.InjOn r (SetLike.coe I))
+                                (And
+                                  (LT.lt (Polynomial.degree (Polynomial.map (Algebra.algebraMap A L) q))
+                                    (Polynomial.degree (Polynomial.map (Algebra.algebraMap A L) p)))
+                                  (And (Ne (DFunLike.coe (Polynomial.aeval y) p) (OfNat.ofNat 0))
+                                    (And
+                                      (Eq z
+                                        (HDiv.hDiv (DFunLike.coe (Polynomial.aeval y) q)
+                                          (DFunLike.coe (Polynomial.aeval y) p)))
+                                      (forall (i : Nat),
+                                      Membership.mem I i → LT.lt
+                                        (DFunLike.coe v
+                                          (HMul.hMul (DFunLike.coe (Algebra.algebraMap K L) s)
+                                            (HDiv.hDiv (DFunLike.coe (Polynomial.aeval (r i)) q)
+                                              (DFunLike.coe (Polynomial.aeval (r i))
+                                                (DFunLike.coe Polynomial.derivative p)))))
+                                        (OfNat.ofNat 1)))))))))))))))))))
+
+theorem MO21003.geometry_of_adjoint_existence (h : MO21003.AdjointExistence) : MO21003.RemainingGeometry := _
+
+theorem MO21003.weighted_regular :
+  forall {Y : AlgebraicGeometry.Scheme}
+    [inst._@.InfinityTest.3528071396._hygCtx._hyg.3 : AlgebraicGeometry.IsIntegral Y]
+    {π : Quiver.Hom Y (OAI.NumberTheory.Vojta.sp Rat)} {f p : MO21003.Binary} {a b : Rat}
+    (h : OAI.NumberTheory.Vojta.Geometry.SmoothN π (OfNat.ofNat 2))
+    (P :
+      TopCat.carrier
+        (AlgebraicGeometry.PresheafedSpace.carrier
+          (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+            (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace (AlgebraicGeometry.Scheme.toLocallyRingedSpace Y)))))
+    [inst._@.InfinityTest.3528071396._hygCtx._hyg.27 : IsDiscreteValuationRing (AlgebraicGeometry.Scheme.Os Y P)]
+    {ρ : RingHom MO21003.Binary (AlgebraicGeometry.Scheme.Fn Y)},
+  Function.Injective (DFunLike.coe ρ) → Eq ρ
+      (MO21003.planeEval π (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 0)))
+        (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 1)))) →
+  (forall (c : Rat),
+    Eq (DFunLike.coe ρ (DFunLike.coe MvPolynomial.C c)) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) c)) →
+  (forall {t : AlgebraicGeometry.Scheme.Fn Y},
+  Ne a b → MO21003.AffineGood f a → MO21003.AffineGood f b → MO21003.AtInfinity f p a → MO21003.AtInfinity f p
+      b →
+  Eq (HSub.hSub (DFunLike.coe ρ f) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) a))
+      (HMul.hMul (HSub.hSub (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) b) (DFunLike.coe ρ f))
+        (HPow.hPow t (OfNat.ofNat 4))) →
+  Ne (DFunLike.coe ρ f) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) a) → (forall {j : Nat},
+  LT.lt (OfNat.ofNat 0) j → LT.lt j (OfNat.ofNat 4) → OAI.NumberTheory.Transcendence.LineBundle.Regular
+    (OAI.NumberTheory.Vojta.Geometry.canonical π) P
+    (HMul.hMul
+      (HDiv.hDiv (HPow.hPow t j)
+        (HSub.hSub (DFunLike.coe ρ f) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) a)))
+      (HMul.hMul (DFunLike.coe ρ p)
+        (OAI.NumberTheory.Vojta.Geometry.SmoothN.genericVolume _
+          (Matrix.vecCons (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 0)))
+            (Matrix.vecCons (DFunLike.coe ρ (MvPolynomial.X (OfNat.ofNat 1))) Matrix.vecEmpty))))))) :=
+  _
+
+theorem MO21003.regular_affine_branch :
+  forall {k : Type 0} [inst._@.Affine.1703199006._hygCtx._hyg.3 : Field k] {Y : AlgebraicGeometry.Scheme}
+    [inst._@.Affine.1703199006._hygCtx._hyg.7 : AlgebraicGeometry.IsIntegral Y]
+    {π : Quiver.Hom Y (AlgebraicGeometry.Sp k)} (h : OAI.NumberTheory.Vojta.Geometry.SmoothN π (OfNat.ofNat 2))
+    {p :
+      TopCat.carrier
+        (AlgebraicGeometry.PresheafedSpace.carrier
+          (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+            (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace (AlgebraicGeometry.Scheme.toLocallyRingedSpace Y))))}
+    {a b : k} {x y t : AlgebraicGeometry.Scheme.Fn Y} {f : MvPolynomial (Fin (OfNat.ofNat 2)) k}
+    [inst._@.Affine.1703199006._hygCtx._hyg.32 : IsDiscreteValuationRing (AlgebraicGeometry.Scheme.Os Y p)],
+  Ne a b → MO21003.AffineGood f a → MO21003.AffineGood f b → Eq
+      (HSub.hSub (DFunLike.coe (MO21003.planeEval π x y) f) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) a))
+      (HMul.hMul
+        (HSub.hSub (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) b) (DFunLike.coe (MO21003.planeEval π x y) f))
+        (HPow.hPow t (OfNat.ofNat 4))) →
+  Ne (DFunLike.coe (MO21003.planeEval π x y) f) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) a) →
+  Membership.mem (AlgebraicGeometry.Scheme.fnLocal Y p) x → Membership.mem (AlgebraicGeometry.Scheme.fnLocal Y p)
+      y →
+  (forall (A : MvPolynomial (Fin (OfNat.ofNat 2)) k) {j : Nat},
+  LT.lt (OfNat.ofNat 0) j → LT.lt j (OfNat.ofNat 4) → OAI.NumberTheory.Transcendence.LineBundle.Regular
+    (OAI.NumberTheory.Vojta.Geometry.canonical π) p
+    (HMul.hMul
+      (HDiv.hDiv (HPow.hPow t j)
+        (HSub.hSub (DFunLike.coe (MO21003.planeEval π x y) f) (DFunLike.coe (AlgebraicGeometry.Scheme.Hom.spFn π) a)))
+      (HMul.hMul (DFunLike.coe (MO21003.planeEval π x y) A)
+        (OAI.NumberTheory.Vojta.Geometry.SmoothN.genericVolume _
+          (Matrix.vecCons x (Matrix.vecCons y Matrix.vecEmpty)))))) :=
+  _
+
+theorem MO21003.TaylorOrder.jacobian_le.{u_1 u_2 u_3 u_4 u_5 u_6 u_7} :
+  forall {A : Type u_1} {K : Type u_2} {L : Type u_3} {Γ : Type u_4}
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.6 : CommRing A] [inst._@.TaylorOrder.996879524._hygCtx._hyg.9 : Field K]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.12 : Field L]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.15 : LinearOrderedCommGroupWithZero Γ]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.18 : Algebra A K]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.22 : Algebra K L]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.26 : Algebra A L]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.30 : IsScalarTower A K L] {ι : Type u_5} {I : Finset ι} {r : ι → L}
+    {k : Type u_6} {Λ : Type u_7} [inst._@.TaylorOrder.996879524._hygCtx._hyg.43 : CommRing k]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.46 : Algebra k K]
+    [inst._@.TaylorOrder.996879524._hygCtx._hyg.50 : LinearOrderedCommGroupWithZero Λ] (V : Valuation K Γ)
+    (v : Valuation L Λ),
+  (forall (x y : K),
+    Iff
+      (LE.le (DFunLike.coe v (DFunLike.coe (Algebra.algebraMap K L) x))
+        (DFunLike.coe v (DFunLike.coe (Algebra.algebraMap K L) y))) (LE.le (DFunLike.coe V x) (DFunLike.coe V y))) →
+  (forall (n : Nat), Ne n (OfNat.ofNat 0) → Eq (DFunLike.coe V (Nat.cast n)) (OfNat.ofNat 1)) → (forall {π : K},
+  MO21003.TaylorOrder.Uniformizer V π → (forall (J : K → Derivation k K K),
+  (forall (x y : K), Eq (DFunLike.coe (J x) y) (Neg.neg (DFunLike.coe (J y) x))) → (forall (x : K),
+    Eq (DFunLike.coe (J x) x) (OfNat.ofNat 0)) →
+  (forall (x y : K),
+    LE.le (DFunLike.coe V x) (OfNat.ofNat 1) → LE.le (DFunLike.coe V y) (OfNat.ofNat 1) → LE.le
+      (DFunLike.coe V (DFunLike.coe (J x) y)) (OfNat.ofNat 1)) →
+  (forall {p q : Polynomial A},
+  Eq (Polynomial.map (Algebra.algebraMap A L) p) (Lagrange.nodal I r) → Set.InjOn r (SetLike.coe I) → LT.lt
+      (Polynomial.degree (Polynomial.map (Algebra.algebraMap A L) q))
+      (Polynomial.degree (Polynomial.map (Algebra.algebraMap A L) p)) →
+  (forall {w s : K},
+  Ne (DFunLike.coe (Polynomial.aeval w) p) (OfNat.ofNat 0) → Ne s (OfNat.ofNat 0) → (forall (a : A),
+    Eq (DFunLike.coe (J s) (DFunLike.coe (Algebra.algebraMap A K) a)) (OfNat.ofNat 0)) →
+  (forall (i : ι),
+    Membership.mem I i → LT.lt
+      (DFunLike.coe v
+        (HMul.hMul (DFunLike.coe (Algebra.algebraMap K L) s)
+          (HDiv.hDiv (DFunLike.coe (Polynomial.aeval (r i)) q)
+            (DFunLike.coe (Polynomial.aeval (r i)) (DFunLike.coe Polynomial.derivative p))))) (OfNat.ofNat 1)) →
+  LE.le
+    (DFunLike.coe V
+      (HMul.hMul (DFunLike.coe (J s) w)
+        (HDiv.hDiv (DFunLike.coe (Polynomial.aeval w) q) (DFunLike.coe (Polynomial.aeval w) p)))) (OfNat.ofNat 1))))) :=
+  _
+
+theorem MO21003.exists_critical_polynomial :
+  forall {k : Type 0} [inst._@.Critical.975029345._hygCtx._hyg.3 : Field k]
+    [inst._@.Critical.975029345._hygCtx._hyg.6 : CharZero k] (f : MvPolynomial (Fin (OfNat.ofNat 2)) k),
+  Exists
+    (fun (q : Polynomial k) =>
+    And (Ne q (OfNat.ofNat 0)) (forall (a : k), Ne (Polynomial.eval a q) (OfNat.ofNat 0) → MO21003.AffineGood f a)) :=
+  _
+
+theorem MO21003.genus_restriction :
+  forall {f : MO21003.Binary}
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.3 :
+      Algebra (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.13 :
+      Algebra (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.23 :
+      IsScalarTower (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.37 :
+      IsScalarTower (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)))
+        (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.54 :
+      FunctionField (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2]
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.61 :
+      Algebra.IsSeparable (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.CurveCases.3483160342._hygCtx._hyg.71 :
+      FunctionField.IsFullConstantField (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        MO21003.K2],
+  MO21003.NoLowProjection f → Or
+    (And
+      (Eq (FunctionField.Chart.genus (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2)
+        (OfNat.ofNat 1))
+      (forall (D :
+          FunctionField.Chart.DivisorA (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+            MO21003.K2),
+      Ne (FunctionField.Chart.deg (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2 D)
+        (OfNat.ofNat 2)))
+    (LE.le (OfNat.ofNat 2)
+      (FunctionField.Chart.genus (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2)) :=
+  _
+
+theorem MO21003.rr_small_projection.{u_1 u_2} (k : Type u_1) (K : Type u_2) :
+  forall [inst._@.RRSmall.3940121203._hygCtx._hyg.4 : Field k] [inst._@.RRSmall.3940121203._hygCtx._hyg.7 : Field K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.10 : Algebra k K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.14 : Algebra (Polynomial k) K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.21 : Algebra (RatFunc k) K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.28 : IsScalarTower k (Polynomial k) K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.36 : IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.47 : FunctionField k K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.51 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.RRSmall.3940121203._hygCtx._hyg.58 : FunctionField.IsFullConstantField k K],
+  Or (Eq (FunctionField.Chart.genus k K) (OfNat.ofNat 0))
+      (And (Eq (FunctionField.Chart.genus k K) (OfNat.ofNat 1))
+        (Exists (fun (D : FunctionField.Chart.DivisorA k K) => Eq (FunctionField.Chart.deg k K D) (OfNat.ofNat 2)))) →
+  Exists
+    (fun (u : K) =>
+    Or
+      (Eq
+        (Module.finrank (Subtype (fun (x : K) => Membership.mem (IntermediateField.adjoin k (Singleton.singleton u)) x))
+          K) (OfNat.ofNat 1))
+      (Eq
+        (Module.finrank (Subtype (fun (x : K) => Membership.mem (IntermediateField.adjoin k (Singleton.singleton u)) x))
+          K) (OfNat.ofNat 2))) :=
+  _
+
+def MO21003.PoleCondition :
+  forall {Y : AlgebraicGeometry.Scheme} [inst._@.Poles.2966111260._hygCtx._hyg.3 : AlgebraicGeometry.IsIntegral Y],
+  Quiver.Hom Y (OAI.NumberTheory.Vojta.sp Rat) → (forall {f : MO21003.Binary}
+    [inst._@.Poles.2966111260._hygCtx._hyg.16 :
+      Algebra (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) (RatFunc Rat)],
+  RingEquiv (AlgebraicGeometry.Scheme.Fn Y)
+      (TensorProduct (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2 (RatFunc Rat)) →
+  Sort 0) :=
+  fun {Y : AlgebraicGeometry.Scheme} [inst._@.Poles.2966111260._hygCtx._hyg.3 : AlgebraicGeometry.IsIntegral Y]
+    (π : Quiver.Hom Y (OAI.NumberTheory.Vojta.sp Rat)) {f : MO21003.Binary}
+    [inst._@.Poles.2966111260._hygCtx._hyg.16 :
+      Algebra (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) (RatFunc Rat)]
+    (e :
+      RingEquiv (AlgebraicGeometry.Scheme.Fn Y)
+        (TensorProduct (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2
+          (RatFunc Rat))) =>
+  Exists
+    (fun (r : MO21003.K2) =>
+    Exists
+      (fun (s : AlgebraicGeometry.Scheme.Fn Y) =>
+      And (Not (Membership.mem (MO21003.base f) r))
+        (And (Ne s (OfNat.ofNat 0))
+          (forall (x :
+              TopCat.carrier
+                (AlgebraicGeometry.PresheafedSpace.carrier
+                  (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+                    (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+                      (AlgebraicGeometry.Scheme.toLocallyRingedSpace Y))))),
+          IsDiscreteValuationRing (AlgebraicGeometry.Scheme.Os Y x) → And
+            (OAI.NumberTheory.Transcendence.LineBundle.Regular (OAI.NumberTheory.Vojta.Geometry.canonical π) x s)
+            (forall (i : Fin (OfNat.ofNat 2)),
+            OAI.NumberTheory.Transcendence.LineBundle.Regular (OAI.NumberTheory.Vojta.Geometry.canonical π) x
+              (HMul.hMul (DFunLike.coe (RingEquiv.symm e) (MO21003.ratioPair r i)) s))))))
+
+theorem MO21003.smooth_cover :
+  forall {f : MO21003.Binary} {a b : Rat} (hf : (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c))),
+  MO21003.Primitive f → (forall (hab : Ne a b),
+  Exists
+    (fun (Y : AlgebraicGeometry.Scheme) =>
+    Exists
+      (fun (x._@.Adjoints.889677175._hygCtx._hyg.48 : AlgebraicGeometry.IsIntegral Y) =>
+      Exists
+        (fun (π : Quiver.Hom Y (OAI.NumberTheory.Vojta.sp Rat)) =>
+        And (OAI.NumberTheory.Vojta.Projective π)
+          (And (AlgebraicGeometry.Smooth π)
+            (And
+              (Eq
+                (topologicalKrullDim
+                  (TopCat.carrier
+                    (AlgebraicGeometry.PresheafedSpace.carrier
+                      (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+                        (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+                          (AlgebraicGeometry.Scheme.toLocallyRingedSpace Y)))))) (OfNat.ofNat 2))
+              (Nonempty
+                (RingEquiv (AlgebraicGeometry.Scheme.Fn Y)
+                  (TensorProduct (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2
+                    (RatFunc Rat)))))))))) :=
+  _
+
+theorem MO21003.genus_one_alternate :
+  forall {f : MO21003.Binary},
+  (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c)) → (forall [inst._@.Residual.3071870930._hygCtx._hyg.17 :
+      Algebra (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.Residual.3071870930._hygCtx._hyg.27 :
+      Algebra (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.Residual.3071870930._hygCtx._hyg.37 :
+      IsScalarTower (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.Residual.3071870930._hygCtx._hyg.51 :
+      IsScalarTower (Polynomial (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)))
+        (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.Residual.3071870930._hygCtx._hyg.68 :
+      FunctionField (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2]
+    [inst._@.Residual.3071870930._hygCtx._hyg.75 :
+      Algebra.IsSeparable (RatFunc (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))) MO21003.K2]
+    [inst._@.Residual.3071870930._hygCtx._hyg.85 :
+      FunctionField.IsFullConstantField (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x))
+        MO21003.K2],
+  Eq (FunctionField.Chart.genus (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2)
+      (OfNat.ofNat 1) →
+  (forall (D :
+        FunctionField.Chart.DivisorA (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2),
+    Ne (FunctionField.Chart.deg (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2 D)
+      (OfNat.ofNat 2)) →
+  MO21003.AlternatePoint f) :=
+  _
+
+theorem MO21003.genus_one_embedding (k K : Type 0) :
+  forall [inst._@.Residual.280570892._hygCtx._hyg.4 : Field k] [inst._@.Residual.280570892._hygCtx._hyg.7 : Field K]
+    [inst._@.Residual.280570892._hygCtx._hyg.10 : Algebra k K] [inst._@.Residual.280570892._hygCtx._hyg.14 : CharZero k]
+    [inst._@.Residual.280570892._hygCtx._hyg.17 : CharZero K]
+    [inst._@.Residual.280570892._hygCtx._hyg.20 : Algebra (Polynomial k) K]
+    [inst._@.Residual.280570892._hygCtx._hyg.27 : Algebra (RatFunc k) K]
+    [inst._@.Residual.280570892._hygCtx._hyg.34 : IsScalarTower k (Polynomial k) K]
+    [inst._@.Residual.280570892._hygCtx._hyg.42 : IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.Residual.280570892._hygCtx._hyg.53 : FunctionField k K]
+    [inst._@.Residual.280570892._hygCtx._hyg.57 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.Residual.280570892._hygCtx._hyg.64 : FunctionField.IsFullConstantField k K],
+  Eq (Algebra.trdeg k K) (OfNat.ofNat 1) → Eq (FunctionField.Chart.genus k K) (OfNat.ofNat 1) → (forall (D :
+        FunctionField.Chart.DivisorA k K),
+    Ne (FunctionField.Chart.deg k K D) (OfNat.ofNat 2)) →
+  Exists (fun (σ : AlgHom k K K) => Ne σ (AlgHom.id k K)) :=
+  _
+
+theorem MO21003.residual_point.{u_1 u_2 u_4} :
+  forall {k : Type u_1} {K : Type u_2} [inst._@.Diagonal.3752896603._hygCtx._hyg.4 : Field k]
+    [inst._@.Diagonal.3752896603._hygCtx._hyg.7 : Field K] [inst._@.Diagonal.3752896603._hygCtx._hyg.10 : Algebra k K]
+    [inst._@.Diagonal.3752896603._hygCtx._hyg.14 : CharZero K] (D : Derivation k K K) (R : Subalgebra k K) {s : Nat}
+    {ι : Type u_4} [inst._@.Diagonal.3752896603._hygCtx._hyg.45 : Fintype ι]
+    (x : Subtype (fun (x : K) => Membership.mem R x)),
+  Eq (DFunLike.coe D (Subtype.val x)) (OfNat.ofNat 1) → Algebra.IsAlgebraic
+      (Subtype (fun (x : K) => Membership.mem (IntermediateField.adjoin k (Singleton.singleton (Subtype.val x))) x))
+      K →
+  (forall (a : ι → K) (z : ι → Subtype (fun (x : K) => Membership.mem R x)),
+  LT.lt (OfNat.ofNat 0) s → (forall (j : Nat),
+    LT.lt j s → Eq
+      (Finset.sum Finset.univ (fun (i : ι) => HMul.hMul (a i) (Nat.iterate (DFunLike.coe D) j (Subtype.val (z i)))))
+      (OfNat.ofNat 0)) →
+  Eq (Finset.sum Finset.univ (fun (i : ι) => HMul.hMul (a i) (Nat.iterate (DFunLike.coe D) s (Subtype.val (z i)))))
+      (Nat.cast (Nat.factorial s)) →
+  Eq
+      (Module.finrank K
+        (HasQuotient.Quotient (TensorProduct k K (Subtype (fun (x : K) => Membership.mem R x)))
+          (Ideal.span
+            (Singleton.singleton (Finset.sum Finset.univ (fun (i : ι) => TensorProduct.tmul k (a i) (z i)))))))
+      (HAdd.hAdd s (OfNat.ofNat 1)) →
+  Exists
+    (fun (θ : AlgHom k (Subtype (fun (x : K) => Membership.mem R x)) K) =>
+    And (Eq (Finset.sum Finset.univ (fun (i : ι) => HMul.hMul (a i) (DFunLike.coe θ (z i)))) (OfNat.ofNat 0))
+      (Ne θ (Subalgebra.val R)))) :=
+  _
+
+theorem MO21003.wronskian_solution.{u_1 u_2 u_3} :
+  forall {k : Type u_1} {K : Type u_2} {ι : Type u_3} [inst._@.Wronskian.2026176595._hygCtx._hyg.5 : Field k]
+    [inst._@.Wronskian.2026176595._hygCtx._hyg.8 : Field K] [inst._@.Wronskian.2026176595._hygCtx._hyg.11 : Algebra k K]
+    (D : Derivation k K K),
+  (forall (x : K),
+    Eq (DFunLike.coe D x) (OfNat.ofNat 0) → Exists
+      (fun (c : k) => Eq x (DFunLike.coe (Algebra.algebraMap k K) c))) →
+  (forall {z : ι → K},
+  LinearIndependent k z → (forall [inst._@.Wronskian.2026176595._hygCtx._hyg.55 : Fintype ι] {n : Nat},
+  Eq (Fintype.card ι) (HAdd.hAdd n (OfNat.ofNat 1)) → (forall (r : K),
+  Ne r (OfNat.ofNat 0) → Exists
+    (fun (a : ι → K) =>
+    And (LinearIndependent k a)
+      (And
+        (forall (j : Nat),
+        LT.lt j n → Eq
+          (Finset.sum Finset.univ (fun (i : ι) => HMul.hMul (a i) (Nat.iterate (DFunLike.coe D) j (z i))))
+          (OfNat.ofNat 0))
+        (Eq (Finset.sum Finset.univ (fun (i : ι) => HMul.hMul (a i) (Nat.iterate (DFunLike.coe D) n (z i)))) r)))))) :=
+  _
+
+theorem MO21003.PoleFiltration.section_dimension (k K : Type 0) :
+  forall [inst._@.SectionRank.2358737898._hygCtx._hyg.4 : Field k]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.7 : Field K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.10 : Algebra k K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.14 : CharZero k]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.17 : Algebra (Polynomial k) K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.24 : Algebra (RatFunc k) K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.31 : IsScalarTower k (Polynomial k) K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.39 : IsScalarTower (Polynomial k) (RatFunc k) K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.50 : FunctionField k K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.54 : Algebra.IsSeparable (RatFunc k) K]
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.61 : FunctionField.IsFullConstantField k K],
+  Eq (FunctionField.Chart.genus k K) (OfNat.ofNat 1) → (forall {x : K},
+  LT.lt (OfNat.ofNat 0) (FunctionField.Chart.deg k K (FunctionField.Chart.polarDivisor k K x)) → (forall {ι : Type 0}
+    [inst._@.SectionRank.2358737898._hygCtx._hyg.87 : Fintype ι] {a : ι → K},
+  LinearIndependent k a → (forall (z :
+      ι → Subtype (fun (x : K) => Membership.mem (MO21003.PoleFiltration.V k K x (OfNat.ofNat 1)) x)) (i j : ι),
+  Eq (Subtype.val (z i)) (OfNat.ofNat 1) → Eq (z j) (MO21003.PoleFiltration.parameter k K x) → Eq
+    (Module.finrank K
+      (HasQuotient.Quotient (MO21003.PoleFiltration.B k K x)
+        (Ideal.span (Singleton.singleton (MO21003.PoleFiltration.F k K a z)))))
+    (Int.toNat (FunctionField.Chart.deg k K (FunctionField.Chart.polarDivisor k K x)))))) :=
+  _
+
+def MO21003.CoverForms :
+  forall {f : MO21003.Binary},
+  (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c)) → (forall {a b : Rat},
+  Ne a b → Sort 0) :=
+  fun {f : MO21003.Binary} (hf : (forall (c : Rat), Ne f (DFunLike.coe MvPolynomial.C c))) {a b : Rat} (hab : Ne a b) =>
+  forall (Y : AlgebraicGeometry.Scheme) [inst._@.Trichotomy.389768402._hygCtx._hyg.37 : AlgebraicGeometry.IsIntegral Y]
+    (π : Quiver.Hom Y (OAI.NumberTheory.Vojta.sp Rat)),
+  OAI.NumberTheory.Vojta.Projective π → AlgebraicGeometry.Smooth π → Eq
+      (topologicalKrullDim
+        (TopCat.carrier
+          (AlgebraicGeometry.PresheafedSpace.carrier
+            (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+              (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+                (AlgebraicGeometry.Scheme.toLocallyRingedSpace Y)))))) (OfNat.ofNat 2) →
+  (forall (e :
+      RingEquiv (AlgebraicGeometry.Scheme.Fn Y)
+        (TensorProduct (Subtype (fun (x : MO21003.K2) => Membership.mem (MO21003.base f) x)) MO21003.K2 (RatFunc Rat))),
+  MO21003.PoleCondition π e)
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α

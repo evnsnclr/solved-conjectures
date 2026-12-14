@@ -1,0 +1,16 @@
+{
+  "declaration_count": 160139,
+  "different": 0,
+  "exact_conclusion": "f6f06d7d8f41d472d104dcfdd53668320769b9ef8292d003641297e0cce9485e",
+  "hypothesis_count_removed": 0,
+  "independent_definitions": {
+    "Reference21003.expected": "f6f06d7d8f41d472d104dcfdd53668320769b9ef8292d003641297e0cce9485e",
+    "Reference21003.injectiveOnly": "3bb7d455bbd1823d13bf8516b19c2e1505b60611ad1c0c7f4c0a816fcac71d58",
+    "Reference21003.positive": "567650d4ca4fedc187ea0a61a22572107cd78a38c7783bee867aac4e10357b22"
+  },
+  "proof": "004887c92ac713aeb0d69d1d0318671f45955f9dfb0821be1a0bf747ff43f7f4",
+  "proof_table_sha256": "70fb81ab57c65fd7c96088167532c9a6d29c3325d0b39270f6f10bc4db598736",
+  "reference": "6ec8028c2f231f7552738ff5203c0e3e247d763c429a93eb8e5c4b7563a511f0",
+  "shared": 5792,
+  "type": "f6f06d7d8f41d472d104dcfdd53668320769b9ef8292d003641297e0cce9485e"
+}

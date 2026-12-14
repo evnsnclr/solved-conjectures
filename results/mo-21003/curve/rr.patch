@@ -1,0 +1,140 @@
+--- a/RiemannRoch/FunctionField/Divisor.lean
++++ b/RiemannRoch/FunctionField/Divisor.lean
+@@ -6,0 +7,2 @@
++
++public import Mathlib.NumberTheory.RamificationInertia.Inertia
+@@ -67 +69 @@
+-      (v.asIdeal.under (inftyValuationSubring k)).inertiaDeg v.asIdeal := by
++      (v.asIdeal.under (inftyValuationSubring k)).inertiaDeg' v.asIdeal := by
+@@ -83,2 +85,2 @@
+-    have hfin := Ideal.inertiaDeg_pos p v.asIdeal
+-    rw [Ideal.inertiaDeg_algebraMap] at hfin
++    have hfin := Ideal.inertiaDeg'_pos p v.asIdeal
++    rw [Ideal.inertiaDeg'_algebraMap] at hfin
+@@ -88,2 +90,2 @@
+-  change Module.finrank k (S ⧸ v.asIdeal) = p.inertiaDeg v.asIdeal
+-  rw [Ideal.inertiaDeg_algebraMap]
++  change Module.finrank k (S ⧸ v.asIdeal) = p.inertiaDeg' v.asIdeal
++  rw [Ideal.inertiaDeg'_algebraMap]
+@@ -103 +105 @@
+-        (v.asIdeal.under k[X]).inertiaDeg v.asIdeal := by
++        (v.asIdeal.under k[X]).inertiaDeg' v.asIdeal := by
+@@ -116,2 +118,2 @@
+-    have hfin := Ideal.inertiaDeg_pos p v.asIdeal
+-    rw [Ideal.inertiaDeg_algebraMap] at hfin
++    have hfin := Ideal.inertiaDeg'_pos p v.asIdeal
++    rw [Ideal.inertiaDeg'_algebraMap] at hfin
+@@ -122,2 +124,2 @@
+-    Module.finrank k (k[X] ⧸ p) * p.inertiaDeg v.asIdeal
+-  rw [Ideal.inertiaDeg_algebraMap]
++    Module.finrank k (k[X] ⧸ p) * p.inertiaDeg' v.asIdeal
++  rw [Ideal.inertiaDeg'_algebraMap]
+@@ -132 +134 @@
+-      (v.asIdeal.under k[X]) ^ (v.asIdeal.under k[X]).inertiaDeg v.asIdeal := by
++      (v.asIdeal.under k[X]) ^ (v.asIdeal.under k[X]).inertiaDeg' v.asIdeal := by
+@@ -159 +161 @@
+-        (v.asIdeal.under (inftyValuationSubring k)).inertiaDeg v.asIdeal := by
++        (v.asIdeal.under (inftyValuationSubring k)).inertiaDeg' v.asIdeal := by
+@@ -184 +186 @@
+-      Module.finrank k (k[X] ⧸ P.under k[X]) * (P.under k[X]).inertiaDeg P).sum =
++      Module.finrank k (k[X] ⧸ P.under k[X]) * (P.under k[X]).inertiaDeg' P).sum =
+@@ -212 +214 @@
+-      (P.under (inftyValuationSubring k)).inertiaDeg P).sum =
++      (P.under (inftyValuationSubring k)).inertiaDeg' P).sum =
+@@ -395 +397 @@
+-  Module.finrank k (k[X] ⧸ P.under k[X]) * (P.under k[X]).inertiaDeg P
++  Module.finrank k (k[X] ⧸ P.under k[X]) * (P.under k[X]).inertiaDeg' P
+@@ -399 +401 @@
+-  (P.under (inftyValuationSubring k)).inertiaDeg P
++  (P.under (inftyValuationSubring k)).inertiaDeg' P
+@@ -445 +447 @@
+-      placeDegree_finite_eq_base_mul_inertiaDeg] using hdeg
++      placeDegree_finite_eq_base_mul_inertiaDeg] using! hdeg
+@@ -498 +500 @@
+-        (fun P => (P.under (inftyValuationSubring k)).inertiaDeg P)).sum : ℕ) : ℤ) =
++        (fun P => (P.under (inftyValuationSubring k)).inertiaDeg' P)).sum : ℕ) : ℤ) =
+@@ -503 +505 @@
+-        (fun P => (P.under (inftyValuationSubring k)).inertiaDeg P)).sum : ℕ) : ℤ) =
++        (fun P => (P.under (inftyValuationSubring k)).inertiaDeg' P)).sum : ℕ) : ℤ) =
+@@ -517,0 +520 @@
++    delta infiniteIdealWeight at hdeg'
+--- a/RiemannRoch/Genus/AdeleQuotient.lean
++++ b/RiemannRoch/Genus/AdeleQuotient.lean
+@@ -77 +77 @@
+-  dsimp [divisorOfAdele, exceptionalPlaces, Finsupp.onFinset_apply]
++  simp only [divisorOfAdele, exceptionalPlaces, Finsupp.onFinset_apply]
+--- a/RiemannRoch/Genus/Ramification.lean
++++ b/RiemannRoch/Genus/Ramification.lean
+@@ -81 +81 @@
+-  (IsLocalRing.maximalIdeal (inftyValuationSubring k)).ramificationIdx P
++  (IsLocalRing.maximalIdeal (inftyValuationSubring k)).ramificationIdx' P
+@@ -209 +209 @@
+-  rw [hcount, ← IsDedekindDomain.ramificationIdx_eq_normalizedFactors_count hmap v.isPrime
++  rw [hcount, ← IsDedekindDomain.ramificationIdx'_eq_normalizedFactors_count hmap v.isPrime
+@@ -262 +262 @@
+-      IsDedekindDomain.ramificationIdx_ne_zero_of_liesOver (S := infiniteIntegers k K)
++      IsDedekindDomain.ramificationIdx'_ne_zero_of_liesOver (S := infiniteIntegers k K)
+@@ -293 +293 @@
+-          ((IsLocalRing.maximalIdeal (inftyValuationSubring k)).inertiaDeg P : ℤ) := by
++          ((IsLocalRing.maximalIdeal (inftyValuationSubring k)).inertiaDeg' P : ℤ) := by
+@@ -370 +370 @@
+-          (ramIdxInfty k K P : ℤ) * (p.inertiaDeg P : ℤ)) =
++          (ramIdxInfty k K P : ℤ) * (p.inertiaDeg' P : ℤ)) =
+--- a/RiemannRoch/LocalResidue.lean
++++ b/RiemannRoch/LocalResidue.lean
+@@ -92,2 +92,2 @@
+-  field_simp [hdunit] at h ⊢
+-  exact h.symm
++  rw [← div_eq_mul_inv]
++  exact (div_eq_iff hd0).mpr h.symm
+--- a/RiemannRoch/Place.lean
++++ b/RiemannRoch/Place.lean
+@@ -188 +188,2 @@
+-      simpa [withZeroMulIntLogAddEquiv] using ht
++      change WithZero.exp (WithZero.log (e (WithZero.exp x.log))) = WithZero.exp x.log at ht
++      simpa using ht
+@@ -490,2 +491,2 @@
+-    have hfin := Ideal.inertiaDeg_pos p v.asIdeal
+-    rw [Ideal.inertiaDeg_algebraMap] at hfin
++    have hfin := Ideal.inertiaDeg'_pos p v.asIdeal
++    rw [Ideal.inertiaDeg'_algebraMap] at hfin
+@@ -523,2 +524,2 @@
+-  rw [Finsupp.mapDomain_apply Sum.inl_injective]
+-  rw [Finsupp.mapDomain_notin_range]
++  rw [Finsupp.mapDomain_apply_of_injective Sum.inl_injective]
++  rw [Finsupp.mapDomain_of_notMem_range]
+@@ -541,2 +542,2 @@
+-  rw [Finsupp.mapDomain_apply Sum.inr_injective]
+-  rw [Finsupp.mapDomain_notin_range]
++  rw [Finsupp.mapDomain_apply_of_injective Sum.inr_injective]
++  rw [Finsupp.mapDomain_of_notMem_range]
+--- a/RiemannRoch/SeparableRelNorm.lean
++++ b/RiemannRoch/SeparableRelNorm.lean
+@@ -6,0 +7,2 @@
++
++public import Mathlib.NumberTheory.RamificationInertia.Inertia
+@@ -42 +44 @@
+-    relNorm R P = p ^ p.inertiaDeg P := by
++    relNorm R P = p ^ p.inertiaDeg' P := by
+@@ -119,0 +122 @@
++  rw [inertiaDeg'_eq_inertiaDeg]
+@@ -124,2 +127,2 @@
+-    inertiaDeg_algebra_tower p P Q, pow_mul, pow_left_inj] at h
+-  exact Nat.ne_zero_iff_zero_lt.mpr <| inertiaDeg_pos P Q
++    inertiaDeg_tower (R := R) P Q, pow_mul, pow_left_inj] at h
++  exact Nat.ne_zero_iff_zero_lt.mpr <| inertiaDeg_pos Q S
+@@ -135 +138 @@
+-        (P.under R).inertiaDeg P * w (P.under R)).sum := by
++        (P.under R).inertiaDeg' P * w (P.under R)).sum := by
+@@ -141 +144 @@
+-        (s.map fun P => (P.under R).inertiaDeg P * w (P.under R)).sum := by
++        (s.map fun P => (P.under R).inertiaDeg' P * w (P.under R)).sum := by
+@@ -161 +164 @@
+-        have hnorm : relNorm R P = p ^ p.inertiaDeg P :=
++        have hnorm : relNorm R P = p ^ p.inertiaDeg' P :=
+@@ -178 +181 @@
+-    _ = (s.map fun P => (P.under R).inertiaDeg P * w (P.under R)).sum := by
++    _ = (s.map fun P => (P.under R).inertiaDeg' P * w (P.under R)).sum := by
+@@ -183 +186 @@
+-        (P.under R).inertiaDeg P * w (P.under R)).sum := rfl
++        (P.under R).inertiaDeg' P * w (P.under R)).sum := rfl

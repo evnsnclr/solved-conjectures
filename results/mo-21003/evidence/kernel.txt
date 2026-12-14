@@ -1,0 +1,29 @@
+loading=ExactRoot file=build/repro03/full/lib/ExactRoot.olean mode=inspect
+loaded_modules=12115 import_ms=25059
+target=OMA.disproof origin=ExactRoot kind=theorem type_hash=1640546120
+closure phase=0 seen=20000 queued=29493
+closure phase=0 seen=40000 queued=51230
+closure phase=0 seen=60000 queued=70995
+closure phase=0 seen=80000 queued=89523
+closure phase=0 seen=100000 queued=107300
+closure phase=0 seen=120000 queued=126754
+closure phase=0 seen=140000 queued=142993
+type_value_closure=158358
+closure phase=1 seen=20000 queued=158836
+closure phase=1 seen=40000 queued=159127
+closure phase=1 seen=60000 queued=159331
+closure phase=1 seen=80000 queued=159527
+closure phase=1 seen=100000 queued=159676
+closure phase=1 seen=120000 queued=159923
+closure phase=1 seen=140000 queued=160064
+closure phase=1 seen=160000 queued=160138
+closure_size=160139 direct=158358 additional_support=1781 modules=4809 oai_decls=30931
+inductives=2451 constructors=2693 recursors=2453 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+uniformFormsBound_direct=false in_full_closure=false
+preflight_success elapsed_ms=36568
+kernel_start empty=0 trust=0 declarations=160139
+kernel_success checked=160139 generated_extras=0 elapsed_ms=355339
+audit_success target=OMA.disproof mode=inspect elapsed_ms=391917

@@ -1,0 +1,33 @@
+def Reference21003.expected :
+  Sort 0 :=
+  Not
+    (Exists
+      (fun (f : MvPolynomial (Fin (OfNat.ofNat 2)) Rat) =>
+      Function.Bijective
+        (fun (xy : Prod Rat Rat) =>
+        DFunLike.coe (MvPolynomial.eval (Matrix.vecCons (Prod.fst xy) (Matrix.vecCons (Prod.snd xy) Matrix.vecEmpty)))
+          f)))
+
+def Reference21003.positive :
+  Sort 0 :=
+  Exists
+    (fun (f : MvPolynomial (Fin (OfNat.ofNat 2)) Rat) =>
+    Function.Bijective
+      (fun (xy : Prod Rat Rat) =>
+      DFunLike.coe (MvPolynomial.eval (Matrix.vecCons (Prod.fst xy) (Matrix.vecCons (Prod.snd xy) Matrix.vecEmpty))) f))
+
+def Reference21003.injectiveOnly :
+  Sort 0 :=
+  Not
+    (Exists
+      (fun (f : MvPolynomial (Fin (OfNat.ofNat 2)) Rat) =>
+      Function.Injective
+        (fun (xy : Prod Rat Rat) =>
+        DFunLike.coe (MvPolynomial.eval (Matrix.vecCons (Prod.fst xy) (Matrix.vecCons (Prod.snd xy) Matrix.vecEmpty)))
+          f)))
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α

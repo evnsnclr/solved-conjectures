@@ -1,0 +1,7 @@
+theorem MO21003.no_pairing : ¬∃ f, Function.Bijective fun xy => (MvPolynomial.eval ![xy.1, xy.2]) f :=
+MO21003.disproof_of_geometry (MO21003.geometry_of_adjoint_existence MO21003.adjoint_existence)
+'MO21003.adjoint_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO21003.no_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem OMA.disproof : ¬∃ f, Function.Bijective fun xy => (MvPolynomial.eval ![xy.1, xy.2]) f :=
+MO21003.no_pairing
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]

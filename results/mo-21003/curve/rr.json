@@ -1,0 +1,39 @@
+{
+  "compiled_source": {
+    "RiemannRoch.AdeleSpace.Basic": "7327ab8ca19595e8f3335a2cf0022adc8d2e590dabc31bb06661150278f31c3a",
+    "RiemannRoch.AdeleSpace.FilterChain": "88bb3639d73bd59b63651a61cc26ec25e6d1e29c06dcd1b10631ba95a8383401",
+    "RiemannRoch.Basic": "6e1ea80c10ceee10f86872a8df19d9798ad67fac168f5bc9818df9d17f1519d5",
+    "RiemannRoch.Divisor": "bf76f022061cc6620092b2e154715b6647ad76d8b0fb658ff00da76d0a47318f",
+    "RiemannRoch.FunctionField.Divisor": "5d705fff20e837fe3aa5c8e3be8f84947100a345af5639aba2a9793d5bc78c05",
+    "RiemannRoch.Genus.AdeleQuotient": "6f7013477eb4537ca475fab7f4b6b03a95776a05551868d9ef62661e30e433de",
+    "RiemannRoch.Genus.Basic": "9aff6984224ba47b38f69dae777b9ee2b5d7e46284d7450e348ea25fc5760b16",
+    "RiemannRoch.Genus.Polar": "317e4872ac36f908ce25c2e1d859fb44a0660f057b85472a8c017cc6f5448fc0",
+    "RiemannRoch.Genus.Ramification": "bf7fc19262f5b6b82fa63db1ca12d72de034571a313f90b2262182f955a76090",
+    "RiemannRoch.LocalResidue": "d615ae57b128d609f7ef9d4a6244b01a633274a558bd92460967b8b415e18aa6",
+    "RiemannRoch.Place": "83dc7dcea0d4f77be4944bd3028654ee409724bb8a1f491cb8481dfb4b2454b0",
+    "RiemannRoch.RRspace.Basic": "7b7072c65404d0cc1825b3da137cffc76066e8f59de7519a5ae534544c65e945",
+    "RiemannRoch.RiemannRochTheorem.Basic": "eb117bc349667b91c20892c21b1e3599a8bdef0ef7d6b25a04994d2ddcf3fbcc",
+    "RiemannRoch.SeparableRelNorm": "05766e93b9f278b182aa786c9a035268d4fed9c4caee8aa4dbd57c2cec603336",
+    "RiemannRoch.WeilDifferential": "61070437e33cf5b979fc9e0630d3b7b99919234bcd129e091e17760943796dd4",
+    "RiemannRoch.WeilDifferential.Basic": "35955697ab0a823039da45afadb5c2c509d89ae8588b0d56d8dd289ec57f7ae3"
+  },
+  "pin": "dbca5beed1da77e2ecd1eec207d0451fa57e8aa6",
+  "sha256": {
+    "RiemannRoch.AdeleSpace.Basic": "7327ab8ca19595e8f3335a2cf0022adc8d2e590dabc31bb06661150278f31c3a",
+    "RiemannRoch.AdeleSpace.FilterChain": "88bb3639d73bd59b63651a61cc26ec25e6d1e29c06dcd1b10631ba95a8383401",
+    "RiemannRoch.Basic": "6e1ea80c10ceee10f86872a8df19d9798ad67fac168f5bc9818df9d17f1519d5",
+    "RiemannRoch.Divisor": "bf76f022061cc6620092b2e154715b6647ad76d8b0fb658ff00da76d0a47318f",
+    "RiemannRoch.FunctionField.Divisor": "c5144ec0b5b1832f86b56e91e876e05f114056ab164bd37dc88f36f46801d7a2",
+    "RiemannRoch.Genus.AdeleQuotient": "6347af94dece25264ece7bb6e0e1b07faa437628dde41bbab9bf0439ef715cfc",
+    "RiemannRoch.Genus.Basic": "9aff6984224ba47b38f69dae777b9ee2b5d7e46284d7450e348ea25fc5760b16",
+    "RiemannRoch.Genus.Polar": "317e4872ac36f908ce25c2e1d859fb44a0660f057b85472a8c017cc6f5448fc0",
+    "RiemannRoch.Genus.Ramification": "7cb952500cbbf11a3f00998b85067f4c8b6e12f968fd9202e56aeef266ecb113",
+    "RiemannRoch.LocalResidue": "70756a31d578bffdc5a292dcac04be81c8f1b4cf34e9d3a6ca9e58651a076e5a",
+    "RiemannRoch.Place": "0806de626432ade4d8aa6127ae29db5744e67fa6e8fcd3280c4cb2b8ffc97407",
+    "RiemannRoch.RRspace.Basic": "7b7072c65404d0cc1825b3da137cffc76066e8f59de7519a5ae534544c65e945",
+    "RiemannRoch.RiemannRochTheorem.Basic": "eb117bc349667b91c20892c21b1e3599a8bdef0ef7d6b25a04994d2ddcf3fbcc",
+    "RiemannRoch.SeparableRelNorm": "9201892ba5139f3fc658df525d2bdb471aeb6edf68938edfe9f0d6cbdcaf9921",
+    "RiemannRoch.WeilDifferential": "61070437e33cf5b979fc9e0630d3b7b99919234bcd129e091e17760943796dd4",
+    "RiemannRoch.WeilDifferential.Basic": "35955697ab0a823039da45afadb5c2c509d89ae8588b0d56d8dd289ec57f7ae3"
+  }
+}

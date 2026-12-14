@@ -16,6 +16,7 @@ Research assistance from OpenAI Codex and Anthropic Claude Code.
 | [OEIS A110464](results/oeis-a110464/) | Verified corollary | [Prime ratios of oddly colossally abundant numbers](results/oeis-a110464/PROOF.md) | [Verified](results/oeis-a110464/VERIFY.md) · [Source](results/oeis-a110464/lean/OddCA.lean) | [Nanoda](results/oeis-a110464/evidence/nanoda.txt) | [BibTeX](results/oeis-a110464/CITATION.bib) |
 | [Erdős–Ulam](results/erdos-ulam/) | Verified corollary | [Rational distances in the plane](results/erdos-ulam/PROOF.md) | [Verified](results/erdos-ulam/VERIFY.md) · [Source](results/erdos-ulam/lean/Official.lean) | [Nanoda](results/erdos-ulam/evidence/4.33.1/nanoda.txt) | [BibTeX](results/erdos-ulam/CITATION.bib) |
 | [Szpiro’s conjecture](results/szpiro/) | Verified corollary | [Discriminant bound over the rationals](results/szpiro/PROOF.md) | [Verified](results/szpiro/VERIFY.md) · [Source](results/szpiro/lean/Root.lean) | [Nanoda](results/szpiro/nanoda.txt) | [BibTeX](results/szpiro/CITATION.bib) |
+| [Polynomial bijections, MO 21003](results/mo-21003/) | Verified corollary | [The rational plane and the rational line](results/mo-21003/PROOF.md) | [Verified](results/mo-21003/VERIFY.md) · [Source](results/mo-21003/curve/ExactRoot.lean) | [Nanoda](results/mo-21003/evidence/checker.txt) | [BibTeX](results/mo-21003/CITATION.bib) |
 
 ## How to read the categories
 
@@ -28,6 +29,8 @@ The category describes the contribution. The verification columns link to machin
 To check the release files, follow the instructions for [Erdős 364 Strong](docs/verification.md), [Alaoglu–Erdős](results/alaoglu-erdos/REVIEW.md#check-the-files), [Ramanujan MO 281938](results/ramanujan-mo-281938/REVIEW.md#offline-check) or [Ramanujan OEIS A000705](results/ramanujan-oeis-a000705/REVIEW.md#offline-check). Those four entries include offline proof certificates. For [OEIS A110464](results/oeis-a110464/VERIFY.md), [Erdős–Ulam](results/erdos-ulam/VERIFY.md) and [Szpiro](results/szpiro/VERIFY.md), the verification scripts regenerate the proof export from source.
 
 For [Tarski’s exponential function problem](results/tarski-exponential/VERIFY.md), combine the included proof extension with the pinned public Schanuel export or rebuild the proof in the original Formal Conjectures environment.
+
+For [MO 21003](results/mo-21003/VERIFY.md), rebuild the dependencies from source and compare the complete conclusion with an independent statement.
 
 ## How to cite
 

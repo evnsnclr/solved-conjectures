@@ -1,0 +1,26 @@
+Polynomial bijections over the rationals · MathOverflow 21003
+Evan Sinclair Smith, 2026. See the README for assistance and citations.
+Giulio Bresciani proved the implication from weak Bombieri–Lang.
+Artus KG’s Serious Integers W12 supplied the earlier two-row strategy.
+The question was posed by Z.H. and formalized by @keiichisince1986-bot.
+
+OpenAI Lean library, Apache-2.0, see ../../lean/LICENSE-OpenAI-Lean
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean
+SmoothModel.lean, Surface.lean and curve/StalkJacobian.lean identify adaptations.
+
+Guanghao Li, Riemann–Roch for function fields, Apache-2.0, see curve/LICENSE-Li
+https://github.com/vaca22/riemann-roch-function-fields/tree/dbca5beed1da77e2ecd1eec207d0451fa57e8aa6
+The compatibility patch curve/rr.patch adapts six modules to Lean 4.34.1.
+The local scalar tower proofs in curve/InfinityLattice.lean and
+curve/MomentInjective.lean use the same four lines as Li’s
+RiemannRoch/WeilDifferential/Basic.lean at lines 165–168.
+
+The question and both libraries are external inputs. Verification uses Lean,
+Mathlib, lean4export, Nanoda, Zstandard and the collection's Erdős–Ulam drivers.
+See Sources.md and VERIFY.md for versions and credit.
+
+Descent.lean and Density.lean use a rational-section obstruction inspired
+by W12. The proof here uses cofinite germs and parallel diagonals.
+https://github.com/artuskg/serious-integers-public/blob/b33710ac453c3947fd28f4c638619983c1bc6144/attacks/lean_direct/DirectArrow_W12_FueterPolya_4of5_And_ShearReduction.lean#L184-L346
+The original file is not bundled. See also the prior paper deduction
+connecting Bresciani with the OpenAI release in Wave 20, section 1.6.
