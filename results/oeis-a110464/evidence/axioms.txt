@@ -1,0 +1,8 @@
+'OMA.S_oeis_a110464.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCA.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCA.include_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCA.maxExp_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCA.no_two_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent110464.type_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent110464.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent110464.verified' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+{
+  "capture_utc": "2026-12-14",
+  "page": "https://lefttosolve.com/p/oeis-a110464",
+  "page_sha256": "fd37d6e09da2fdaa262a0e49c305321271f4a5f307e6c9bf8faaa6689bfbbddd",
+  "brief_sha256": "6c6423f42353e9040cb7df921c3eb336738928ba855816c6431196447a6b5811",
+  "brief_generated_utc": "2026-12-14T05:07Z",
+  "upstream": "https://github.com/lefttosolve2/open-math-agents",
+  "commit": "f91bae8ae1e93fc2b4fac5a65a9aaa2bc54c29cd",
+  "statement": "statements/oeis-a110464.lean",
+  "statement_blob": "749b96d6a119ef4b1ab5a90bb1aca890e3fa9c75",
+  "statement_sha256": "978b954c13cf5beda0fcf0b94e1f2a8a5c5098b26f94f62b5fd99d7674aaf27c",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "formal_conjectures_toolchain": "leanprover/lean4:v4.33.1",
+  "lint_sha256": "645bbcc96e42ac63cff41ed7d66c285e5e08a56fed3b77a5731b5b5557f6f044",
+  "unmerged_reduction": {
+    "pr": 246857,
+    "head": "48dabcb16f6eb2ed65311351d4cabb90f1441275",
+    "blob": "beacfc5ac3440e2c6a67e43ed69b942f5fc1cdcc",
+    "sha256": "fece2a40d2606ca1a50ad6368b9ef51af6a437f63191fdf4a0294f6f55d141e7",
+    "state": "open",
+    "merged": false
+  },
+  "definition": "OMA.S_oeis_a110464.OddlyCA",
+  "target": "OMA.S_oeis_a110464.main",
+  "reference_sha256": "5698b1edef5848887c79f1720dc76ff83a59fd110b04a8e6ceb0729e4188080e"
+}

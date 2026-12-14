@@ -1,0 +1,99 @@
+Checked 134513 declarations with no errors
+def OMA.S_oeis_a110464.OddlyCA (a._@._internal._hyg.0 : Nat) : Sort 0 :=
+  And (Odd a._@._internal._hyg.0)
+    (And (LT.lt (OfNat.ofNat 1) a._@._internal._hyg.0)
+      (Exists
+        (fun (ε : Real) =>
+        And (LT.lt (OfNat.ofNat 0) ε)
+          (forall (k : Nat),
+          Odd k → LT.lt (OfNat.ofNat 1) k → LE.le
+            (HDiv.hDiv (Nat.cast (DFunLike.coe (ArithmeticFunction.sigma (OfNat.ofNat 1)) k))
+              (HPow.hPow (Nat.cast k) (HAdd.hAdd (OfNat.ofNat 1) ε)))
+            (HDiv.hDiv (Nat.cast (DFunLike.coe (ArithmeticFunction.sigma (OfNat.ofNat 1)) a._@._internal._hyg.0))
+              (HPow.hPow (Nat.cast a._@._internal._hyg.0) (HAdd.hAdd (OfNat.ofNat 1) ε)))))))
+
+theorem OMA.S_oeis_a110464.main (m m' : Nat) (a._@._internal._hyg.0 : OMA.S_oeis_a110464.OddlyCA m)
+  (a._@._internal._hyg.0 : OMA.S_oeis_a110464.OddlyCA m') (a._@._internal._hyg.0 : LT.lt m m')
+  (a._@._internal._hyg.0 : (forall (j : Nat), LT.lt m j → LT.lt j m' → Not (OMA.S_oeis_a110464.OddlyCA j))) :
+  Exists (fun (p : Nat) => And (Nat.Prime p) (Eq m' (HMul.hMul p m))) :=
+  _
+
+theorem OddCA.shared :
+  forall {m n : Nat},
+  OMA.S_oeis_a110464.OddlyCA m → OMA.S_oeis_a110464.OddlyCA n → LT.lt m n → (forall (j : Nat),
+    LT.lt m j → LT.lt j n → Not (OMA.S_oeis_a110464.OddlyCA j)) →
+  Exists
+    (fun (e : Real) =>
+    And (LT.lt (OfNat.ofNat 0) e)
+      (And (forall (k : Nat), Odd k → LT.lt (OfNat.ofNat 1) k → LE.le (CARatiosFC.gEps e k) (CARatiosFC.gEps e m))
+        (forall (k : Nat), Odd k → LT.lt (OfNat.ofNat 1) k → LE.le (CARatiosFC.gEps e k) (CARatiosFC.gEps e n)))) :=
+  _
+
+theorem OddCA.include_one :
+  forall {e : Real},
+  LT.lt (OfNat.ofNat 0) e → (forall {n : Nat},
+  Odd n → LT.lt (OfNat.ofNat 3) n → (forall (k : Nat),
+    Odd k → LT.lt (OfNat.ofNat 1) k → LE.le (CARatiosFC.gEps e k) (CARatiosFC.gEps e n)) →
+  LE.le (OfNat.ofNat 1) (CARatiosFC.gEps e n)) :=
+  _
+
+theorem OddCA.maxExp_of_odd :
+  forall {e : Real} {n : Nat},
+  Odd n → LT.lt (OfNat.ofNat 1) n → (forall (k : Nat),
+    Odd k → LE.le (CARatiosFC.gEps e k) (CARatiosFC.gEps e n)) →
+  (forall {p : Nat},
+  Nat.Prime p → Odd p → CARatiosFC.IsMaxExp e p (DFunLike.coe (Nat.factorization n) p)) :=
+  _
+
+theorem OddCA.ratio :
+  forall {e : Real},
+  LT.lt (OfNat.ofNat 0) e → (forall {m n : Nat},
+  Odd m → Odd n → LT.lt (OfNat.ofNat 1) m → LT.lt m n → (forall (k : Nat),
+    Odd k → LT.lt (OfNat.ofNat 1) k → LE.le (CARatiosFC.gEps e k) (CARatiosFC.gEps e m)) →
+  (forall (k : Nat), Odd k → LT.lt (OfNat.ofNat 1) k → LE.le (CARatiosFC.gEps e k) (CARatiosFC.gEps e n)) → Exists
+    (fun (p : Nat) => And (Nat.Prime p) (Eq n (HMul.hMul p m)))) :=
+  _
+
+theorem OddCA.no_two_ties :
+  forall {e : Real},
+  LT.lt (OfNat.ofNat 0) e → (forall {p q : Nat},
+  Nat.Prime p → Nat.Prime q → Ne p q → CARatiosFC.Tie e p → Not (CARatiosFC.Tie e q)) :=
+  _
+
+theorem CARatiosFC.isMaxExp_iff :
+  forall {ε : Real},
+  LT.lt (OfNat.ofNat 0) ε → (forall {p : Nat},
+  Nat.Prime p → (forall (a : Nat),
+  Iff (CARatiosFC.IsMaxExp ε p a)
+    (Or (Eq a (CARatiosFC.topExp ε p))
+      (And (CARatiosFC.Tie ε p) (Eq a (HAdd.hAdd (CARatiosFC.topExp ε p) (OfNat.ofNat 1))))))) :=
+  _
+
+theorem CARatiosFC.tie_rpow_rat :
+  forall {ε : Real} {p : Nat},
+  Nat.Prime p → CARatiosFC.Tie ε p → Exists (fun (x : Rat) => Eq (HPow.hPow (Nat.cast p) ε) (Rat.cast x)) :=
+  _
+
+theorem CARatiosFC.tie_lt_one :
+  forall {ε : Real} {p : Nat}, Nat.Prime p → CARatiosFC.Tie ε p → LT.lt ε (OfNat.ofNat 1) :=
+  _
+
+theorem ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture (p q : Nat) (x : Real)
+  (hp : Nat.Prime p) (hq : Nat.Prime q) (hpq : Ne p q)
+  (hr₁ : Exists (fun (r₁ : Rat) => Eq (HPow.hPow (Nat.cast p) x) (Rat.cast r₁)))
+  (hr₂ : Exists (fun (r₂ : Rat) => Eq (HPow.hPow (Nat.cast q) x) (Rat.cast r₂))) :
+  Exists (fun (k : Int) => Eq x (Int.cast k)) :=
+  _
+
+theorem OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture (x y : Fin (OfNat.ofNat 2) → Complex)
+  (a._@._internal._hyg.0 : LinearIndependent Rat x) (a._@._internal._hyg.0 : LinearIndependent Rat y) :
+  Exists
+    (fun (i : Fin (OfNat.ofNat 2)) =>
+    Exists (fun (j : Fin (OfNat.ofNat 2)) => Transcendental Rat (Complex.exp (HMul.hMul (x i) (y j))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α

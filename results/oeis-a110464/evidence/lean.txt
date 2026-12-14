@@ -1,0 +1,43 @@
+loaded_modules=12076 import_ms=36910
+target=OMA.S_oeis_a110464.main origin=OddCA kind=theorem type_hash=881162774
+closure phase=0 seen=20000 queued=22433
+closure phase=0 seen=40000 queued=47518
+closure phase=0 seen=60000 queued=68612
+closure phase=0 seen=80000 queued=86638
+closure phase=0 seen=100000 queued=105225
+closure phase=0 seen=120000 queued=122155
+type_value_closure=132936
+closure phase=1 seen=20000 queued=133372
+closure phase=1 seen=40000 queued=133687
+closure phase=1 seen=60000 queued=133885
+closure phase=1 seen=80000 queued=134065
+closure phase=1 seen=100000 queued=134265
+closure phase=1 seen=120000 queued=134423
+closure_size=134513 direct=132936 additional_support=1577 modules=3850 oai_decls=21954
+inductives=2156 constructors=2375 recursors=2158 mutual_members=0
+axioms=#[propext, Classical.choice, Quot.sound] undeclared_foundation=#[] unsafe=#[] partial=#[]
+opaque_with_partial_or_unsafe_sibling=#[]
+comparators=#[] unknown_origins=#[]
+four_exponentials_conjecture_direct=true in_full_closure=true
+upstream_origin=AE.FourExponentials kind=theorem type_hash=531109685
+upstream_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> CARatiosFC.isMaxExp_iff
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> CARatiosFC.tie_rpow_rat
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> CARatiosFC.tie_lt_one
+required_path=OMA.S_oeis_a110464.main -> OddCA.shared
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.include_one
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.maxExp_of_odd
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.originalH2
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1.main
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assemblyStep
+required_path=OMA.S_oeis_a110464.main -> OddCA.ratio -> OddCA.no_two_ties -> ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture -> OMA.fourForR1 -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture -> OAI.NumberTheory.Transcendence.Exponential.four_exponentials -> OAI.NumberTheory.Transcendence.MixedTate.FourExponentials.assembled -> OAI.NumberTheory.Transcendence.Exponential.LogAI.assembled
+alaoglu_erdos_type_matches_reduction=true
+preflight_success elapsed_ms=33230
+kernel_start empty=0 trust=0 declarations=134513
+kernel_success checked=134513 generated_extras=0 elapsed_ms=239258
+audit_success target=OMA.S_oeis_a110464.main mode=final elapsed_ms=272495

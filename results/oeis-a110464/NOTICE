@@ -1,0 +1,21 @@
+OEIS A110464 · proof and verification
+Evan Sinclair Smith, 2026. Research and implementation assistance from OpenAI Codex.
+The collection also acknowledges Anthropic Claude Code. See SOURCES.md for
+the statement, prior mathematics, code paths, historical assistance and changes.
+
+The incorporated Lean sources are under Apache License 2.0. LICENSE reproduces
+the license. NOTICE-kimihiro64 and NOTICE-Sky are original upstream notices.
+The former includes the notice of Guillaume Baud and the Left to Solve
+contributors. Both notices describe their respective upstream distributions.
+
+Sudharsan Rajendiran's OMA statement is split into Definition and OddCA, with
+the proof supplied. Support uses Gallium71's general lemma. CAFormula,
+OddDomain and OddCA select or adapt parts of kimihiro64's ordinary CA proof
+and the work of Sky (ChironTheCentaur) ported by senamakel. The odd variant
+does not include the six-exponentials implementation.
+
+The local Lean proof imports the adjacent Alaoglu–Erdős result. Its NOTICE,
+license files and SOURCES.md apply to that integration, including OpenAI,
+the Formal Conjectures Authors, LordMike and ppleskov. The checkers reuse
+work in that result and the A000705 result. No compiled code, checker
+binary, downloaded catalogue, or mathematical proof stream is bundled.

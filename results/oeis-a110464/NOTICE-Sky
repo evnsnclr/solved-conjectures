@@ -1,0 +1,16 @@
+ColossallyAbundantMaximizers (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (CARatiosFC/, LeanClassics/, ColossallyAbundantMaximizers.lean, check.py,
+AxiomAudit.lean, PlantedSorry.lean, controls/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+SixExponentials.lean and SixExponentials/Basic/*.lean are copied byte for byte from carlok/six-exponentials-lean,
+commit b42d65be65fc4e4a7cea3ba965aabea8f1df8028, Copyright (c) 2026 Carlo Perassi, licensed under the Apache License,
+Version 2.0 (see LICENSE.six-exponentials; provenance in vendor/SOURCE.txt, hashes in vendor/SHA256SUMS).
+
+The definitions in CARatiosFC/Defs.lean and the statements of `encard_colossallyAbundant_maximizers_le_four`
+(CARatiosFC/Maximizers.lean) and `alaoglu_erdos_prime_or_semiprime_ratio` (CARatiosFC/Ratio.lean) are copied verbatim from google-deepmind/formal-conjectures
+(FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, commit ea8e3e19), Copyright The Formal Conjectures
+Authors, licensed under the Apache License, Version 2.0.
+
+Mathlib and the Lean toolchain packages are fetched at build time and are not included.
