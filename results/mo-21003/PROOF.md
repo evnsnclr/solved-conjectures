@@ -4,6 +4,8 @@
 
 Giulio Bresciani established the implication from weak Bombieri–Lang for surfaces in [Theorem C of the preprint](https://arxiv.org/pdf/2101.01090v3#page=2), [Theorem B in the journal version](https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-bresciani-FINAL.pdf#page=2). This proof implements the case needed here by constructing a particular fourth-power cover and its regular two-forms. The arithmetic input is [OpenAI's proved theorem and setup](ClosedBL.lean). See [sources and attribution](Sources.md) for the earlier arguments and [verification](VERIFY.md) for the formal checks.
 
+Levent Alpöge, Anonymous and Claude gave an earlier Lean proof of this result. In [Andrew Sutherland’s verification of Project 05](https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#FueterPolyaConjectureProvedB), the first conjunct of `FueterPolyaConjecture.RationalCase` rules out a polynomial bijection from rational pairs to rationals.
+
 ## The contradiction we seek
 
 Suppose $f$ induces a bijection. It is nonconstant. Write $x,y$ for independent variables, $K=\mathbb Q(x,y)$ and $k=\mathbb Q(f(x,y))$. We often write $f$ for its value in $K$. For distinct rational $a,b$ set
