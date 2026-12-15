@@ -8,6 +8,8 @@ The distinction between distances and squared distances is decisive. The dense s
 
 The proof specializes the argument of [Hector Pasten, Theorems 7.1 and 8.1](https://people.math.harvard.edu/~hpasten/preprints/DefUlam.pdf) to points paired with their complex conjugates. We supply the number-field input from OpenAI's [formal linear forms theorem](../../lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean). The corresponding Lean proof derives the needed three-term inequality without an additional $abc$ hypothesis.
 
+**Earlier proofs.** [Max Guillabert (CRX)](https://github.com/max-otc/crx-erdos-212/blob/40dddfdda7c8c79aacaaa7ab5bf20b5e92568da3/Solution.lean#L17-L19) used five marked points and a joint radical bound. [An Xiru](https://github.com/dawncx0825/jsp-000196-erdos-212-lean/blob/fb16a5ccc159faad1444191414e7dc13c8e8871a/JSP196/Main.lean#L13-L19) formalized [Peilin Liu’s six-point argument](https://github.com/peilinliu66-dev/number-theory-notes/blob/9a5d202c80bca172d41f5913a1bfb2f5827eee87/JSP-000196.md#L14-L48) using strong Bombieri–Lang. Both Lean proofs address the equivalent complex-plane formulation of Erdős #212. Here we use 47 marked points and a three-term height inequality.
+
 ## Putting all points in one field
 
 Suppose that $U$ is dense. Identify the plane isometrically with $\mathbb{C}$. For distinct $p,q\in U$, send $z$ to $(z-p)/(q-p)$. This is a homeomorphism and it scales distances by $1/|q-p|\in\mathbb{Q}$. The image $S$ is dense, contains $0,1$ and still has rational distances.

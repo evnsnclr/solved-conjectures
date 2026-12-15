@@ -23,6 +23,8 @@ Combining this count with a number-field height inequality forces all but finite
 
 ## Contribution and checks
 
+Earlier Lean proofs of the same negative answer appear in [Max Guillabert’s CRX project](https://github.com/max-otc/crx-erdos-212/blob/40dddfdda7c8c79aacaaa7ab5bf20b5e92568da3/Solution.lean#L17-L19) and [An Xiru’s formalization](https://github.com/dawncx0825/jsp-000196-erdos-212-lean/blob/fb16a5ccc159faad1444191414e7dc13c8e8871a/JSP196/Main.lean#L13-L19) of [Peilin Liu’s six-point argument](https://github.com/peilinliu66-dev/number-theory-notes/blob/9a5d202c80bca172d41f5913a1bfb2f5827eee87/JSP-000196.md#L14-L48). See [Earlier proofs](SOURCES.md#earlier-proofs) for the different approaches.
+
 The argument specializes [Hector Pasten's Theorems 7.1 and 8.1](https://people.math.harvard.edu/~hpasten/preprints/DefUlam.pdf#page=20). It derives the required number-field inequality from [OpenAI's formal linear forms theorem](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean#L23-L25). No conjectural premise remains in the Lean conclusion.
 
 | Build | Fresh Lean kernel | Nanoda | Shared declarations matching a separate reference |

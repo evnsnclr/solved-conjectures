@@ -8,6 +8,15 @@ Evan Sinclair Smith directed the project. OpenAI Codex developed and verified th
 
 This entry is a **verified corollary**. It formalizes the connection between a known conditional implication and a deep arithmetic theorem. It makes no claim of priority for the conclusion, the implication, or the first formal proof. There is no claim of external peer review or acceptance by a problem platform.
 
+## Earlier proofs
+
+Two Lean proofs of the equivalent complex-plane statement appeared on GitHub on 13 December 2026 UTC, before this entry’s 14 December release.
+
+* [Max Guillabert (CRX), *Erdős Problem 212, negative answer*](https://github.com/max-otc/crx-erdos-212/blob/40dddfdda7c8c79aacaaa7ab5bf20b5e92568da3/Solution.lean#L17-L19), `Erdos212.not_erdos_212`. Guillabert’s [five-point argument](https://github.com/max-otc/crx-erdos-212/blob/40dddfdda7c8c79aacaaa7ab5bf20b5e92568da3/DistanceArithmetic.lean#L91-L160) combines Pasten’s strategy with OpenAI’s joint radical bound and Belyi polynomial theorem.
+* [An Xiru, *Erdős problem 212 in Lean 4*](https://github.com/dawncx0825/jsp-000196-erdos-212-lean/blob/fb16a5ccc159faad1444191414e7dc13c8e8871a/JSP196/Main.lean#L13-L19), `JSP196.erdos_212_neg`. Xiru uses OpenAI’s strong Bombieri–Lang theorem and credits [Peilin Liu, *Planar distances in finitely generated fields*, Theorem 1 and §1](https://github.com/peilinliu66-dev/number-theory-notes/blob/9a5d202c80bca172d41f5913a1bfb2f5827eee87/JSP-000196.md#L3-L48), for the six-point argument. Liu proves nowhere density when all distances belong to a fixed finitely generated real field.
+
+The verification records in this entry cover our 47-point proof. We inspected the earlier sources without replaying their proof terms.
+
 ## Mathematical antecedents
 
 * Hector Pasten, [*Definability of Frobenius orbits and a result on rational distance sets*](https://people.math.harvard.edu/~hpasten/preprints/DefUlam.pdf#page=20), especially Theorem 7.1 and Remark 3 on p. 20 and Theorem 8.1 on pp. 22–23. His conditional argument uses number-field abc to force algebraic degeneracy. We specialize to conjugate pairs and squares. Our count uses one fixed polynomial of bidegree at most (6,6), 47 marks and a common normalization for all primes. The proof uses the place-by-place definitions below and counts a prime only once, including when distinct marks meet modulo that prime.
